@@ -79,6 +79,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.lines import Line2D
 
+from .archive_exclusions import is_excluded
 from .plot_pyramid import (
     ACCENT,
     BAND_90,
@@ -205,7 +206,7 @@ def find_archives(results_dir: Path, countries, assets, scenarios) -> dict:
             continue
         for path in d.glob("experiments_*.tar.gz"):
             parsed = parse_archive_name(path)
-            if not parsed:
+            if not parsed or is_excluded(path):
                 continue
             country, asset, scenario, sampler, n = parsed
             if (assets and asset not in assets) or (scenarios and scenario not in scenarios):

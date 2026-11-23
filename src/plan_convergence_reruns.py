@@ -49,6 +49,7 @@ from .paths import load_config
 from .sobol_design import runs_per_base, second_order_enabled
 
 CRIT = {c[0]: c for c in CRITERIA}
+KEY = ["country", "asset", "scenario"]
 
 SUBMIT_HEAD = """\
 #!/bin/bash
@@ -181,12 +182,15 @@ echo "Results: ${{REPO}}/convergence/sobol_convergence.xlsx; log: ${{HERE}}/rete
 
 def plan(stats: pd.DataFrame, index: str, criteria: list[str], min_n: int,
          only_current_n: int | None = None, scenarios: list[str] | None = None,
-         exclude: list[str] | None = None, max_n: int | None = None
+         exclude: list[str] | None = None, max_n: int | None = None,
+         combos: pd.DataFrame | None = None
          ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """(combinations to rerun, combinations whose highest-N run errored,
     combinations that fail but would need an N above max_n)."""
     top = highest_n(stats)
     top = top[top["index"] == index]
+    if combos is not None:
+        top = top.merge(combos[KEY].drop_duplicates(), on=KEY, how="inner")
     if scenarios:
         top = top[top["scenario"].isin(scenarios)]
     if exclude:
@@ -226,6 +230,8 @@ def replan_args(args) -> str:
         parts += ["--scenarios", *args.scenarios]
     if args.exclude:
         parts += ["--exclude", *args.exclude]
+    if args.combos:
+        parts += ["--combos", Path(args.combos).resolve().as_posix()]
     return " ".join(shlex.quote(p) for p in parts)
 
 
@@ -297,6 +303,9 @@ def main() -> None:
     ap.add_argument("--scenarios", nargs="+", default=None, help="only these scenarios")
     ap.add_argument("--exclude", nargs="+", default=None,
                     help="asset/scenario patterns to leave out, e.g. 'power/flood_*'")
+    ap.add_argument("--combos", default=None,
+                    help="CSV with columns country,asset,scenario: plan only these combinations "
+                         "(e.g. the ones a batch reran successfully)")
     ap.add_argument("--out-dir", default=None,
                     help=f"folder with convergence_stats.csv (default {OUT_DIR})")
     args = ap.parse_args()
@@ -305,8 +314,14 @@ def main() -> None:
 
     out_dir = Path(args.out_dir) if args.out_dir else OUT_DIR
     stats = add_halfwidth(pd.read_csv(out_dir / "convergence_stats.csv"))
+    combos = pd.read_csv(args.combos, dtype=str) if args.combos else None
+    if combos is not None:
+        missing = set(KEY) - set(combos.columns)
+        if missing:
+            raise SystemExit(f"{args.combos} lacks column(s) {sorted(missing)}")
+        print(f"--combos: limited to the {len(combos.drop_duplicates(KEY))} combination(s) in {args.combos}")
     todo, errored, beyond = plan(stats, args.index, args.criteria, args.min_n, args.only_current_n,
-                                 args.scenarios, args.exclude, args.max_n)
+                                 args.scenarios, args.exclude, args.max_n, combos)
     if len(errored):
         print(f"!! {len(errored)} combination(s) errored at their highest N and cannot be "
               "judged - rerun python -m src.convergence_tests --resume first:")

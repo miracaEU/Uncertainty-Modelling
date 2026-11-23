@@ -87,6 +87,7 @@ from openpyxl.worksheet.worksheet import Worksheet
 from .curves import ASSET_CONFIGS
 from .ema_model import SCENARIOS, build_model
 from .paths import PROJECT_ROOT, load_config, set_asset_override, set_country_override, set_scenario_override
+from .archive_exclusions import is_excluded
 from .sobol_design import archive_n, sobol_layout
 
 OUTPUT_NAME = "MIRACA_uncertainty_study_summary.xlsx"
@@ -868,10 +869,11 @@ def index_sobol_archives(results_dir: Path) -> dict[tuple[str, str, str], dict[i
     """Every Sobol experiment archive, as {(country, asset, scenario): {N: path}}.
 
     Where one combination has several archives at the same N (a fix re-run at
-    unchanged sample size), the newest by mtime wins. Archives are written to
-    results/<ISO3>/ only, so each country folder is globbed directly - an rglob
-    over the whole tree also walks every figures/ folder and is very slow on
-    the network share.
+    unchanged sample size), the newest by mtime wins. Archives listed in
+    excluded_archives.csv are skipped (src.archive_exclusions). Archives are
+    written to results/<ISO3>/ only, so each country folder is globbed directly
+    - an rglob over the whole tree also walks every figures/ folder and is very
+    slow on the network share.
     """
     groups: dict[tuple[str, str, str], dict[int, Path]] = {}
     for cdir in sorted(results_dir.iterdir()):
@@ -879,7 +881,7 @@ def index_sobol_archives(results_dir: Path) -> dict[tuple[str, str, str], dict[i
             continue
         for path in cdir.glob("experiments_*_sobol_n*_*.tar.gz"):
             m = ARCHIVE_RE.match(path.name)
-            if not m:
+            if not m or is_excluded(path):
                 continue
             country, rest, n = m.group("country"), m.group("rest"), int(m.group("n"))
             asset = scenario = None

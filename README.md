@@ -234,6 +234,15 @@ Built from results already on disk - no new model runs:
 the summary workbook. `plot_maps` downloads Eurostat GISCO country boundaries
 once into `geo/` (gitignored) and works offline afterwards.
 
+**Which archive is used.** Every combination can have several experiment archives (reruns at a larger N, or
+fix reruns at the same N), and none is ever deleted. The convergence tests, the paper figures, the rerun
+comparison and `restore_sobol_n` take the largest N, newest archive at that N. `ead_ranges` and
+`analyze_sobol` take the newest archive. Archives listed in `excluded_archives.csv` (repo root, one file
+name per row, with the reason) are skipped by all of them. `adaptive_sobol` also reruns rather than
+reloads them. They currently hold the 13 N=32768 runs made with DamageScanner 1.0.1 before the polygon fix.
+Their combinations fall back to the corrected N=8192 run, and go back to N=32768 only if the convergence
+tests (`src.plan_convergence_reruns`) ask for it.
+
 ### Reading the range figures
 
 `ead_ranges.py` puts a grey strip at the left of every range chart. It is not

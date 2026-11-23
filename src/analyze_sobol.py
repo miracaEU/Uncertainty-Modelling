@@ -39,6 +39,7 @@ from .paths import (
     set_country_override,
     set_scenario_override,
 )
+from .archive_exclusions import usable
 from .sobol_design import archive_n, sobol_layout
 
 # palette (dataviz reference instance, light mode)
@@ -92,10 +93,10 @@ plt.rcParams.update(
 def newest_sobol_results(cfg: dict) -> Path:
     pattern = f"experiments_{result_stem(cfg)}_sobol_*.tar.gz"
     cdir = country_results_dir(cfg)
-    files = sorted(cdir.glob(pattern), key=lambda p: p.stat().st_mtime)
+    files = sorted(usable(cdir.glob(pattern)), key=lambda p: p.stat().st_mtime)
     if not files:
         raise FileNotFoundError(
-            f"No {pattern} in {cdir}. "
+            f"No {pattern} in {cdir} (outside excluded_archives.csv). "
             "Run: python -m src.run_experiments --sampler sobol --n 512"
         )
     return files[-1]
