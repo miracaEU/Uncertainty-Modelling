@@ -72,6 +72,10 @@ about 3 days, and the GBR power chain (about 9 h, then about 70 h) sets the end 
 
 ## Not rerun
 
+- **The 13 N = 32768 jobs (decided 2026-11-23, cancelled before they started).** Their old archives are
+  listed in `excluded_archives.csv` instead, so no selector picks them up and the 13 combinations use the
+  corrected N = 8192 run. After the batch, `auto_convergence.sh` (see "Afterwards") tests convergence and
+  reruns at N = 32768 only those that still fail.
 - Roads, rail and telecom, and every coastal scenario.
 - `flood_absprot_ds_rp10to100` (69) and the superseded `flood_baseline_ds_sc0p5to1p5` (69): not in the
   paper, so they stay on 1.0.1 for polygon types. Rerun them by planning again with
@@ -87,6 +91,27 @@ earthquake windstorm --backup data/intermediate_ds101_backup_20261120 --status r
 and submit the waves again with `DEPEND` dropped, as in `submit.sh` step 4.
 
 ## Afterwards
+
+**Automatic N = 32768 follow-up (`auto_convergence.sh`).** Set up once on the login node with
+`bash reruns/20261120_polygon_fix/auto_convergence.sh` (`DRY=1` first). It refuses while the cancelled
+N = 32768 jobs are still queued.
+- **Watching:** a 1-CPU job checks the queue for this batch's Stage 2 job ids every 30 min. It resubmits
+  itself rather than holding a slot.
+- **When the batch has drained,** it starts one 32-CPU job that:
+  - writes `auto/completed_combos.csv` from `sacct`. Combinations without a COMPLETED rerun go to
+    `auto/failed_combos.csv` and are not planned, because their newest archive is still pre-fix;
+  - runs `src.convergence_tests --resume`;
+  - plans with the 17 Nov criteria (ST rank-rho + halfwidth, `--min-n 32768 --max-n 32768
+    --only-current-n 8192 --combos auto/completed_combos.csv`);
+  - submits the plan's `submit.sh` in the polygon-fix venv. That script backs up first and ends in its own
+    retest job;
+  - mails `auto/report.txt`.
+- **Logs:** `auto/watch.log`, `auto/run_<id>.out`, plus the tests', planner's and submit logs in `auto/`.
+- **Stop:** `scancel -n conv_autowatch,conv_autorun -u $USER`. `AUTO_SUBMIT=0` plans without submitting.
+
+On the pre-fix results, 27 polygon combinations already failed these criteria at N = 8192: mostly power,
+flood_absprot_ds, about 170 job-h at 32768, FRA power the longest at about 35 h. Expect those, plus any of
+the 13 that still fail.
 
 Rebuild the summary workbook, EAD ranges, the paper quantile cache (`src.paper_ead_samples`), the convergence
 tests (`src.convergence_tests --resume`), the cascades for power and the mid-size types, and the paper figures.

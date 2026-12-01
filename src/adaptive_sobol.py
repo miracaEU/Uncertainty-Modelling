@@ -61,6 +61,7 @@ from .paths import (
     set_country_override,
     set_scenario_override,
 )
+from .archive_exclusions import usable
 from .sobol_design import second_order_enabled, sobol_layout
 
 DEFAULT_MIN_N = 128
@@ -83,7 +84,8 @@ def _powers_of_two(min_n: int, max_n: int) -> list[int]:
 
 def _existing_archive(cfg: dict, n: int) -> Path | None:
     pattern = f"experiments_{result_stem(cfg)}_sobol_n{n}_*.tar.gz"
-    files = sorted(country_results_dir(cfg).glob(pattern), key=lambda p: p.stat().st_mtime)
+    # An excluded archive (excluded_archives.csv) must be rerun, never reloaded.
+    files = sorted(usable(country_results_dir(cfg).glob(pattern)), key=lambda p: p.stat().st_mtime)
     return files[-1] if files else None
 
 

@@ -27,6 +27,7 @@ import pandas as pd
 from ema_workbench import load_results
 from matplotlib.colors import LinearSegmentedColormap
 
+from .archive_exclusions import usable
 from .ema_model import SCENARIOS
 from .paths import load_config, set_asset_override, set_country_override, set_scenario_override
 
@@ -75,7 +76,7 @@ def sobol_csv_path(cfg: dict, country: str, asset: str, scenario: str) -> Path:
 
 def newest_lhs(cfg: dict, country: str, asset: str, scenario: str):
     pattern = f"experiments_{country}_{asset}_{scenario}_lhs_*.tar.gz"
-    files = sorted(cfg["results_dir"].rglob(pattern), key=lambda p: p.stat().st_mtime)
+    files = sorted(usable(cfg["results_dir"].rglob(pattern)), key=lambda p: p.stat().st_mtime)
     return files[-1] if files else None
 
 

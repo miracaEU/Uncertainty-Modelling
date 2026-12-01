@@ -32,6 +32,7 @@ from ema_workbench import load_results
 from ema_workbench.analysis import feature_scoring
 from matplotlib.colors import LinearSegmentedColormap
 
+from .archive_exclusions import usable
 from .ema_model import SCENARIOS
 from .paths import (
     country_results_dir,
@@ -94,9 +95,9 @@ def detect_factors(experiments: pd.DataFrame) -> list[str]:
 def newest_results(cfg: dict) -> Path:
     pattern = f"experiments_{result_stem(cfg)}_lhs_*.tar.gz"
     cdir = country_results_dir(cfg)
-    files = sorted(cdir.glob(pattern), key=lambda p: p.stat().st_mtime)
+    files = sorted(usable(cdir.glob(pattern)), key=lambda p: p.stat().st_mtime)
     if not files:
-        raise FileNotFoundError(f"No {pattern} in {cdir}")
+        raise FileNotFoundError(f"No {pattern} in {cdir} (outside excluded_archives.csv)")
     return files[-1]
 
 
