@@ -70,6 +70,7 @@ groups with >1 curve become a CategoricalParameter.
 """
 
 import os
+from importlib.metadata import version
 
 from scipy import stats
 from ema_workbench import CategoricalParameter, Constant, Model, RealParameter, ScalarOutcome
@@ -77,6 +78,16 @@ from ema_workbench import CategoricalParameter, Constant, Model, RealParameter, 
 from .curves import AssetConfig, applicable_hazards, get_asset_config
 from .risk_model import WARMING_LEVELS, ModelData, compute_risk, is_slr, load_model_data  # noqa: F401
 from .paths import load_config
+
+_EMA_MAJOR = int(version("ema_workbench").split(".")[0])
+
+
+def _model_name(cfg: dict, scenario: str) -> str:
+    """'<country>_<asset>_<scenario>'. ema_workbench 2.x (the MIRACA book
+    environment) only accepts alphanumeric model names, so there the
+    underscores are dropped; 3.x keeps the name the study's archives carry."""
+    name = f"{cfg['country']}_{cfg['asset_type']}_{scenario}"
+    return name if _EMA_MAJOR >= 3 else "".join(ch for ch in name if ch.isalnum())
 
 # Ordered so each hazard's protection treatments and their depth-scale twins
 # sit together. Coastal mirrors the river flood scenarios (same treatments,
@@ -493,7 +504,7 @@ def _build_water_model(cfg: dict, asset_cfg: AssetConfig, scenario: str, hazard:
         ["total_EAD_MEUR", f"EAD_{hz}_MEUR", f"damage_RP100_{hz}_MEUR", f"exposed_qty_RP100_{hz}"]
         + _class_outcomes(asset_cfg)
     )
-    model = Model(f"{cfg['country']}_{cfg['asset_type']}_{scenario}", function=flood_risk_model)
+    model = Model(_model_name(cfg, scenario), function=flood_risk_model)
     model.uncertainties = uncertainties
     model.constants = constants
     model.outcomes = [ScalarOutcome(name) for name in outcomes]
@@ -520,7 +531,7 @@ def _build_earthquake_model(cfg: dict, asset_cfg: AssetConfig, scenario: str) ->
         Constant("include_coastal", False),
     ]
     outcomes = ["total_EAD_MEUR", "EAD_earthquake_MEUR"] + _class_outcomes(asset_cfg)
-    model = Model(f"{cfg['country']}_{cfg['asset_type']}_{scenario}", function=flood_risk_model)
+    model = Model(_model_name(cfg, scenario), function=flood_risk_model)
     model.uncertainties = uncertainties
     model.constants = constants
     model.outcomes = [ScalarOutcome(name) for name in outcomes]
@@ -564,7 +575,7 @@ def _build_windstorm_model(cfg: dict, asset_cfg: AssetConfig, scenario: str) -> 
          "exposed_qty_RP100_windstorm"]
         + _class_outcomes(asset_cfg)
     )
-    model = Model(f"{cfg['country']}_{cfg['asset_type']}_{scenario}", function=flood_risk_model)
+    model = Model(_model_name(cfg, scenario), function=flood_risk_model)
     model.uncertainties = uncertainties
     model.constants = constants
     model.outcomes = [ScalarOutcome(name) for name in outcomes]

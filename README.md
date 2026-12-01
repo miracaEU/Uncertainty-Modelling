@@ -355,6 +355,41 @@ is visible.
   features** - use an `absprot` scenario for countries/assets with a nonzero
   unprotected share.
 
+## MIRACA book chapter (`book/`)
+
+`book/` is this repo's chapter in the [MIRACA Technical Workbench](https://workbench.miraca-project.eu): a single page, the notebook `Notebook Uncertainty Modelling.ipynb` (Greek power, rail and healthcare, under river and coastal flooding, earthquakes and windstorms).
+- **What the notebook runs:** Stage 2 only, through `src/workbench.py`, a thin notebook API over the study's own model, experiment runner (`run_experiments.perform`) and Sobol analysis (`sobol_indices`).
+- **Its inputs:** the Stage 1 files and curve workbooks in `book/data` (about 10 MB, listed in `MANIFEST.csv`), read through `book/config.book.yml`. No S: drive access is needed.
+- **Its environment:** the book's shared `environment-notebooks.yaml` (ema_workbench 2.5.3, numpy < 2). `run_experiments.perform` handles both ema_workbench 2.x and 3.x.
+
+The book is built with `execute_notebooks: "off"`, so the notebook is committed with its outputs.
+
+To refresh the bundle, or add a country or asset type with Stage 1 done:
+
+```powershell
+& $py -m src.export_book_data --country GRC --assets power rail healthcare --from S:/yma794/Uncertainty-Modelling/data/intermediate
+```
+
+Then re-execute the notebook in the book environment:
+
+```powershell
+jupyter nbconvert --to notebook --execute --inplace "book/Notebook Uncertainty Modelling.ipynb"
+```
+
+Its archives go to `book/results/`, which is ignored by git, and are reloaded on a rerun at the same N.
+
+To add the chapter to the book, the book maintainers run this in the `miraca-book` repo:
+
+```bash
+git submodule add https://github.com/miracaEU/Uncertainty-Modelling miraca-book/background/UncertaintyModelling
+```
+
+and add to `miraca-book/_toc.yml`, under Technical Background:
+
+```yaml
+      - file: background/UncertaintyModelling/book/Notebook Uncertainty Modelling
+```
+
 ## Extending
 
 How to extend the pipeline mechanically is below. *What* is worth extending,

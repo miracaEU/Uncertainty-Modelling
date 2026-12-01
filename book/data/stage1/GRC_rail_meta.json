@@ -1,0 +1,204 @@
+{
+  "created": "2026-10-06T23:38:55.529767+00:00",
+  "country": "GRC",
+  "asset_type": "rail",
+  "n_segments": 6464,
+  "geometry_mix": {
+    "line": 6464
+  },
+  "hazards": {
+    "river": {
+      "return_periods": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        75,
+        100,
+        200,
+        500
+      ],
+      "n_profile_rows": 83019,
+      "n_segments_exposed": 1695,
+      "cell_area_m2": 8564.590829113635,
+      "exposed_quantity_per_rp": {
+        "10": 418387.3382737725,
+        "20": 469247.0113508363,
+        "30": 494595.5919021167,
+        "40": 508857.4488415652,
+        "50": 518892.8004963238,
+        "75": 534169.069736469,
+        "100": 548525.102187751,
+        "200": 578327.0312944453,
+        "500": 621200.1645441146
+      }
+    },
+    "earthquake": {
+      "return_periods": [
+        50,
+        101,
+        476,
+        976,
+        2500,
+        5000
+      ],
+      "n_profile_rows": 93168,
+      "n_segments_exposed": 6464,
+      "cell_area_m2": 308325.5118426892,
+      "exposed_quantity_per_rp": {
+        "50": 3378076.3375249496,
+        "101": 3378076.848384541,
+        "476": 3378076.848384541,
+        "976": 3378076.848384541,
+        "2500": 3378076.848384541,
+        "5000": 3378076.848384541
+      }
+    },
+    "windstorm": {
+      "return_periods": [
+        5,
+        10,
+        25,
+        50,
+        100,
+        250,
+        500
+      ],
+      "n_profile_rows": 53564,
+      "n_segments_exposed": 6464,
+      "cell_area_m2": 19771511.681860927,
+      "exposed_quantity_per_rp": {
+        "5": 3376969.432424856,
+        "10": 3376969.432424856,
+        "25": 3376969.432424856,
+        "50": 3376969.432424856,
+        "100": 3376969.432424856,
+        "250": 3376969.432424856,
+        "500": 3376969.432424856
+      }
+    },
+    "coastal": {
+      "return_periods": [
+        1,
+        100,
+        1000
+      ],
+      "n_profile_rows": 1047,
+      "n_segments_exposed": 46,
+      "cell_area_m2": 625.0,
+      "exposed_quantity_per_rp": {
+        "1": 5018.883220553398,
+        "100": 7218.335590466857,
+        "1000": 8423.265772745013
+      }
+    }
+  },
+  "elapsed_s": 1066.3,
+  "coastal_slr": {
+    "2030_SSP126": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 1115,
+      "n_segments_exposed": 46,
+      "exposed_quantity_per_rp": {
+        "1": 5377.626028299332,
+        "100": 7686.964902028441,
+        "1000": 8901.126301929355
+      }
+    },
+    "2030_SSP245": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 1115,
+      "n_segments_exposed": 46,
+      "exposed_quantity_per_rp": {
+        "1": 5377.626028299332,
+        "100": 7686.964902028441,
+        "1000": 8901.126301929355
+      }
+    },
+    "2030_SSP585": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 1115,
+      "n_segments_exposed": 46,
+      "exposed_quantity_per_rp": {
+        "1": 5377.626028299332,
+        "100": 7686.964902028441,
+        "1000": 8901.126301929355
+      }
+    },
+    "2050_SSP126": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 1222,
+      "n_segments_exposed": 48,
+      "exposed_quantity_per_rp": {
+        "1": 6121.213796854019,
+        "100": 8189.152919396758,
+        "1000": 9778.591469570994
+      }
+    },
+    "2050_SSP245": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 1222,
+      "n_segments_exposed": 48,
+      "exposed_quantity_per_rp": {
+        "1": 6121.213796854019,
+        "100": 8189.152919396758,
+        "1000": 9778.591469570994
+      }
+    },
+    "2050_SSP585": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 1265,
+      "n_segments_exposed": 50,
+      "exposed_quantity_per_rp": {
+        "1": 6296.507556542754,
+        "100": 8400.490775033832,
+        "1000": 10140.623095557094
+      }
+    },
+    "2100_SSP126": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 1652,
+      "n_segments_exposed": 57,
+      "exposed_quantity_per_rp": {
+        "1": 7691.181182011962,
+        "100": 11072.548774525523,
+        "1000": 13347.888829156756
+      }
+    },
+    "2100_SSP245": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 1848,
+      "n_segments_exposed": 66,
+      "exposed_quantity_per_rp": {
+        "1": 8241.312471017241,
+        "100": 12744.583381101489,
+        "1000": 14788.91683639586
+      }
+    },
+    "2100_SSP585": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 2362,
+      "n_segments_exposed": 74,
+      "exposed_quantity_per_rp": {
+        "1": 11626.722751423717,
+        "100": 15821.75860221684,
+        "1000": 18003.298071607947
+      }
+    }
+  },
+  "river_protection": {
+    "method": "block5km_fill",
+    "fill_km": 5.0
+  },
+  "river_protection_updated": "2026-11-11T15:45:40.039824+00:00"
+}

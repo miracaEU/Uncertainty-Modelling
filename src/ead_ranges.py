@@ -80,6 +80,7 @@ import pandas as pd
 from matplotlib.lines import Line2D
 
 from .archive_exclusions import is_excluded
+from .sobol_indices import extract_ab  # noqa: F401  (moved there; re-exported for paper_ead_samples)
 from .plot_pyramid import (
     ACCENT,
     BAND_90,
@@ -174,22 +175,6 @@ def read_archive_outcomes(path: Path) -> dict[str, np.ndarray]:
             if f is not None:
                 out[entry[1]] = np.fromstring(f.read().decode("utf-8"), sep="\n")
     return out
-
-
-def extract_ab(v: np.ndarray, n_base: int) -> np.ndarray | None:
-    """The two independent base matrices A and B out of a Saltelli sample.
-
-    block = rows / N is (2k+2) when second-order indices were computed and
-    (k+2) otherwise; A sits at offset 0 and B at offset block-1 in BOTH
-    layouts, so this needs no knowledge of k. Returns None if the row count is
-    not a clean multiple of N, rather than silently mis-slicing.
-    """
-    if n_base <= 0 or len(v) % n_base != 0:
-        return None
-    block = len(v) // n_base
-    if block < 3:
-        return None
-    return np.concatenate([v[0::block], v[block - 1::block]])
 
 
 def find_archives(results_dir: Path, countries, assets, scenarios) -> dict:

@@ -25,8 +25,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-import pandas as pd
-from SALib.analyze import sobol
 from ema_workbench import load_results
 from ema_workbench.em_framework.salib_samplers import get_SALib_problem
 
@@ -41,6 +39,7 @@ from .paths import (
 )
 from .archive_exclusions import usable
 from .sobol_design import archive_n, sobol_layout
+from .sobol_indices import compute_indices
 
 # palette (dataviz reference instance, light mode)
 # Pure white, so a figure dropped into the report has no visible panel edge
@@ -133,36 +132,7 @@ def main() -> None:
     sobol_outcomes = [o for o in PREFERRED_OUTCOMES if o in outcomes]
     print(f"Outcomes analyzed: {sobol_outcomes}")
 
-    rows = []
-    indices = {}
-    for outcome in sobol_outcomes:
-        y = np.asarray(outcomes[outcome], dtype=float)
-        if np.var(y) < 1e-30:
-            print(f"  NOTE: {outcome} has (near-)zero variance; indices set to 0.")
-            zeros = np.zeros(k)
-            indices[outcome] = {"S1": zeros, "S1_conf": zeros, "ST": zeros, "ST_conf": zeros}
-        else:
-            si = sobol.analyze(problem, y, calc_second_order=second_order, print_to_console=False)
-            si = {key: np.nan_to_num(np.asarray(si[key]), nan=0.0)
-                  for key in ("S1", "S1_conf", "ST", "ST_conf")}
-            indices[outcome] = si
-        si = indices[outcome]
-        for name, s1, s1c, st, stc in zip(
-            problem["names"], si["S1"], si["S1_conf"], si["ST"], si["ST_conf"]
-        ):
-            rows.append(
-                {
-                    "outcome": outcome,
-                    "factor": name,
-                    "S1": s1,
-                    "S1_conf": s1c,
-                    "ST": st,
-                    "ST_conf": stc,
-                    "interaction": st - s1,
-                }
-            )
-
-    df = pd.DataFrame(rows)
+    df, indices = compute_indices(problem, outcomes, sobol_outcomes, second_order)
     cdir = country_results_dir(cfg)
     csv_path = cdir / f"{prefix}_sobol_indices.csv"
     df.to_csv(csv_path, index=False)

@@ -24,6 +24,7 @@ rather than replacing the old one.
 
 import argparse
 from datetime import datetime
+from importlib.metadata import version
 
 from ema_workbench import (
     MultiprocessingEvaluator,
@@ -43,6 +44,46 @@ from .paths import (
     set_country_override,
     set_scenario_override,
 )
+
+# ema_workbench 3 takes the S1/ST-only switch as uncertainty_sampling_kwargs;
+# 2.x (2.5.3 is what the MIRACA book environment pins) has no such argument, and
+# its SobolSampler cannot be passed as uncertainty_sampling there, so 2.x gets
+# the Sobol designs generated up front and passed as `scenarios` instead. Both
+# draw them with SALib's sobol.sample, so the row layout is the same.
+EMA_MAJOR = int(version("ema_workbench").split(".")[0])
+
+
+def _sobol_designs_2x(model, n: int, second_order: bool):
+    from ema_workbench.em_framework.salib_samplers import SobolSampler
+    from ema_workbench.em_framework.samplers import sample_uncertainties
+
+    return sample_uncertainties(model, n, sampler=SobolSampler(second_order=second_order))
+
+
+def perform(model, sampler: str, n: int, workers: int = 1, second_order: bool = True,
+            progress_bar: bool = True):
+    """Run one experiment set; returns ema_workbench's (experiments, outcomes).
+
+    sampler is "lhs" (n experiments) or "sobol" (base sample size n, Saltelli
+    design with or without the second-order rows). progress_bar=False sends
+    ema_workbench's progress to its logger instead of a tqdm bar on stderr
+    (which fills a notebook's saved output with one line per update).
+    """
+    kwargs = {"scenarios": n}
+    if not progress_bar:
+        kwargs["log_progress"] = True
+    if sampler == "sobol":
+        if EMA_MAJOR >= 3:
+            kwargs["uncertainty_sampling"] = Samplers.SOBOL
+            kwargs["uncertainty_sampling_kwargs"] = {"calc_second_order": second_order}
+        else:
+            kwargs["scenarios"] = _sobol_designs_2x(model, n, second_order)
+
+    if workers > 1:
+        with MultiprocessingEvaluator(model, n_processes=workers) as evaluator:
+            return evaluator.perform_experiments(**kwargs)
+    with SequentialEvaluator(model) as evaluator:
+        return evaluator.perform_experiments(**kwargs)
 
 
 def main() -> None:
@@ -66,24 +107,16 @@ def main() -> None:
     print(f"Country: {cfg['country']}  Asset: {cfg['asset_type']}  Scenario: {cfg['scenario']}")
     model = build_model(cfg)
 
-    kwargs = {"scenarios": args.n}
+    second_order = second_order_enabled(cfg)
     if args.sampler == "sobol":
         if args.n & (args.n - 1) != 0:
             print(f"WARNING: Sobol base sample n={args.n} is not a power of 2; "
                   "SALib convergence properties are better with one.")
         k = len(model.uncertainties)
-        second_order = second_order_enabled(cfg)
         print(f"Sobol/Saltelli: N={args.n}, k={k} -> {args.n * runs_per_base(k, second_order)} "
               f"model runs (second order {'included' if second_order else 'not sampled'})")
-        kwargs["uncertainty_sampling"] = Samplers.SOBOL
-        kwargs["uncertainty_sampling_kwargs"] = {"calc_second_order": second_order}
 
-    if args.workers > 1:
-        with MultiprocessingEvaluator(model, n_processes=args.workers) as evaluator:
-            results = evaluator.perform_experiments(**kwargs)
-    else:
-        with SequentialEvaluator(model) as evaluator:
-            results = evaluator.perform_experiments(**kwargs)
+    results = perform(model, args.sampler, args.n, args.workers, second_order)
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     tag = f"_{args.tag}" if args.tag else ""
