@@ -69,7 +69,13 @@ def load_config(config_path: Path | None = None) -> dict:
         "protection_standard_path",
         "basin_data_path",
     ):
-        cfg[key] = Path(cfg[key])
+        # Relative paths are relative to the repo (the book's config points into
+        # book/data); a config may leave the Stage-1-only inputs out (null).
+        if cfg.get(key) is None:
+            cfg[key] = None
+            continue
+        p = Path(cfg[key])
+        cfg[key] = p if p.is_absolute() else PROJECT_ROOT / p
 
     for hazard_cfg in cfg["hazards"].values():
         # Local-raster hazards have a dir; streamed ones (kind: stac, e.g.

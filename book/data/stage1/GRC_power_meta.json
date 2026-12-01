@@ -1,0 +1,235 @@
+{
+  "created": "2026-11-20T14:29:40.329904+00:00",
+  "country": "GRC",
+  "asset_type": "power",
+  "n_segments": 64047,
+  "geometry_mix": {
+    "point": 38181,
+    "polygon": 20355,
+    "line": 5511
+  },
+  "hazards": {
+    "river": {
+      "return_periods": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        75,
+        100,
+        200,
+        500
+      ],
+      "n_profile_rows": 151471,
+      "n_segments_exposed": 4680,
+      "cell_area_m2": 1,
+      "exposed_quantity_per_rp": {
+        "10": 8480594.25072192,
+        "20": 9025765.382067552,
+        "30": 9331502.663974147,
+        "40": 9561786.4438779,
+        "50": 9709414.009917973,
+        "75": 9977790.502378037,
+        "100": 10136240.265941463,
+        "200": 10560145.248441286,
+        "500": 11044974.802606318
+      },
+      "damagescanner": {
+        "version": "1.0.1",
+        "polygon_fix": true,
+        "commit": "f6599e00d732c0b41858f7c12c07f4039ed5de80",
+        "source": "https://github.com/VU-IVM/DamageScanner"
+      }
+    },
+    "earthquake": {
+      "return_periods": [
+        50,
+        101,
+        476,
+        976,
+        2500,
+        5000
+      ],
+      "n_profile_rows": 622518,
+      "n_segments_exposed": 64047,
+      "cell_area_m2": 1,
+      "exposed_quantity_per_rp": {
+        "50": 131290929.44466904,
+        "101": 131290929.84768577,
+        "476": 131290929.84768577,
+        "976": 131290929.84768577,
+        "2500": 131290929.84768577,
+        "5000": 131290929.84768577
+      },
+      "damagescanner": {
+        "version": "1.0.1",
+        "polygon_fix": true,
+        "commit": "f6599e00d732c0b41858f7c12c07f4039ed5de80",
+        "source": "https://github.com/VU-IVM/DamageScanner"
+      }
+    },
+    "windstorm": {
+      "return_periods": [
+        5,
+        10,
+        25,
+        50,
+        100,
+        250,
+        500
+      ],
+      "n_profile_rows": 482874,
+      "n_segments_exposed": 64047,
+      "cell_area_m2": 1,
+      "exposed_quantity_per_rp": {
+        "5": 130906349.64373559,
+        "10": 130906349.64373559,
+        "25": 130906349.64373559,
+        "50": 130906349.64373559,
+        "100": 130906349.64373559,
+        "250": 130906349.64373559,
+        "500": 130906349.64373559
+      },
+      "damagescanner": {
+        "version": "1.0.1",
+        "polygon_fix": true,
+        "commit": "f6599e00d732c0b41858f7c12c07f4039ed5de80",
+        "source": "https://github.com/VU-IVM/DamageScanner"
+      }
+    },
+    "coastal": {
+      "return_periods": [
+        1,
+        100,
+        1000
+      ],
+      "n_profile_rows": 12850,
+      "n_segments_exposed": 358,
+      "cell_area_m2": 625.0,
+      "exposed_quantity_per_rp": {
+        "1": 1107900.7271030648,
+        "100": 1322658.633040452,
+        "1000": 1418911.1467366912
+      }
+    }
+  },
+  "elapsed_s": 192.4,
+  "coastal_slr": {
+    "2030_SSP126": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 13200,
+      "n_segments_exposed": 364,
+      "exposed_quantity_per_rp": {
+        "1": 1148321.0891744979,
+        "100": 1350105.2729875818,
+        "1000": 1444823.783055479
+      }
+    },
+    "2030_SSP245": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 13200,
+      "n_segments_exposed": 364,
+      "exposed_quantity_per_rp": {
+        "1": 1148321.0891744979,
+        "100": 1350105.2729875818,
+        "1000": 1444823.783055479
+      }
+    },
+    "2030_SSP585": {
+      "time_horizon": "2030",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 13200,
+      "n_segments_exposed": 364,
+      "exposed_quantity_per_rp": {
+        "1": 1148321.0891744979,
+        "100": 1350105.2729875818,
+        "1000": 1444823.783055479
+      }
+    },
+    "2050_SSP126": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 14030,
+      "n_segments_exposed": 383,
+      "exposed_quantity_per_rp": {
+        "1": 1233692.069207362,
+        "100": 1437404.9998233365,
+        "1000": 1497296.611995782
+      }
+    },
+    "2050_SSP245": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 14030,
+      "n_segments_exposed": 383,
+      "exposed_quantity_per_rp": {
+        "1": 1233692.069207362,
+        "100": 1437404.9998233365,
+        "1000": 1497296.611995782
+      }
+    },
+    "2050_SSP585": {
+      "time_horizon": "2050",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 14373,
+      "n_segments_exposed": 395,
+      "exposed_quantity_per_rp": {
+        "1": 1256008.4489578062,
+        "100": 1449594.4809096714,
+        "1000": 1549768.9357868107
+      }
+    },
+    "2100_SSP126": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP126",
+      "n_profile_rows": 15899,
+      "n_segments_exposed": 432,
+      "exposed_quantity_per_rp": {
+        "1": 1406414.3699937877,
+        "100": 1592275.7767571297,
+        "1000": 1662693.0869986888
+      }
+    },
+    "2100_SSP245": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP245",
+      "n_profile_rows": 16680,
+      "n_segments_exposed": 451,
+      "exposed_quantity_per_rp": {
+        "1": 1465078.0460662448,
+        "100": 1658110.006285039,
+        "1000": 1731556.4982917856
+      }
+    },
+    "2100_SSP585": {
+      "time_horizon": "2100",
+      "climate_scenario": "SSP585",
+      "n_profile_rows": 18085,
+      "n_segments_exposed": 476,
+      "exposed_quantity_per_rp": {
+        "1": 1603410.7456657307,
+        "100": 1764812.2098097168,
+        "1000": 1842717.3958363542
+      }
+    }
+  },
+  "river_protection": {
+    "method": "block5km_fill",
+    "fill_km": 5.0
+  },
+  "damagescanner_last_run": {
+    "version": "1.0.1",
+    "polygon_fix": true,
+    "commit": "f6599e00d732c0b41858f7c12c07f4039ed5de80",
+    "source": "https://github.com/VU-IVM/DamageScanner",
+    "hazards": [
+      "river",
+      "earthquake",
+      "windstorm"
+    ],
+    "at": "2026-11-20T14:29:40.329904+00:00"
+  }
+}

@@ -163,11 +163,16 @@ SCENARIO_LABEL = {
     # November 2026 range tests: x0.5-2 is sampled log-uniformly (median x1).
     "flood_absprot_ds_rp25to200": "River flood - protection sampled, RP 25-200",
     "flood_baseline_ds_sc0p5to2p0": "River flood - protection scaled, x0.5-2",
+    "flood_baseline_ds_sc0p75to1p33": "River flood - protection scaled, x0.75-1.33",
+    "coastal_baseline_ds_sc0p75to1p33": "Coastal flood - protection scaled, x0.75-1.33",
     "coastal_absprot_ds_rp25to200": "Coastal flood - protection sampled, RP 25-200",
     "coastal_baseline_ds_sc0p5to2p0": "Coastal flood - protection scaled, x0.5-2",
     "coastal_absprot_ds_slr_rp25to200": "Coastal flood - protection sampled, RP 25-200 + sea-level rise",
     "coastal_baseline_ds_slr_sc0p5to2p0": "Coastal flood - protection scaled, x0.5-2 + sea-level rise",
     "coastal_baseline_ds_slr_sc0p75to1p33": "Coastal flood - protection scaled, x0.75-1.33 + sea-level rise",
+    "coastal_baseline_ds_slr": "Coastal flood - protection scaled, x0-2 + sea-level rise",
+    "coastal_baseline_ds_slr_sc0p5to1p5": "Coastal flood - protection scaled, x0.5-1.5 + sea-level rise",
+    "coastal_absprot_ds_slr_rp10to100": "Coastal flood - protection sampled, RP 10-100 + sea-level rise",
     # The default earthquake scenario (since 2026-11-20): PGA bias x0.9-1.1, as for depth and gust.
     "earthquake_pga0p9to1p1": "Earthquake - PGA scaled, x0.9-1.1",
 }
@@ -199,11 +204,16 @@ SCENARIO_LABEL_SHORT = {
     "coastal_noprot_ds_slr": "Coastal flood (protection as recorded + SLR)",
     "flood_absprot_ds_rp25to200": "River flood (protection sampled, RP 25-200)",
     "flood_baseline_ds_sc0p5to2p0": "River flood (protection scaled, x0.5-2)",
+    "flood_baseline_ds_sc0p75to1p33": "River flood (protection scaled, x0.75-1.33)",
+    "coastal_baseline_ds_sc0p75to1p33": "Coastal flood (protection scaled, x0.75-1.33)",
     "coastal_absprot_ds_rp25to200": "Coastal flood (protection sampled, RP 25-200)",
     "coastal_baseline_ds_sc0p5to2p0": "Coastal flood (protection scaled, x0.5-2)",
     "coastal_absprot_ds_slr_rp25to200": "Coastal flood (protection sampled, RP 25-200 + SLR)",
     "coastal_baseline_ds_slr_sc0p5to2p0": "Coastal flood (protection scaled, x0.5-2 + SLR)",
     "coastal_baseline_ds_slr_sc0p75to1p33": "Coastal flood (protection scaled, x0.75-1.33 + SLR)",
+    "coastal_baseline_ds_slr": "Coastal flood (protection scaled, x0-2 + SLR)",
+    "coastal_baseline_ds_slr_sc0p5to1p5": "Coastal flood (protection scaled, x0.5-1.5 + SLR)",
+    "coastal_absprot_ds_slr_rp10to100": "Coastal flood (protection sampled, RP 10-100 + SLR)",
     "earthquake_pga0p9to1p1": "Earthquake (PGA x0.9-1.1)",
 }
 
