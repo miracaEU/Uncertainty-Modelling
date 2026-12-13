@@ -185,7 +185,7 @@ coastal rerun of the affected regions, not of the whole hazard.
 
 ### River and coastal treat "no recorded standard" differently
 
-River flood takes FLOPROS at face value: no record means unprotected. Coastal
+River flood takes the JRC protection map at face value: no record means unprotected. Coastal
 substitutes the country mean. The asymmetry is deliberate (October 2026) - in
 an uncertainty analysis, giving river flood a national-average standard
 mid-study would introduce a new assumption rather than measure an existing one.

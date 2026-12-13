@@ -30,7 +30,7 @@ country, because they are genuinely national quantities rather than one shared
 unknown: a single global protection return period answers "what if all of
 Europe had standard X", which is a sensitivity sweep, not an uncertainty
 representation. For a headline pan-European figure prefer the `_noprot_`
-scenarios, which retain the real per-feature FLOPROS/COASTPROS standards and
+scenarios, which retain the real per-feature JRC/COASTPROS standards and
 leave every remaining factor genuinely shared.
 
 Why not ema_workbench
@@ -122,7 +122,7 @@ CONTINUOUS_NOMINAL = {
     "depth_scale": 1.0,     # multiplicative, no-op at 1
     "pga_scale": 1.0,
     "gust_scale": 1.0,
-    "protection_scale": 1.0,  # 1 = exactly the FLOPROS/COASTPROS standard
+    "protection_scale": 1.0,  # 1 = exactly the JRC/COASTPROS standard
 }
 CATEGORICAL_NOMINAL = {
     "warming": "current",     # present-day climate
@@ -147,7 +147,7 @@ ORDER_ALIASES = {"slr": "warming"}
 #             p5-p95 in several combinations.
 #   recorded  pass None, which makes compute_risk fall back to
 #             data.prot_rp * protection_scale, i.e. each feature's own recorded
-#             FLOPROS value. This is the true no-op: the frozen state is then
+#             JRC/COASTPROS value. This is the true no-op: the frozen state is then
 #             identical to the _noprot_ treatment, so with protection ordered
 #             last every step before it reproduces the _noprot_ scenario and
 #             that scenario need not be run separately.
@@ -211,7 +211,7 @@ class FactorSpec:
     def nominal(self):
         if self.name == "protection_abs_rp" and PROTECTION_NOMINAL == "recorded":
             # None routes compute_risk to the per-feature recorded standard;
-            # no single float can express it, because FLOPROS varies by feature.
+            # no single float can express it, because the recorded standard varies by feature.
             return None
         if self.kind == "real":
             if self.name in CONTINUOUS_NOMINAL:
@@ -798,7 +798,7 @@ def main() -> None:
     parser.add_argument("--protection-nominal", choices=["midpoint", "recorded"],
                         default="midpoint",
                         help="frozen value of protection_abs_rp. 'recorded' uses each "
-                             "feature's own FLOPROS standard, which is the true no-op "
+                             "feature's own recorded standard, which is the true no-op "
                              "and makes the pre-protection steps reproduce the _noprot_ "
                              "scenario; 'midpoint' keeps the historical 102.5 yr.")
     parser.add_argument("--factor-order", nargs="+", default=None,

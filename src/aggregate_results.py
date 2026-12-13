@@ -197,15 +197,15 @@ SCENARIO_DESCRIPTIONS = [
                                       "x0.9-1.1) instead of the additive +/-0.5 m depth_offset - "
                                       "the two are otherwise identical, so a scenario and its _ds "
                                       "twin isolate the effect of how flood-depth error is modelled."),
-    ("flood_baseline", "River flood only. Protection = FLOPROS design standard x protection_scale "
+    ("flood_baseline", "River flood only. Protection = JRC design standard (Dottori et al., 2023) x protection_scale "
                         "(multiplier in [0, 2]). Additive depth error (depth_offset, +/-0.5 m)."),
     ("flood_baseline_ds", "As flood_baseline but depth error is multiplicative (depth_scale, x0.9-1.1)."),
     ("flood_absprot", "River flood only. Protection sampled as an ABSOLUTE return period "
                        "(protection_abs_rp, 5-200 years) applied uniformly to every feature, "
                        "replacing protection_scale - the only treatment that can move protection "
-                       "for a feature whose FLOPROS baseline is 0 (0 x anything = 0). Additive depth."),
+                       "for a feature whose recorded baseline is 0 (0 x anything = 0). Additive depth."),
     ("flood_absprot_ds", "As flood_absprot but depth error is multiplicative (depth_scale, x0.9-1.1)."),
-    ("flood_noprot", "River flood only. protection_scale held FIXED at 1.0 (exactly the FLOPROS "
+    ("flood_noprot", "River flood only. protection_scale held FIXED at 1.0 (exactly the JRC "
                       "standards), not sampled - isolates how much the other flood factors matter "
                       "once protection uncertainty is set aside. Additive depth."),
     ("flood_noprot_ds", "As flood_noprot but depth error is multiplicative (depth_scale, x0.9-1.1)."),
@@ -214,7 +214,7 @@ SCENARIO_DESCRIPTIONS = [
                      "multiplicative depth, reusing the IDENTICAL flood depth-damage curves (so a "
                      "coastal scenario's curve factors still read 'Flood: ...'). Differences: the "
                      "coastal hazard maps (streamed from the CoCLiCo STAC catalogue), the COASTPROS "
-                     "coastal protection standard instead of FLOPROS, and NO warming factor "
+                     "coastal protection standard instead of the JRC river standards, and NO warming factor "
                      "(the present-day scenarios; see the _slr scenarios for sea-level rise). "
                      "Coastal (non-landlocked) countries only - absent for e.g. LUX."),
     ("coastal_absprot_ds_slr / coastal_noprot_ds_slr", "The REPORTED coastal scenarios: as "
@@ -270,11 +270,11 @@ FACTOR_DESCRIPTIONS = [
     ("cost_level", "Reconstruction cost per unit, real-valued in [-1, 1]: -1 = the minimum cost "
                    "estimate, 0 = mean, +1 = maximum, piecewise-linear in between. Shared by "
                    "both hazards and every object type in the asset."),
-    ("protection_scale", "Multiplier on the FLOPROS flood protection design standard, [0, 2]. "
-                          "0 = no protection, 1 = FLOPROS estimate, 2 = double. baseline scenario only."),
+    ("protection_scale", "Multiplier on the recorded flood protection design standard (JRC / COASTPROS), [0, 2]. "
+                          "0 = no protection, 1 = recorded standard, 2 = double. baseline scenario only."),
     ("protection_abs_rp", "Absolute protection design standard in years, applied uniformly to every "
                            "feature regardless of its baseline. Flood/coastal '_absprot' scenarios "
-                           "sample [5, 200] (replacing FLOPROS/COASTPROS); the 'windstorm_absprot' "
+                           "sample [5, 200] (replacing JRC/COASTPROS); the 'windstorm_absprot' "
                            "scenario samples [25, 200] (replacing the fixed RP50)."),
     ("depth_offset", "Additive bias on river flood water depth, [-0.5, 0.5] metres. Can only shrink "
                       "or intensify damage within the already-mapped flood extent, not expand it. "

@@ -129,7 +129,7 @@ ACCENT = "#1c5cab"
 # --- scenario vocabulary, shared by every figure module ----------------------
 # One definition so a scenario reads the same everywhere. The study's internal
 # name "_noprot" is misleading in a figure: it does NOT mean protection is zero,
-# it means the protection standard is held at the value FLOPROS/COASTPROS
+# it means the protection standard is held at the value JRC/COASTPROS
 # actually records, instead of being sampled. The labels below say that plainly.
 # "_ds" twins use a multiplicative depth error rather than an additive offset;
 # they are the study defaults, so they carry the plain label and the additive
@@ -137,7 +137,7 @@ ACCENT = "#1c5cab"
 SCENARIO_LABEL = {
     "flood_absprot_ds": "River flood - protection sampled, RP 5-200",
     "flood_absprot": "River flood - protection sampled (add. depth err.)",
-    "flood_noprot_ds": "River flood - protection as recorded (FLOPROS)",
+    "flood_noprot_ds": "River flood - protection as recorded (JRC)",
     "flood_noprot": "River flood - protection as recorded (add. depth err.)",
     "flood_baseline_ds": "River flood - protection scaled, x0-2",
     "flood_baseline": "River flood - protection scaled (add. depth err.)",

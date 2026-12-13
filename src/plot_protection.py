@@ -2,7 +2,7 @@
 
 Two sources, two native resolutions:
 
-  river   FLOPROS (Scussolini et al., 2016), a 500 m raster that the model
+  river   JRC protection standards (Dottori et al., 2023), a 500 m raster that the model
           samples at asset centroids.
   coast   COASTPROS (van Maanen et al., 2025), tabulated per NUTS2 region.
 
@@ -38,10 +38,10 @@ LINE_BREAK = chr(10)
 CSV = PROJECT_ROOT / "overview_figures" / "scope" / "protection_standards.csv"
 
 DATA = Path("S:/eks510/projects/AssetRisk_PanEU/data")
-FLOPROS_RASTER = DATA / "floodProtection_v2019_paper3.tif"
+RIVER_RASTER = DATA / "floodProtection_v2019_paper3.tif"
 RP_COL = "MODELLED RETURN PERIOD"       # best covered of the four
 
-RIVER_REF = "River flood  -  based on FLOPROS (Scussolini et al., 2016)"
+RIVER_REF = "River flood  -  based on JRC (Dottori et al., 2023)"
 COAST_REF = "Coastal flood  -  based on COASTPROS (van Maanen et al., 2025)"
 
 # The 26 countries the coastal scenarios actually run, as NUTS country codes.
@@ -149,11 +149,11 @@ def coastal_applied():
     return regions[regions["CNTR_CODE"].isin(COASTAL_RUN) & on_coast].copy()
 
 
-def read_flopros(max_px: int = 1600):
+def read_river_protection(max_px: int = 1600):
     """The raster, decimated on read so a 7781 x 7978 grid stays plottable."""
     import rasterio
     from rasterio.enums import Resampling
-    with rasterio.open(FLOPROS_RASTER) as src:
+    with rasterio.open(RIVER_RASTER) as src:
         step = max(1, int(max(src.width, src.height) / max_px))
         out_h, out_w = src.height // step, src.width // step
         # Nearest, not average: averaging return periods across a boundary
@@ -176,7 +176,7 @@ def plot_native(out: Path) -> None:
                          "figure.facecolor": PAGE, "savefig.facecolor": PAGE,
                          "axes.facecolor": PAGE, "text.color": INK})
 
-    arr, extent = read_flopros()
+    arr, extent = read_river_protection()
     g = coastal_applied()
 
     geo = load_geometry()
@@ -278,7 +278,7 @@ def plot_native(out: Path) -> None:
                  x=0.012, ha="left", y=0.975)
     fig.text(0.012, 0.945, LINE_BREAK.join([
         "Design return period as this study applies it, each source at its own resolution: "
-        "FLOPROS as the 500 m raster sampled at asset centroids, COASTPROS as",
+        "JRC as the 500 m raster sampled at asset centroids, COASTPROS as",
         "the NUTS2 table. The coastal panel is drawn by the pipeline's own assignment function, "
         "so it is what the runs use rather than a redrawing of the published map.",
         "COASTPROS reports no modelled return period for 45 of its 165 regions: four Finnish "
@@ -363,7 +363,7 @@ def plot_country(df: pd.DataFrame, geo, out: Path) -> None:
                  x=0.012, ha="left", y=0.975)
     fig.text(0.012, 0.945, LINE_BREAK.join([
         "Median design return period across every asset in the country, as the model applies it "
-        "- the per-feature values sampled from FLOPROS and COASTPROS,",
+        "- the per-feature values sampled from JRC and COASTPROS,",
         "after each source's gaps have been filled. Hatching marks a country where some assets "
         "carry no standard at all; red marks one where most do not.",
     ]), fontsize=10.5, color=MUTED, va="top", linespacing=1.5)
@@ -378,7 +378,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--level", choices=("native", "country"), default="native",
                     help="native: each source at its own resolution (the "
-                         "FLOPROS raster and the COASTPROS NUTS2 table). "
+                         "JRC raster and the COASTPROS NUTS2 table). "
                          "country: the per-asset values the model applies, "
                          "aggregated to a country median.")
     ap.add_argument("--out", default=None, help="output PNG path")

@@ -40,10 +40,10 @@ Uncertainty factors (declared per-scenario in src/ema_model.py):
     warming           categorical: current / 1.5C / 2.0C / 3.0C / 4.0C (river)
     curve_<group>     one categorical per curve group with >1 curve option
     cost_level        -1 (min) .. 0 (mean) .. +1 (max) cost per unit (shared)
-    protection_scale  multiplier on the FLOPROS design return period (river)
+    protection_scale  multiplier on the JRC design return period (river)
     protection_abs_rp absolute return period (years), replaces protection_scale
                       when set - applied uniformly to every feature regardless
-                      of its FLOPROS baseline, so features FLOPROS marks as
+                      of its recorded baseline, so features the JRC map marks as
                       unprotected (baseline RP = 0) are actually swept too
                       (protection_scale's multiplicative 0 * x = 0 cannot do
                       that - see README "Method notes").
@@ -124,7 +124,7 @@ class ModelData:
 
     n_seg: int
     maxdam3: np.ndarray             # (n_seg, 3) min/mean/max EUR per unit
-    prot_rp: np.ndarray             # (n_seg,) FLOPROS river design RP (0 = unprotected)
+    prot_rp: np.ndarray             # (n_seg,) JRC river design RP (0 = unprotected)
     coast_prot_rp: np.ndarray       # (n_seg,) COASTPROS coastal design RP (0 = unprotected)
     class_idx: np.ndarray           # (n_seg,) index into report_classes
     report_classes: list[str]

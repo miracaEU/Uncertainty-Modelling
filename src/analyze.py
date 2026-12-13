@@ -177,7 +177,7 @@ def plot_ead_vs_protection(experiments, outcomes, protection_col: str, fig_dir: 
         ax.scatter(prot, ead, s=10, color=BLUE, alpha=0.5, linewidths=0)
 
     label = (
-        "protection standard scale (x FLOPROS design RP)" if protection_col == "protection_scale"
+        "protection standard scale (x recorded design RP)" if protection_col == "protection_scale"
         else "absolute protection standard (years)"
     )
     ax.set_xlabel(label)

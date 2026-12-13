@@ -5,16 +5,15 @@ coastal_baseline_ds_slr_sc0p5to2p0,"Exposed, never damaged",10
 coastal_baseline_ds_slr_sc0p5to2p0,No exposure,48
 coastal_baseline_ds_slr_sc0p5to2p0,Protection standard,46
 coastal_baseline_ds_slr_sc0p5to2p0,Vulnerability curve,46
-earthquake,Cost / max-damage,71
-earthquake,Hazard intensity,42
-earthquake,Vulnerability curve,236
-flood_baseline_ds_sc0p5to2p0,Climate warming,9
-flood_baseline_ds_sc0p5to2p0,Cost / max-damage,32
-flood_baseline_ds_sc0p5to2p0,"Exposed, never damaged",1
-flood_baseline_ds_sc0p5to2p0,No exposure,9
-flood_baseline_ds_sc0p5to2p0,"Planned, not run yet",243
-flood_baseline_ds_sc0p5to2p0,Protection standard,30
-flood_baseline_ds_sc0p5to2p0,Vulnerability curve,25
+earthquake_pga0p9to1p1,Cost / max-damage,96
+earthquake_pga0p9to1p1,Hazard intensity,9
+earthquake_pga0p9to1p1,Vulnerability curve,244
+flood_baseline_ds_sc0p5to2p0,Climate warming,26
+flood_baseline_ds_sc0p5to2p0,Cost / max-damage,78
+flood_baseline_ds_sc0p5to2p0,"Exposed, never damaged",9
+flood_baseline_ds_sc0p5to2p0,No exposure,30
+flood_baseline_ds_sc0p5to2p0,Protection standard,124
+flood_baseline_ds_sc0p5to2p0,Vulnerability curve,82
 windstorm,Cost / max-damage,34
 windstorm,"Exposed, never damaged",19
 windstorm,Hazard intensity,10

@@ -10,19 +10,22 @@ Every figure reads results already on disk; nothing is re-run.
     fig06  how much of the variance comes from factor interactions
     fig07  damage size against relative uncertainty
     fig08  width with and without sampled protection
-    fig09  where the pan-European range opens up along the modelling chain
 
 fig01, fig07 and fig08 are each drawn twice: with the p5-p95 range divided by the
 median, and in a *_mean version divided by the mean. The mean version also covers
 pairs whose median is zero, which have no median-based width.
 
-Coastal is the sea-level-rise scenario throughout, except fig09: no SLR cascade
-has been run yet, so that figure leaves coastal out instead of showing a
-present-day run.
+Default scenario per hazard (HAZARDS, shared by every paper script): river and
+coastal flood with the recorded protection standard x 0.5-2 (log-uniform),
+earthquake with PGA +/-10 %, windstorm at the fixed RP 50 design standard. Coastal
+is the sea-level-rise scenario throughout. fig08 compares sampled with not-sampled
+protection, so for windstorm it uses the sampled RP 25-200 standard
+(PROTECTION_SAMPLED) against the fixed RP 50.
 
-Sources: All_Sobol_Indices in MIRACA_uncertainty_study_summary.xlsx,
-overview_figures/ead_ranges/EAD_Ranges.csv and results/cascade/workflow-35e52770.
-Each figure's numbers are written to paper/data/.
+Sources: convergence/bootstrap_factors.csv (point S1 and ST per factor, each
+combination at the largest N it was run at, newest archive there) and
+paper/data/ead_quantiles.parquet (src/paper_ead_samples.py). Each figure's numbers
+are written to paper/data/.
 
 Usage:
     python -m src.plot_paper_infra
@@ -38,8 +41,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import pyarrow.parquet as pq
 from matplotlib.colors import LinearSegmentedColormap, ListedColormap
+from matplotlib.legend_handler import HandlerLine2D
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter, NullLocator
@@ -47,16 +50,15 @@ from matplotlib.text import Text
 from matplotlib.transforms import Bbox
 
 from .paths import PROJECT_ROOT
-from .plot_drivers import COLORS, OUTCOME, SHEET, WORKBOOK_NAME, category
+from .plot_drivers import COLORS, category
 
 OUT = PROJECT_ROOT / "paper"
 DATA = OUT / "data"
 SUPP = OUT / "supplement"
+QUANTILES = DATA / "ead_quantiles.parquet"
+FACTORS = PROJECT_ROOT / "convergence" / "bootstrap_factors.csv"
+# Older range table, read only if a path is passed to load_ranges explicitly.
 RANGES_CSV = PROJECT_ROOT / "overview_figures" / "ead_ranges" / "EAD_Ranges.csv"
-# Flood, coastal (SLR) and wind scenarios only, including the November 2026 treatments
-# and the river reruns with the 5 km protection. Only fig08 ..._all_treatments reads it.
-RANGES_TREATMENTS_CSV = PROJECT_ROOT / "overview_figures" / "ead_ranges_20261117" / "EAD_Ranges.csv"
-CASCADE_DIR = PROJECT_ROOT / "results" / "cascade" / "workflow-35e52770"
 
 SECTORS = {
     "Transport": ["roads", "rail", "airports", "ports"],
@@ -69,15 +71,22 @@ SECTOR_OF = {a: s for s, group in SECTORS.items() for a in group}
 ASSET_LABEL = {a: a.capitalize() for a in ASSETS}
 
 HAZARDS = {
-    "River flood": "flood_absprot_ds",
-    "Coastal flood": "coastal_absprot_ds_slr",
+    "River flood": "flood_baseline_ds_sc0p5to2p0",
+    "Coastal flood": "coastal_baseline_ds_slr_sc0p5to2p0",
     "Earthquake": "earthquake_pga0p9to1p1",
-    "Windstorm": "windstorm_absprot",
+    "Windstorm": "windstorm",
 }
 NOPROT = {
     "River flood": "flood_noprot_ds",
     "Coastal flood": "coastal_noprot_ds_slr",
     "Windstorm": "windstorm",
+}
+# fig08: protection sampled, against NOPROT. The default wind scenario does not
+# sample protection, so wind compares the sampled RP 25-200 standard instead.
+PROTECTION_SAMPLED = {
+    "River flood": HAZARDS["River flood"],
+    "Coastal flood": HAZARDS["Coastal flood"],
+    "Windstorm": "windstorm_absprot",
 }
 
 DRIVERS = [
@@ -148,8 +157,23 @@ def set_style() -> None:
 # Data
 # ---------------------------------------------------------------------------
 
-def load_ranges(path=RANGES_CSV) -> pd.DataFrame:
-    ranges = pd.read_csv(path)
+def load_ranges(path=None) -> pd.DataFrame:
+    """Per combination: mean, median, p5..p95, w90 = p95 - p5, w90_rel = w90 / median.
+
+    From the quantile cache by default (EUR/yr); `path` reads an EAD_Ranges.csv instead.
+    """
+    if path is not None:
+        ranges = pd.read_csv(path)
+    else:
+        q = pd.read_parquet(QUANTILES, columns=["country", "asset", "scenario", "mean", "zero_share",
+                                                "n_draws", "q0050", "q0250", "q0500", "q0750", "q0950"])
+        ranges = pd.DataFrame({
+            "country": q.country, "asset": q.asset, "scenario": q.scenario, "mean": q["mean"],
+            "median": q.q0500, "p5": q.q0050, "p25": q.q0250, "p50": q.q0500, "p75": q.q0750,
+            "p95": q.q0950, "zero_fraction": q.zero_share, "n": q.n_draws})
+        ranges["w90"] = ranges.p95 - ranges.p5
+        ranges["w90_rel"] = ranges.w90 / ranges["median"].where(ranges["median"] > 0)
+        path = QUANTILES
     if ranges.duplicated(["country", "asset", "scenario"]).any():
         raise SystemExit(f"Duplicate combinations in {path}")
     ranges["w90_mean"] = ranges["w90"] / ranges["mean"].where(ranges["mean"] > 0)
@@ -157,11 +181,25 @@ def load_ranges(path=RANGES_CSV) -> pd.DataFrame:
 
 
 def load_sobol() -> pd.DataFrame:
-    """One row per factor on total EAD, dropping combinations with no variance."""
-    sobol = pd.read_excel(PROJECT_ROOT / WORKBOOK_NAME, sheet_name=SHEET)
-    sobol = sobol[sobol["outcome"] == OUTCOME].copy()
+    """One row per factor with point S1 and ST on total EAD, dropping combinations with no variance.
+
+    Each combination is read at the largest N it was run at, from the newest archive at
+    that N - the archive whose indices convergence_tests checked against its
+    _sobol_indices.csv. Negative point estimates (sampling noise) are clipped to zero
+    for ST; fig06 clips S1 itself.
+    """
+    f = pd.read_csv(FACTORS, usecols=["country", "asset", "scenario", "n", "archive", "index",
+                                      "factor_code", "point"])
     key = ["country", "asset", "scenario"]
-    sobol = sobol[sobol.groupby(key)["ST"].transform("sum") > 0]
+    st = f[f["index"] == "ST"]
+    newest = st.groupby(key + ["n"]).archive.transform("max")
+    st = st[st.archive == newest]
+    chosen = st[st.n == st.groupby(key).n.transform("max")].archive.unique()
+    f = f[f.archive.isin(chosen)]
+    sobol = (f.pivot_table(index=key + ["factor_code"], columns="index", values="point")
+             .reset_index().rename_axis(columns=None))
+    sobol["ST"] = sobol["ST"].clip(lower=0)
+    sobol = sobol[sobol.groupby(key)["ST"].transform("sum") > 0].copy()
     sobol["driver"] = sobol["factor_code"].map(category)
     unknown = set(sobol["driver"]) - set(DRIVERS)
     if unknown:
@@ -230,6 +268,30 @@ def save(fig, name: str, folder=OUT) -> None:
     print(f"  wrote {name}.png")
 
 
+class VerticalTick(HandlerLine2D):
+    """Legend handle drawn as a short vertical bar, like the median ticks in the plots.
+
+    Keeps the line's colour, width and path effects (the outline of the treatment ticks).
+    """
+
+    def create_artists(self, legend, orig_handle, xdescent, ydescent, width, height, fontsize, trans):
+        x = width / 2 - xdescent
+        tick = Line2D([x, x], [-ydescent - 0.15 * height, height * 1.15 - ydescent],
+                      color=orig_handle.get_color(), lw=orig_handle.get_linewidth(),
+                      solid_capstyle="butt", path_effects=orig_handle.get_path_effects())
+        tick.set_transform(trans)
+        return [tick]
+
+
+def median_handle(color=INK, lw=1.5, path_effects=None, label="Median across countries") -> Line2D:
+    return Line2D([], [], color=color, lw=lw, label=label, path_effects=path_effects or [])
+
+
+def median_legend_map(handles) -> dict:
+    """handler_map entry for every median handle in `handles`."""
+    return {h: VerticalTick() for h in handles if h.get_label() == "Median across countries"}
+
+
 def driver_legend(fig, y: float = 1.0, drivers=DRIVERS) -> None:
     handles = [Patch(facecolor=COLORS[d], label=DRIVER_LABEL[d]) for d in drivers]
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, y),
@@ -282,11 +344,11 @@ def fig_width(ranges: pd.DataFrame, metric: WidthMetric) -> None:
     fig.supxlabel(metric.label, fontsize=8, color=INK_2, y=-0.03)
     handles = [Line2D([], [], ls="", marker="o", ms=4, color=c, label=s)
                for s, c in SECTOR_COLOR.items()]
-    handles.append(Line2D([], [], color=INK, lw=1.5, label="Median across countries"))
+    handles.append(median_handle())
     if n_off_scale:
         handles.append(Line2D([], [], ls="", marker=">", ms=4, color=MUTED, label="Off scale"))
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.93), ncol=len(handles),
-               handletextpad=0.3, columnspacing=1.6)
+               handletextpad=0.3, columnspacing=1.6, handler_map=median_legend_map(handles))
     print(f"  fig01{metric.suffix}: {n_off_scale} country values beyond the axis")
     save(fig, f"fig01_uncertainty_width{metric.suffix}")
     pd.DataFrame(rows).to_csv(DATA / f"fig01_uncertainty_width{metric.suffix}.csv", index=False)
@@ -609,7 +671,7 @@ def fig_protection_effect(ranges, metric: WidthMetric) -> None:
     column, on_col, off_col = metric.column, f"{metric.column}_on", f"{metric.column}_off"
     for ax, (hazard, off_scenario) in zip(axes, NOPROT.items()):
         key = ["country", "asset"]
-        on = ranges[(ranges["scenario"] == HAZARDS[hazard]) & (ranges[metric.base] > 0)]
+        on = ranges[(ranges["scenario"] == PROTECTION_SAMPLED[hazard]) & (ranges[metric.base] > 0)]
         off = ranges[(ranges["scenario"] == off_scenario) & (ranges[metric.base] > 0)]
         both = on[key + [column]].merge(off[key + [column]], on=key, suffixes=("_on", "_off"))
         table = both.groupby("asset")[[on_col, off_col]].median().reindex(ASSETS).dropna()
@@ -629,11 +691,14 @@ def fig_protection_effect(ranges, metric: WidthMetric) -> None:
         ax.set_axisbelow(True)
         ax.set_title(hazard)
         asset_axis(ax, positions, labels=ax is axes[0])
-        rows.append(table.assign(hazard=hazard).reset_index())
+        rows.append(table.assign(hazard=hazard, scenario_on=PROTECTION_SAMPLED[hazard],
+                                 scenario_off=off_scenario).reset_index())
     fig.supxlabel(metric.label, fontsize=8, color=INK_2, y=-0.03)
-    handles = [Line2D([], [], ls="", marker="o", ms=5, color=on_color, label="Protection sampled"),
-               Line2D([], [], ls="", marker="o", ms=5, color=off_color, label="Protection not sampled")]
-    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.93), ncol=2,
+    handles = [Line2D([], [], ls="", marker="o", ms=5, color=on_color,
+                      label="Protection sampled (floods: recorded × 0.5–2; wind: RP 25–200)"),
+               Line2D([], [], ls="", marker="o", ms=5, color=off_color,
+                      label="Not sampled (floods: as recorded; wind: fixed RP 50)")]
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.93), ncol=1,
                handletextpad=0.3)
     save(fig, f"fig08_protection_effect{metric.suffix}")
     pd.concat(rows).to_csv(DATA / f"fig08_protection_effect{metric.suffix}.csv", index=False)
@@ -703,39 +768,6 @@ def fig_protection_treatments(ranges, metric: WidthMetric) -> None:
     pd.DataFrame(rows).to_csv(DATA / f"{name}.csv", index=False)
 
 
-def fig_cascade() -> None:
-    """fig09: each modelling stage's share of the final pan-European p5-p95 width."""
-    tables, rows, negative = {}, [], []
-    for hazard in ("River flood", "Earthquake", "Windstorm"):
-        scenario = HAZARDS[hazard]
-        table = {}
-        for asset in ASSETS:
-            path = CASCADE_DIR / f"{asset}_{scenario}_cascade.parquet"
-            if not path.exists():
-                continue
-            df = pq.read_table(path, columns=["scope", "step", "factor_added", "total_EAD_MEUR"],
-                               filters=[("scope", "==", "eu_sum")]).to_pandas()
-            grouped = df.groupby(["step", "factor_added"])["total_EAD_MEUR"]
-            stats = grouped.quantile([0.05, 0.95]).unstack().reset_index().sort_values("step")
-            stats["width"] = stats[0.95] - stats[0.05]
-            stats["gain"] = stats["width"].diff()
-            stats = stats[stats["factor_added"] != ""]
-            stats["driver"] = stats["factor_added"].map(category)
-            final = stats["width"].iloc[-1]
-            gains = stats.groupby("driver")["gain"].sum()
-            negative.append({"hazard": hazard, "asset": asset,
-                             "negative_share": float(-gains.clip(upper=0).sum() / final)})
-            gains = gains.clip(lower=0)
-            table[asset] = gains / gains.sum()
-        tables[hazard] = pd.DataFrame(table).T.reindex(index=ASSETS, columns=DRIVERS).fillna(0.0)
-        rows.append(tables[hazard].assign(hazard=hazard).reset_index())
-    stacked_panels(tables, "fig09_pan_european_cascade",
-                   xlabel="Share of the pan-European p5–p95 range (%)")
-    pd.concat(rows).to_csv(DATA / "fig09_pan_european_cascade.csv", index=False)
-    worst = max(negative, key=lambda item: item["negative_share"])
-    print(f"  cascade: largest narrowing step {worst}")
-
-
 def main() -> None:
     set_style()
     for folder in (OUT, DATA, SUPP):
@@ -747,17 +779,11 @@ def main() -> None:
         fig_size_vs_width(ranges, metric)
         fig_size_vs_width(ranges, metric, shared=True)
         fig_protection_effect(ranges, metric)
-    if RANGES_TREATMENTS_CSV.exists():
-        treatments = load_ranges(RANGES_TREATMENTS_CSV)
-        for metric in (BY_MEDIAN, BY_MEAN):
-            fig_protection_treatments(treatments, metric)
-    else:
-        print(f"  skipped fig08 ..._all_treatments: no {RANGES_TREATMENTS_CSV}")
+        fig_protection_treatments(ranges, metric)
     fig_drivers(sobol, ranges)
     fig_top_driver(sobol, ranges)
     fig_infra_vs_country(sobol, ranges)
     fig_interactions(sobol)
-    fig_cascade()
 
 
 if __name__ == "__main__":

@@ -1,29 +1,29 @@
-asset,w90_rel_on,w90_rel_off,hazard
-roads,7.280093656385259,3.039995562747145,River flood
-rail,8.558215344050732,4.457944771444074,River flood
-airports,5.83602838969324,1.045318576182037,River flood
-ports,6.163736730246656,0.9981775512283704,River flood
-power,12.55254200915032,8.767200488868355,River flood
-gas,7.388704854107947,3.2525705659475435,River flood
-oil,6.206702260077454,2.326959848584917,River flood
-telecom,5.718020830747508,1.1749645567104572,River flood
-education,6.579424050164177,2.664594654530776,River flood
-healthcare,5.9547483593837525,1.9075209120756795,River flood
-roads,7.967379159972101,3.8418886955272384,Coastal flood
-rail,8.42342942544849,4.55480877439499,Coastal flood
-airports,6.007857247776595,2.482891470840844,Coastal flood
-ports,5.7444701510793195,0.6875017332668658,Coastal flood
-power,13.513379611484524,13.123319915692568,Coastal flood
-gas,7.6242506937469665,3.719044431911179,Coastal flood
-oil,6.65737003469633,2.023006268157748,Coastal flood
-telecom,5.457927122049802,1.1276256848003272,Coastal flood
-education,7.286455742307306,2.9918586434277,Coastal flood
-healthcare,6.135592092429774,2.490010190790345,Coastal flood
-rail,28.046966290031577,33.292464802594424,Windstorm
-airports,58.30105423271768,63.96294459376933,Windstorm
-power,5.975863040696723,5.270078283110273,Windstorm
-gas,90.21476051844039,130.7498008921707,Windstorm
-oil,91.7440167050686,129.78686716886048,Windstorm
-telecom,21.59468244680644,22.858333675238356,Windstorm
-education,212.87904274241708,315.31670931199733,Windstorm
-healthcare,138.31253836150177,190.1057335011125,Windstorm
+asset,w90_rel_on,w90_rel_off,hazard,scenario_on,scenario_off
+roads,4.0175831559241235,3.049494609261051,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+rail,5.40168816929347,4.4478420496898945,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+airports,1.9288815342842889,1.0467098124238357,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+ports,2.180941063810836,1.0459590273873627,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+power,8.867644683196524,8.541888053469963,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+gas,4.317527128841824,3.4308226299557045,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+oil,3.4968391997743353,2.3220834902956367,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+telecom,2.110885798914655,1.2547835769176778,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+education,3.5218667273942654,2.6561938127893674,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+healthcare,2.675247507492756,1.9169243182824012,River flood,flood_baseline_ds_sc0p5to2p0,flood_noprot_ds
+roads,4.829061479581451,3.841888695527239,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+rail,5.2688707347782335,4.554808774394999,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+airports,2.876993224005199,2.213657658180253,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+ports,1.5005622084704435,0.6805206056133057,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+power,12.139460391372912,13.12331991569264,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+gas,4.544233668973213,3.7190444319111817,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+oil,2.7611352482820974,2.0230062681577485,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+telecom,1.6842472550663936,1.1276256848003272,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+education,3.752179200377153,2.9918586434277006,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+healthcare,3.0739024650075284,2.490010190790349,Coastal flood,coastal_baseline_ds_slr_sc0p5to2p0,coastal_noprot_ds_slr
+rail,28.04696629003159,33.292464802594445,Windstorm,windstorm_absprot,windstorm
+airports,58.423911518459725,63.436662211271624,Windstorm,windstorm_absprot,windstorm
+power,6.079107046609578,5.280558803581072,Windstorm,windstorm_absprot,windstorm
+gas,89.91717667328305,130.61714557587004,Windstorm,windstorm_absprot,windstorm
+oil,97.11457030809213,138.4037194730019,Windstorm,windstorm_absprot,windstorm
+telecom,21.594682446806473,22.858333675238384,Windstorm,windstorm_absprot,windstorm
+education,216.7906070294283,318.12506733242765,Windstorm,windstorm_absprot,windstorm
+healthcare,136.89696349649606,189.53308880019796,Windstorm,windstorm_absprot,windstorm

@@ -5,7 +5,7 @@ are studied independently so their uncertainty structures don't mix).
 The fifteen scenarios:
 
   River flood (six - three protection treatments x two depth treatments):
-    flood_baseline        Protection = FLOPROS design standard x protection_scale
+    flood_baseline        Protection = JRC design standard x protection_scale
                           (multiplier in [0, 2]). Depth error additive:
                           depth_offset in [-0.5, +0.5] m.
     flood_baseline_ds     Same protection, but depth error MULTIPLICATIVE:
@@ -15,10 +15,10 @@ The fifteen scenarios:
                           (protection_abs_rp in [5, 200] years) applied uniformly
                           to every feature, replacing protection_scale entirely.
                           Unlike the multiplier, this actually varies protection
-                          for features FLOPROS marks as unprotected (baseline
+                          for features the JRC map marks as unprotected (baseline
                           RP=0). Additive depth error.
     flood_absprot_ds      Same absolute protection, multiplicative depth error.
-    flood_noprot          Protection held fixed at FLOPROS (protection_scale=1.0,
+    flood_noprot          Protection held fixed at the JRC map (protection_scale=1.0,
                           not sampled), isolating the other flood factors.
                           Additive depth error.
     flood_noprot_ds       Same fixed protection, multiplicative depth error.
@@ -193,7 +193,7 @@ _COASTAL_SCENARIOS = {
 # folder and figure label for free, and no existing result is overwritten.
 # Variants stay out of DEFAULT_SCENARIOS, so an ordinary run never picks them up.
 #
-#   scale - multiplier on the recorded FLOPROS/COASTPROS standard per feature
+#   scale - multiplier on the recorded JRC/COASTPROS standard per feature
 #           (1.0 = exactly the recorded value), so the standard is perturbed
 #           rather than replaced.
 #   abs   - one return period replacing the standard outright, everywhere.
@@ -436,7 +436,7 @@ def _build_water_model(cfg: dict, asset_cfg: AssetConfig, scenario: str, hazard:
         # sea-level rise is a separate (SSP-horizon) mechanism not modelled here.
         uncertainties.append(CategoricalParameter("warming", list(WARMING_LEVELS.keys())))
 
-    # protection treatment (against FLOPROS for river, COASTPROS for coastal -
+    # protection treatment (against the JRC standards for river, COASTPROS for coastal -
     # same parameter names, the baseline differs inside compute_risk)
     if prot_kind == "scale":
         lo, hi = protection_range(scenario, "scale")

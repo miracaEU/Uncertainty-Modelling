@@ -1,8 +1,8 @@
 # River flood with the new protection standards: line and point assets (prepared 2026-11-11)
 
-River protection is now the 5 km FLOPROS block mean under each asset's centroid, exactly as MIRACA's
+River protection is now the 5 km block mean of the JRC protection raster under each asset's centroid, exactly as MIRACA's
 AssetRisk_PanEU reads it, and where that block has no data, the nearest protected block whose edge is within
-5 km (`src/river_protection.py`). It replaces the 500 m FLOPROS pixel. The 52 exposed road assets still at 0
+5 km (`src/river_protection.py`). It replaces the 500 m raster pixel. The 52 exposed road assets still at 0
 after the fill (Norway, Iceland, Finland) stay at 0.
 
 This round covers **roads, rail and telecom**, the asset types with only line and point features. Polygon

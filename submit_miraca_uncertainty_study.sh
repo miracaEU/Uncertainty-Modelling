@@ -37,7 +37,7 @@
 #               then chain the summary - use after a partial run / a code fix
 #   recoastal   recompute ONLY the coastal scenario (Stage 2, forced) for the
 #               finished combos in coastal_rerun.txt - after a coastal RP change
-#   addscen     back-fill newly-added scenarios (default the FLOPROS-fixed
+#   addscen     back-fill newly-added scenarios (default the protection-fixed
 #               flood_noprot_ds / coastal_noprot_ds) across all combos, Stage 2
 #               only; override the set with SCEN="..."
 #   restage1    redo Stage 1 for listed combos that already have results:
@@ -616,7 +616,7 @@ SLURM
 addscen)
     # ── Back-fill one or more scenarios across EVERY combo (Stage 2 only) ─────
     # For scenarios that were added to the study after the first run (default:
-    # the FLOPROS-fixed protection variants flood_noprot_ds / coastal_noprot_ds,
+    # the protection-fixed protection variants flood_noprot_ds / coastal_noprot_ds,
     # which drop the protection standard as a Sobol factor). These have no
     # archives yet, so NO --force is needed - run_study just computes the missing
     # scenarios and skips everything already done. Scenarios that don't apply to a

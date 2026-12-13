@@ -1,7 +1,8 @@
 """Top driver, uncertainty width and driver pies for two scenario sets -> paper/scenario_sets/.
 
-    default          one scenario per hazard: river and coastal (SLR) with the recorded
-                     protection standard x 0.5-2, earthquake, windstorm at the fixed
+    default          one scenario per hazard, the paper default (plot_paper_infra.HAZARDS):
+                     river and coastal (SLR) with the recorded protection standard
+                     x 0.5-2, earthquake with PGA +/-10 %, windstorm at the fixed
                      RP 50 design standard
     all_treatments   every protection treatment that has been run or is planned: river
                      and coastal x {sampled RP 5-200, sampled RP 25-200, recorded x 0.5-2,
@@ -24,9 +25,8 @@ Figures in each folder:
                                   figure, all hazards; all_treatments: one per hazard
 
 "Planned, not run yet" is a combination that runs under another scenario of the same
-hazard but not yet under this one: the river x 0.5-2 and x 0.75-1.33 runs and the
-unprotected windstorm runs exist for line and point assets only, and the polygon
-types follow after the DamageScanner polygon fix.
+hazard but not yet under this one. Since the polygon-fix batch (November 2026) every
+scenario has run for every applicable pair, so it should no longer appear.
 
 Sources: convergence/bootstrap_factors.csv (point ST per factor, each combination at
 the largest N it was run at, newest archive) and paper/data/ead_quantiles.parquet
@@ -53,14 +53,14 @@ from . import plot_maps as pm
 from .ema_model import SCENARIO_HAZARD
 from .paths import PROJECT_ROOT
 from .plot_drivers import COLORS, category
-from .plot_paper_infra import (ASSET_LABEL, ASSETS, DRIVER_LABEL, DRIVERS, FULL_WIDTH, GRID, INK_2, OUT, save,
+from .plot_paper_infra import (ASSET_LABEL, ASSETS, DRIVER_LABEL, DRIVERS, FULL_WIDTH, GRID, HAZARDS, INK_2, OUT, save,
                                set_style)
 from .plot_paper_ranges import QUANTILES, legend_above
 
 FOLDER = OUT / "scenario_sets"
 FACTORS = PROJECT_ROOT / "convergence" / "bootstrap_factors.csv"
 
-DEFAULT = ["flood_baseline_ds_sc0p5to2p0", "coastal_baseline_ds_slr_sc0p5to2p0", "earthquake_pga0p9to1p1", "windstorm"]
+DEFAULT = list(HAZARDS.values())
 ALL = ["flood_absprot_ds", "flood_absprot_ds_rp25to200", "flood_baseline_ds_sc0p5to2p0",
        "flood_baseline_ds_sc0p75to1p33", "flood_noprot_ds",
        "coastal_absprot_ds_slr", "coastal_absprot_ds_slr_rp25to200", "coastal_baseline_ds_slr_sc0p5to2p0",

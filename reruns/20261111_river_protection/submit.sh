@@ -1,5 +1,5 @@
 #!/bin/bash
-# River flood with the 5 km FLOPROS blocks + 5 km fill (src/river_protection.py),
+# River flood with the 5 km JRC protection blocks + 5 km fill (src/river_protection.py),
 # for roads, rail and telecom. Generated 2026-11-11; see README.md.
 #   DRY=1 bash reruns/20261111_river_protection/submit.sh    # checks + preview
 #   bash reruns/20261111_river_protection/submit.sh          # submit

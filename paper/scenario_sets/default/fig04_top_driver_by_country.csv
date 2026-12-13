@@ -1,906 +1,1120 @@
 scenario,country,asset,driver,share
-earthquake,LIE,gas,Vulnerability curve,0.9160360570743261
+earthquake_pga0p9to1p1,LIE,gas,Vulnerability curve,0.9643879237749945
+earthquake_pga0p9to1p1,LTU,gas,Vulnerability curve,0.9570367984664367
+earthquake_pga0p9to1p1,AND,roads,Vulnerability curve,0.954412395235002
+earthquake_pga0p9to1p1,MKD,gas,Vulnerability curve,0.9508121991990924
+earthquake_pga0p9to1p1,BGR,gas,Vulnerability curve,0.9462625905777106
+earthquake_pga0p9to1p1,EST,gas,Vulnerability curve,0.9383013078646547
+earthquake_pga0p9to1p1,SVK,oil,Vulnerability curve,0.9284463688113346
+earthquake_pga0p9to1p1,HRV,gas,Vulnerability curve,0.9173805101913701
+earthquake_pga0p9to1p1,NOR,roads,Vulnerability curve,0.9114724706055599
+earthquake_pga0p9to1p1,ALB,gas,Vulnerability curve,0.9111140396234491
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,ports,Protection standard,0.9108636962058546
-earthquake,LTU,gas,Vulnerability curve,0.9074283279862925
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,ports,Protection standard,0.9041239551458253
-earthquake,AND,roads,Vulnerability curve,0.8979032560444336
+earthquake_pga0p9to1p1,GBR,roads,Vulnerability curve,0.8979569992208575
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,telecom,Climate warming,0.8971236962048545
-earthquake,NOR,roads,Vulnerability curve,0.8944790869353672
+earthquake_pga0p9to1p1,LVA,gas,Vulnerability curve,0.8960473221279658
+earthquake_pga0p9to1p1,LVA,roads,Vulnerability curve,0.8890076722503932
+earthquake_pga0p9to1p1,DNK,roads,Vulnerability curve,0.8857582256488395
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,telecom,Climate warming,0.8850631010731727
-earthquake,GBR,roads,Vulnerability curve,0.8849614253817832
-earthquake,MKD,gas,Vulnerability curve,0.8836269802781324
-earthquake,BGR,gas,Vulnerability curve,0.8795298406770917
+earthquake_pga0p9to1p1,IRL,telecom,Cost / max-damage,0.8837438773301662
+earthquake_pga0p9to1p1,DNK,telecom,Cost / max-damage,0.883735644821956
+earthquake_pga0p9to1p1,IRL,roads,Vulnerability curve,0.8833164496314437
+earthquake_pga0p9to1p1,LUX,roads,Vulnerability curve,0.8819910097980207
+earthquake_pga0p9to1p1,EST,roads,Vulnerability curve,0.8794040869894889
+earthquake_pga0p9to1p1,LTU,roads,Vulnerability curve,0.8788508765822934
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,ports,Protection standard,0.876319854478282
-earthquake,DNK,roads,Vulnerability curve,0.8741622224985692
+flood_baseline_ds_sc0p5to2p0,NOR,airports,Protection standard,0.8756511894599515
 windstorm,NLD,telecom,Vulnerability curve,0.8734324187704342
 windstorm,DNK,telecom,Vulnerability curve,0.8727488352983266
-earthquake,IRL,roads,Vulnerability curve,0.8714765438307233
+earthquake_pga0p9to1p1,SWE,roads,Vulnerability curve,0.8727329835182634
+earthquake_pga0p9to1p1,FIN,roads,Vulnerability curve,0.8717930540549182
+earthquake_pga0p9to1p1,SRB,gas,Vulnerability curve,0.8692379466205352
 windstorm,GBR,telecom,Vulnerability curve,0.8682671147531577
 windstorm,IRL,telecom,Vulnerability curve,0.8678320632827654
+earthquake_pga0p9to1p1,NLD,roads,Vulnerability curve,0.8675351570307891
 windstorm,DEU,telecom,Vulnerability curve,0.866425770904636
-earthquake,LVA,roads,Vulnerability curve,0.863037386953769
+earthquake_pga0p9to1p1,MLT,roads,Vulnerability curve,0.8634182753577646
+earthquake_pga0p9to1p1,CZE,roads,Vulnerability curve,0.8629874119490026
 coastal_baseline_ds_slr_sc0p5to2p0,EST,ports,Protection standard,0.8629404680389973
 windstorm,LUX,telecom,Vulnerability curve,0.8621969826434768
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,ports,Protection standard,0.8620559738733934
-earthquake,LTU,roads,Vulnerability curve,0.8620226458859459
-earthquake,LUX,roads,Vulnerability curve,0.8618479674981432
 windstorm,SWE,telecom,Vulnerability curve,0.8617720421840969
 windstorm,POL,telecom,Vulnerability curve,0.8616924014692862
+earthquake_pga0p9to1p1,BEL,roads,Vulnerability curve,0.8606658560730148
 windstorm,ISL,telecom,Vulnerability curve,0.8591279581334413
-earthquake,FIN,roads,Vulnerability curve,0.8576413514967597
-earthquake,EST,gas,Vulnerability curve,0.8561367701788085
+earthquake_pga0p9to1p1,POL,roads,Vulnerability curve,0.8585748117545474
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,ports,Protection standard,0.8550375243114456
+flood_baseline_ds_sc0p5to2p0,AUT,airports,Protection standard,0.8546375551530043
 windstorm,BEL,telecom,Vulnerability curve,0.8546306831556932
-earthquake,EST,roads,Vulnerability curve,0.8545124550399128
+earthquake_pga0p9to1p1,ISL,power,Cost / max-damage,0.8545558630487127
 windstorm,NOR,telecom,Vulnerability curve,0.853510493010694
-earthquake,SWE,roads,Vulnerability curve,0.8527521386899385
-earthquake,SVK,oil,Vulnerability curve,0.8513599562534538
+earthquake_pga0p9to1p1,FRA,roads,Vulnerability curve,0.8524714359591281
 windstorm,FRA,telecom,Vulnerability curve,0.8493879237375379
-earthquake,CZE,roads,Vulnerability curve,0.8459712764682181
-earthquake,POL,roads,Vulnerability curve,0.8431727421326585
-earthquake,NLD,roads,Vulnerability curve,0.8396924880872992
+earthquake_pga0p9to1p1,ALB,power,Cost / max-damage,0.8483129180569966
+flood_baseline_ds_sc0p5to2p0,ESP,ports,Protection standard,0.8470133113894615
+earthquake_pga0p9to1p1,ISL,roads,Vulnerability curve,0.8451879254111196
+earthquake_pga0p9to1p1,PRT,roads,Vulnerability curve,0.8436729899991302
+earthquake_pga0p9to1p1,IRL,ports,Vulnerability curve,0.841298210703214
+earthquake_pga0p9to1p1,DNK,ports,Vulnerability curve,0.8411066957974456
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,ports,Protection standard,0.8391830283126097
+earthquake_pga0p9to1p1,CHE,roads,Vulnerability curve,0.8373770062839994
+earthquake_pga0p9to1p1,HUN,roads,Vulnerability curve,0.8365321727184768
+earthquake_pga0p9to1p1,LVA,oil,Vulnerability curve,0.8336979942643831
 windstorm,AUT,telecom,Vulnerability curve,0.8336393842256092
+earthquake_pga0p9to1p1,FIN,ports,Vulnerability curve,0.8332999581549286
+earthquake_pga0p9to1p1,SVK,roads,Vulnerability curve,0.8327234632576769
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,ports,Protection standard,0.8324333530593186
+earthquake_pga0p9to1p1,DEU,roads,Vulnerability curve,0.8307358165576164
 windstorm,CZE,telecom,Vulnerability curve,0.8301137868079612
 windstorm,ESP,telecom,Vulnerability curve,0.8282313841506859
+earthquake_pga0p9to1p1,HRV,roads,Vulnerability curve,0.8281956870258146
 windstorm,AND,telecom,Vulnerability curve,0.8278222114401208
-earthquake,BEL,roads,Vulnerability curve,0.8272288884473473
-earthquake,HRV,gas,Vulnerability curve,0.82675590705662
-windstorm,BEL,healthcare,Vulnerability curve,0.8223149894564438
-earthquake,FRA,roads,Vulnerability curve,0.8214101184413645
-windstorm,LUX,healthcare,Vulnerability curve,0.8210365748908687
+earthquake_pga0p9to1p1,ESP,roads,Vulnerability curve,0.8274672489575557
+earthquake_pga0p9to1p1,FIN,telecom,Cost / max-damage,0.8273128591470126
+earthquake_pga0p9to1p1,CZE,ports,Vulnerability curve,0.82569532174501
+flood_baseline_ds_sc0p5to2p0,ITA,ports,Protection standard,0.8236823944183712
+windstorm,BEL,healthcare,Vulnerability curve,0.8223020076862341
+earthquake_pga0p9to1p1,HUN,gas,Vulnerability curve,0.8222818372269804
+windstorm,LUX,healthcare,Vulnerability curve,0.8212001617631346
+earthquake_pga0p9to1p1,LIE,roads,Vulnerability curve,0.8210358195649957
+earthquake_pga0p9to1p1,POL,ports,Vulnerability curve,0.8203443358855287
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,ports,Protection standard,0.8200145650881578
 coastal_baseline_ds_slr_sc0p5to2p0,BGR,roads,Vulnerability curve,0.8197237542854772
 flood_baseline_ds_sc0p5to2p0,AUT,telecom,Protection standard,0.8195457462357264
 windstorm,MLT,telecom,Vulnerability curve,0.8189181873920576
-earthquake,MLT,roads,Vulnerability curve,0.8182444061385598
+flood_baseline_ds_sc0p5to2p0,PRT,ports,Protection standard,0.8176758107602865
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,airports,Protection standard,0.8170812727260102
 windstorm,CHE,telecom,Vulnerability curve,0.8170060032967963
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,ports,Climate warming,0.8168060333953306
+earthquake_pga0p9to1p1,GBR,ports,Vulnerability curve,0.816724688199023
 windstorm,HRV,telecom,Vulnerability curve,0.8164723062245639
-earthquake,ALB,gas,Vulnerability curve,0.815959855279075
-earthquake,ISL,power,Cost / max-damage,0.8126138008994315
-earthquake,AND,telecom,Hazard intensity,0.812135166625797
-earthquake,ALB,power,Cost / max-damage,0.8105552832275893
-earthquake,MLT,telecom,Hazard intensity,0.8088687752788282
+earthquake_pga0p9to1p1,EST,ports,Vulnerability curve,0.8144945210059745
+flood_baseline_ds_sc0p5to2p0,BGR,ports,Protection standard,0.8140050374636985
+earthquake_pga0p9to1p1,ITA,roads,Vulnerability curve,0.8136314068290444
+earthquake_pga0p9to1p1,AUT,roads,Vulnerability curve,0.8122976081792948
+earthquake_pga0p9to1p1,NOR,ports,Vulnerability curve,0.8103875164673263
 windstorm,ITA,telecom,Vulnerability curve,0.8064412681629086
-windstorm,GBR,healthcare,Vulnerability curve,0.806212537793069
-windstorm,MLT,healthcare,Vulnerability curve,0.8056236296357405
-windstorm,POL,healthcare,Vulnerability curve,0.8046888976398747
-earthquake,ISL,roads,Vulnerability curve,0.8040482402028595
+windstorm,GBR,healthcare,Vulnerability curve,0.8063655469539394
+windstorm,MLT,healthcare,Vulnerability curve,0.8057025655508893
+earthquake_pga0p9to1p1,SWE,ports,Vulnerability curve,0.8055455399170555
+earthquake_pga0p9to1p1,LUX,ports,Vulnerability curve,0.8047791988306048
+windstorm,POL,healthcare,Vulnerability curve,0.8042611308292957
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,ports,Protection standard,0.80368783709714
-earthquake,HUN,roads,Vulnerability curve,0.8030954548768643
-windstorm,NLD,healthcare,Vulnerability curve,0.8005774207212523
-earthquake,DEU,roads,Vulnerability curve,0.799910614609967
+earthquake_pga0p9to1p1,SRB,roads,Vulnerability curve,0.803502181000825
+earthquake_pga0p9to1p1,GRC,power,Cost / max-damage,0.8026844153777383
+windstorm,NLD,healthcare,Vulnerability curve,0.8003690507107527
 windstorm,LVA,telecom,Vulnerability curve,0.7996039444109007
-earthquake,PRT,roads,Vulnerability curve,0.7993959202006794
-windstorm,BEL,education,Vulnerability curve,0.7987319328173041
-windstorm,LUX,education,Vulnerability curve,0.7984280750828463
-windstorm,IRL,healthcare,Vulnerability curve,0.7980349553354242
-earthquake,SVK,roads,Vulnerability curve,0.7974419176812787
+windstorm,BEL,education,Vulnerability curve,0.7992673564009641
+windstorm,LUX,education,Vulnerability curve,0.7984704464060827
+earthquake_pga0p9to1p1,ROU,power,Cost / max-damage,0.7979305459742752
+flood_baseline_ds_sc0p5to2p0,FIN,airports,Protection standard,0.7976469519599501
+windstorm,IRL,healthcare,Vulnerability curve,0.7975558301045697
 windstorm,LTU,telecom,Vulnerability curve,0.7974121059136446
-earthquake,CHE,roads,Vulnerability curve,0.7959812474449589
-windstorm,DEU,healthcare,Vulnerability curve,0.795322521212538
+earthquake_pga0p9to1p1,POL,airports,Vulnerability curve,0.7967628215129967
+windstorm,DEU,healthcare,Vulnerability curve,0.7961792825719071
+flood_baseline_ds_sc0p5to2p0,CHE,airports,Protection standard,0.794180909491046
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,gas,Climate warming,0.7923510950728665
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,telecom,Protection standard,0.7919316119236184
-earthquake,CHE,telecom,Hazard intensity,0.7913966082629423
-earthquake,SVK,telecom,Hazard intensity,0.7901216820624213
-earthquake,HUN,telecom,Hazard intensity,0.7896602490715733
-windstorm,FRA,healthcare,Vulnerability curve,0.7895358487470667
-earthquake,ESP,roads,Vulnerability curve,0.7887629134912812
-earthquake,LIE,telecom,Hazard intensity,0.7886122993964305
+earthquake_pga0p9to1p1,BGR,roads,Vulnerability curve,0.7904166684180243
+earthquake_pga0p9to1p1,GBR,telecom,Cost / max-damage,0.7900699868750287
+windstorm,FRA,healthcare,Vulnerability curve,0.7890641427138844
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,gas,Climate warming,0.7882134101758227
-earthquake,HRV,roads,Vulnerability curve,0.7876188706499753
-windstorm,AND,education,Vulnerability curve,0.7860934409158513
-earthquake,LVA,gas,Vulnerability curve,0.7858297284452394
+earthquake_pga0p9to1p1,ROU,roads,Vulnerability curve,0.7881467816110541
+earthquake_pga0p9to1p1,MKD,power,Cost / max-damage,0.7877206256823611
+earthquake_pga0p9to1p1,CYP,power,Cost / max-damage,0.7874622994234151
+earthquake_pga0p9to1p1,DNK,healthcare,Vulnerability curve,0.7868753244323032
+earthquake_pga0p9to1p1,IRL,healthcare,Vulnerability curve,0.786657512119103
+windstorm,AND,education,Vulnerability curve,0.7861015174779626
+earthquake_pga0p9to1p1,FIN,healthcare,Vulnerability curve,0.7859775276396205
+windstorm,GBR,education,Vulnerability curve,0.7855941528557857
 coastal_baseline_ds_slr_sc0p5to2p0,EST,telecom,Climate warming,0.7855715354816004
-windstorm,GBR,education,Vulnerability curve,0.7853163021781269
-windstorm,AUT,healthcare,Vulnerability curve,0.7827098930664848
-earthquake,LIE,roads,Vulnerability curve,0.7818812173846005
-windstorm,CZE,healthcare,Vulnerability curve,0.7816377717749226
+earthquake_pga0p9to1p1,GBR,healthcare,Vulnerability curve,0.7853529099178125
+earthquake_pga0p9to1p1,MKD,roads,Vulnerability curve,0.7847996355752896
+earthquake_pga0p9to1p1,POL,healthcare,Vulnerability curve,0.7847210290564692
+earthquake_pga0p9to1p1,CZE,healthcare,Vulnerability curve,0.7845221492684848
+earthquake_pga0p9to1p1,EST,healthcare,Vulnerability curve,0.7839083188268048
+earthquake_pga0p9to1p1,LUX,healthcare,Vulnerability curve,0.7836246708675207
+earthquake_pga0p9to1p1,SWE,healthcare,Vulnerability curve,0.7834727904004404
+earthquake_pga0p9to1p1,LTU,healthcare,Vulnerability curve,0.7825963014409506
+windstorm,AUT,healthcare,Vulnerability curve,0.7825882780558767
+earthquake_pga0p9to1p1,NOR,healthcare,Vulnerability curve,0.7824874299087339
+earthquake_pga0p9to1p1,CZE,airports,Vulnerability curve,0.781317437824763
 flood_baseline_ds_sc0p5to2p0,ESP,telecom,Protection standard,0.7812491991379521
+windstorm,CZE,healthcare,Vulnerability curve,0.780985477260403
+earthquake_pga0p9to1p1,LVA,healthcare,Vulnerability curve,0.7806960717476441
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,telecom,Protection standard,0.780537451260576
-earthquake,BEL,telecom,Hazard intensity,0.7795834665087836
-windstorm,POL,education,Vulnerability curve,0.7787263877546563
+earthquake_pga0p9to1p1,HRV,power,Cost / max-damage,0.7804858602222097
+earthquake_pga0p9to1p1,LTU,airports,Vulnerability curve,0.7790783028084776
+windstorm,POL,education,Vulnerability curve,0.7787214285747464
 windstorm,PRT,telecom,Vulnerability curve,0.7779678928890154
-earthquake,AUT,roads,Vulnerability curve,0.7774642320573687
-windstorm,NLD,education,Vulnerability curve,0.7773933259642153
+windstorm,NLD,education,Vulnerability curve,0.7778261311779374
+earthquake_pga0p9to1p1,DNK,airports,Vulnerability curve,0.7772843423189113
 windstorm,EST,telecom,Vulnerability curve,0.7766717996044569
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,telecom,Climate warming,0.776646113169824
 windstorm,GRC,telecom,Vulnerability curve,0.7761347988708636
-windstorm,IRL,education,Vulnerability curve,0.7740208866459273
-windstorm,CHE,healthcare,Vulnerability curve,0.7728882084299475
-windstorm,MLT,education,Vulnerability curve,0.7722615719831766
-earthquake,DNK,healthcare,Vulnerability curve,0.7722180085957313
-earthquake,IRL,healthcare,Vulnerability curve,0.7721763407899505
-earthquake,FIN,healthcare,Vulnerability curve,0.7720119829834161
-windstorm,DEU,education,Vulnerability curve,0.7716663377719589
+flood_baseline_ds_sc0p5to2p0,CHE,ports,Protection standard,0.7748900949229562
+earthquake_pga0p9to1p1,CYP,roads,Vulnerability curve,0.7744472642116123
+windstorm,IRL,education,Vulnerability curve,0.7738960998371708
+earthquake_pga0p9to1p1,NLD,ports,Vulnerability curve,0.7735791745045374
+earthquake_pga0p9to1p1,SVN,roads,Vulnerability curve,0.7729908368016758
+windstorm,CHE,healthcare,Vulnerability curve,0.7729870389567177
+windstorm,DEU,education,Vulnerability curve,0.7722759400995649
+windstorm,MLT,education,Vulnerability curve,0.7722643137665723
 coastal_baseline_ds_slr_sc0p5to2p0,CYP,ports,Protection standard,0.7713639017485558
-earthquake,PRT,telecom,Hazard intensity,0.7710268370017767
-earthquake,GBR,healthcare,Vulnerability curve,0.7708889750459441
-earthquake,ITA,roads,Vulnerability curve,0.7707241694989245
-earthquake,SRB,telecom,Hazard intensity,0.770657613158358
-earthquake,POL,healthcare,Vulnerability curve,0.7703330651269934
-earthquake,LUX,healthcare,Vulnerability curve,0.7698391003753481
+earthquake_pga0p9to1p1,ALB,roads,Vulnerability curve,0.7709419801724844
+earthquake_pga0p9to1p1,NLD,healthcare,Vulnerability curve,0.7706012665535129
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,telecom,Protection standard,0.769737647536048
-windstorm,NOR,healthcare,Vulnerability curve,0.7694160623447942
-earthquake,DEU,telecom,Hazard intensity,0.7686404691357093
-earthquake,CZE,healthcare,Vulnerability curve,0.7681806437826815
-windstorm,FRA,education,Vulnerability curve,0.7681040266754617
-earthquake,GRC,power,Cost / max-damage,0.7679967465465882
-earthquake,EST,healthcare,Vulnerability curve,0.767718881284396
-earthquake,LTU,healthcare,Vulnerability curve,0.7674739994156798
-earthquake,SWE,healthcare,Vulnerability curve,0.7667875712175709
-windstorm,ISL,healthcare,Vulnerability curve,0.7664674503123869
-earthquake,NOR,healthcare,Vulnerability curve,0.7663087740409447
-windstorm,SWE,healthcare,Vulnerability curve,0.7655562654168121
+windstorm,NOR,healthcare,Vulnerability curve,0.7692979959809225
+earthquake_pga0p9to1p1,BEL,healthcare,Vulnerability curve,0.7687378835847224
+earthquake_pga0p9to1p1,LVA,ports,Vulnerability curve,0.7672402795628691
+earthquake_pga0p9to1p1,FIN,airports,Vulnerability curve,0.7671506435783788
+earthquake_pga0p9to1p1,HUN,healthcare,Vulnerability curve,0.7670797465176418
+windstorm,FRA,education,Vulnerability curve,0.7670029837930656
+earthquake_pga0p9to1p1,FRA,healthcare,Vulnerability curve,0.7666785013910882
+earthquake_pga0p9to1p1,MLT,healthcare,Vulnerability curve,0.7664786018123142
+earthquake_pga0p9to1p1,POL,telecom,Cost / max-damage,0.7664434246510853
+windstorm,ISL,healthcare,Vulnerability curve,0.7659546914493645
+windstorm,SWE,healthcare,Vulnerability curve,0.7659282734091025
 flood_baseline_ds_sc0p5to2p0,NOR,telecom,Protection standard,0.7654442926188461
+earthquake_pga0p9to1p1,AND,healthcare,Vulnerability curve,0.7650830524308745
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,telecom,Protection standard,0.764995314048831
-windstorm,DNK,healthcare,Vulnerability curve,0.7644795208225862
-earthquake,LVA,healthcare,Vulnerability curve,0.7642334285473938
-earthquake,IRL,ports,Vulnerability curve,0.7629732729002612
-earthquake,DNK,ports,Vulnerability curve,0.7629625938625587
-earthquake,SRB,roads,Vulnerability curve,0.7624067051154965
-earthquake,AUT,telecom,Hazard intensity,0.7621740725845375
-earthquake,ESP,telecom,Hazard intensity,0.7615015327381586
+windstorm,DNK,healthcare,Vulnerability curve,0.7643958060046292
+earthquake_pga0p9to1p1,GRC,roads,Vulnerability curve,0.7629686897903875
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,ports,Protection standard,0.7613718499650456
+earthquake_pga0p9to1p1,DEU,healthcare,Vulnerability curve,0.7611239070572617
+earthquake_pga0p9to1p1,EST,airports,Vulnerability curve,0.7610244950547697
+earthquake_pga0p9to1p1,SVN,power,Cost / max-damage,0.7610171775208567
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,airports,Protection standard,0.7606853411277846
-earthquake,SRB,gas,Vulnerability curve,0.7605380545947175
-windstorm,AUT,education,Vulnerability curve,0.7600342525229884
-earthquake,ROU,power,Cost / max-damage,0.75883655423508
+flood_baseline_ds_sc0p5to2p0,ISL,airports,Protection standard,0.7606178091667094
+earthquake_pga0p9to1p1,SVK,healthcare,Vulnerability curve,0.760578809207694
+windstorm,AUT,education,Vulnerability curve,0.7598936956696318
+earthquake_pga0p9to1p1,CHE,healthcare,Vulnerability curve,0.7590862545382617
 windstorm,FIN,telecom,Vulnerability curve,0.7587488507669149
 windstorm,CYP,telecom,Vulnerability curve,0.7578523661622302
-windstorm,HRV,healthcare,Vulnerability curve,0.7556115090009188
-windstorm,ISL,education,Vulnerability curve,0.754683290609489
+flood_baseline_ds_sc0p5to2p0,GRC,ports,Protection standard,0.7574251350265074
+windstorm,HRV,healthcare,Vulnerability curve,0.755954072260261
+earthquake_pga0p9to1p1,LIE,healthcare,Vulnerability curve,0.7559168797677736
+windstorm,ISL,education,Vulnerability curve,0.7549874597397159
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,ports,Climate warming,0.7544276265231423
-windstorm,ESP,healthcare,Vulnerability curve,0.7529647993548093
-windstorm,CZE,education,Vulnerability curve,0.7527528730610358
-earthquake,HRV,telecom,Hazard intensity,0.7526409097669453
-earthquake,CYP,power,Cost / max-damage,0.752275920351474
-earthquake,NLD,healthcare,Vulnerability curve,0.7521168738725961
+earthquake_pga0p9to1p1,LTU,ports,Vulnerability curve,0.7530668094702406
+windstorm,CZE,education,Vulnerability curve,0.7527587164972674
+windstorm,ESP,healthcare,Vulnerability curve,0.752637480801232
+flood_baseline_ds_sc0p5to2p0,FIN,ports,Protection standard,0.7526291264299813
+earthquake_pga0p9to1p1,LUX,airports,Vulnerability curve,0.7522075047093468
 windstorm,ALB,telecom,Vulnerability curve,0.7511659837832887
-earthquake,FRA,telecom,Hazard intensity,0.7510084185877787
-windstorm,CHE,education,Vulnerability curve,0.7508901660878754
-earthquake,MKD,telecom,Hazard intensity,0.75078896051533
-earthquake,BGR,roads,Vulnerability curve,0.7504584010152319
+windstorm,CHE,education,Vulnerability curve,0.7505868747335709
 windstorm,SVK,telecom,Vulnerability curve,0.7503441015714051
-earthquake,ROU,roads,Vulnerability curve,0.749527065072376
-earthquake,MKD,power,Cost / max-damage,0.7494279702306763
+earthquake_pga0p9to1p1,GBR,airports,Vulnerability curve,0.7502497703828707
 windstorm,ROU,telecom,Vulnerability curve,0.7493378817540317
 flood_baseline_ds_sc0p5to2p0,SVK,telecom,Protection standard,0.7486837060859233
+earthquake_pga0p9to1p1,ITA,power,Cost / max-damage,0.7485397815570589
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,gas,Climate warming,0.7477621121349746
-earthquake,BEL,healthcare,Vulnerability curve,0.7476801287577493
-windstorm,NOR,education,Vulnerability curve,0.7467996519037755
+windstorm,NOR,education,Vulnerability curve,0.746847127587145
+earthquake_pga0p9to1p1,SWE,airports,Vulnerability curve,0.7467438729905317
 windstorm,SVN,telecom,Vulnerability curve,0.7465692166618023
-earthquake,FRA,healthcare,Vulnerability curve,0.7463632644660679
-earthquake,BGR,telecom,Hazard intensity,0.7455026884293076
+windstorm,SWE,education,Vulnerability curve,0.7458223328034596
+flood_baseline_ds_sc0p5to2p0,BGR,gas,Cost / max-damage,0.7455844372518574
 flood_baseline_ds_sc0p5to2p0,GRC,telecom,Protection standard,0.7453256732307739
-earthquake,MKD,roads,Vulnerability curve,0.745217989898501
-windstorm,SWE,education,Vulnerability curve,0.7449387543551659
-earthquake,HUN,healthcare,Vulnerability curve,0.7437941894501994
-earthquake,CYP,telecom,Hazard intensity,0.7434427672559566
-earthquake,MLT,healthcare,Vulnerability curve,0.7434121257612852
+earthquake_pga0p9to1p1,AUT,healthcare,Vulnerability curve,0.74446002634995
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,telecom,Protection standard,0.742234200793192
-earthquake,LVA,telecom,Hazard intensity,0.7421351981020078
-earthquake,HRV,power,Cost / max-damage,0.7402053398033234
-earthquake,DEU,healthcare,Vulnerability curve,0.7401399244555729
-earthquake,ITA,telecom,Hazard intensity,0.7399288451559123
-earthquake,AND,healthcare,Vulnerability curve,0.7397773416519869
-earthquake,ISL,telecom,Hazard intensity,0.7396565884324738
+flood_baseline_ds_sc0p5to2p0,CZE,ports,Protection standard,0.7404272731243736
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,oil,Climate warming,0.7394586435097468
-windstorm,DNK,education,Vulnerability curve,0.7380146480337442
-windstorm,LTU,healthcare,Vulnerability curve,0.737982145947565
-earthquake,GRC,telecom,Hazard intensity,0.7376318635886725
-earthquake,SVN,roads,Vulnerability curve,0.7368518522012657
-earthquake,SVK,healthcare,Vulnerability curve,0.7366948207032965
-earthquake,CYP,roads,Vulnerability curve,0.736593547786676
-earthquake,CHE,healthcare,Vulnerability curve,0.7365294637650196
-earthquake,NLD,telecom,Hazard intensity,0.7361362762019624
-earthquake,FIN,ports,Vulnerability curve,0.7357651351690238
-windstorm,ITA,healthcare,Vulnerability curve,0.735267101499643
-earthquake,ALB,roads,Vulnerability curve,0.7335973422469699
+earthquake_pga0p9to1p1,LVA,airports,Vulnerability curve,0.7378241361132292
+windstorm,LTU,healthcare,Vulnerability curve,0.737378281857391
+earthquake_pga0p9to1p1,SRB,healthcare,Vulnerability curve,0.7372733241826082
+windstorm,DNK,education,Vulnerability curve,0.7372048959306194
+earthquake_pga0p9to1p1,ESP,healthcare,Vulnerability curve,0.7370127518469224
+windstorm,ITA,healthcare,Vulnerability curve,0.736748143594204
+flood_baseline_ds_sc0p5to2p0,AUT,ports,Protection standard,0.7358472659748847
+earthquake_pga0p9to1p1,PRT,healthcare,Vulnerability curve,0.7353244641501765
+earthquake_pga0p9to1p1,BEL,ports,Vulnerability curve,0.732892535770786
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,airports,Climate warming,0.7313534584806809
-windstorm,ESP,education,Vulnerability curve,0.730964234776224
-windstorm,BEL,oil,Vulnerability curve,0.7307129833397985
+windstorm,BEL,oil,Vulnerability curve,0.7307809503414969
+flood_baseline_ds_sc0p5to2p0,PRT,oil,Cost / max-damage,0.7306732922201448
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,ports,Protection standard,0.7304022397508126
-windstorm,BEL,gas,Vulnerability curve,0.7301368014732869
-windstorm,LUX,gas,Vulnerability curve,0.7294461283353045
-windstorm,PRT,healthcare,Vulnerability curve,0.7294343131252964
-earthquake,ROU,telecom,Hazard intensity,0.7289466693666611
+windstorm,BEL,gas,Vulnerability curve,0.7302185870827825
+windstorm,ESP,education,Vulnerability curve,0.7302150326357099
+windstorm,PRT,healthcare,Vulnerability curve,0.7292625881904891
+windstorm,LUX,gas,Vulnerability curve,0.7289175486866663
 windstorm,HUN,telecom,Vulnerability curve,0.728481999332649
-earthquake,LIE,healthcare,Vulnerability curve,0.7283580027603789
-earthquake,GRC,roads,Vulnerability curve,0.7281766729676838
-windstorm,LUX,oil,Vulnerability curve,0.7257076954698759
+flood_baseline_ds_sc0p5to2p0,LIE,airports,Protection standard,0.7268026431475644
+earthquake_pga0p9to1p1,BGR,power,Cost / max-damage,0.7263836432800113
+earthquake_pga0p9to1p1,ALB,oil,Cost / max-damage,0.7261288892644758
+windstorm,LUX,oil,Vulnerability curve,0.7259173698235231
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,ports,Climate warming,0.7256589063918962
-earthquake,CZE,ports,Vulnerability curve,0.724815217588687
 coastal_baseline_ds_slr_sc0p5to2p0,BEL,ports,Climate warming,0.7246908810217807
+flood_baseline_ds_sc0p5to2p0,GRC,airports,Protection standard,0.723958097780791
 windstorm,SRB,telecom,Vulnerability curve,0.7235243774706274
 windstorm,BGR,telecom,Vulnerability curve,0.7234352259102439
-earthquake,SVN,telecom,Hazard intensity,0.7231220081614194
-windstorm,POL,oil,Vulnerability curve,0.721634939272303
+windstorm,POL,oil,Vulnerability curve,0.7214253313577704
+earthquake_pga0p9to1p1,IRL,education,Vulnerability curve,0.7206453475067005
+earthquake_pga0p9to1p1,AUT,gas,Vulnerability curve,0.7204028714810258
+earthquake_pga0p9to1p1,ALB,rail,Cost / max-damage,0.7202922235639132
+earthquake_pga0p9to1p1,NLD,airports,Vulnerability curve,0.7193157672283177
+earthquake_pga0p9to1p1,FIN,education,Vulnerability curve,0.7190929376059301
+earthquake_pga0p9to1p1,ROU,oil,Cost / max-damage,0.7181504504038032
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,rail,Cost / max-damage,0.7180608359461855
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,rail,Cost / max-damage,0.7178855466326279
-earthquake,AUT,healthcare,Vulnerability curve,0.7174777665349191
-earthquake,SVN,power,Cost / max-damage,0.7158171236385669
-earthquake,ALB,telecom,Hazard intensity,0.7150938887605278
-windstorm,IRL,oil,Vulnerability curve,0.7148557181727478
-earthquake,DNK,airports,Vulnerability curve,0.714028977701522
-windstorm,IRL,gas,Vulnerability curve,0.7139960877841226
+flood_baseline_ds_sc0p5to2p0,POL,ports,Protection standard,0.717520046140516
+flood_baseline_ds_sc0p5to2p0,LUX,ports,Protection standard,0.7170641390560497
+earthquake_pga0p9to1p1,POL,education,Vulnerability curve,0.7162094627054161
+earthquake_pga0p9to1p1,DNK,education,Vulnerability curve,0.7157051711621636
+windstorm,IRL,oil,Vulnerability curve,0.714953077282678
+windstorm,IRL,gas,Vulnerability curve,0.7140856674940758
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,rail,Cost / max-damage,0.7133918778075659
-earthquake,LVA,oil,Vulnerability curve,0.7132153767448791
-windstorm,LTU,education,Vulnerability curve,0.7122456722319036
-windstorm,HRV,education,Vulnerability curve,0.7122051310592176
-earthquake,ESP,healthcare,Vulnerability curve,0.712060342361892
+windstorm,HRV,education,Vulnerability curve,0.7130963921978847
+earthquake_pga0p9to1p1,GBR,education,Vulnerability curve,0.7129243104602493
+earthquake_pga0p9to1p1,FRA,ports,Vulnerability curve,0.7121064404063582
 coastal_baseline_ds_slr_sc0p5to2p0,POL,oil,Climate warming,0.7119540453167034
-earthquake,HUN,gas,Vulnerability curve,0.711094077501808
-earthquake,POL,airports,Vulnerability curve,0.7110404330691034
-earthquake,SRB,healthcare,Vulnerability curve,0.7094448051765159
-windstorm,ITA,education,Vulnerability curve,0.7089139005686425
-earthquake,POL,ports,Vulnerability curve,0.7086873340061598
-earthquake,ITA,power,Cost / max-damage,0.7083454648977153
-earthquake,PRT,healthcare,Vulnerability curve,0.7065570206244549
-earthquake,IRL,education,Vulnerability curve,0.7061754775034437
-earthquake,DNK,education,Vulnerability curve,0.7061326897200025
+windstorm,LTU,education,Vulnerability curve,0.7113765152364603
+earthquake_pga0p9to1p1,LUX,education,Vulnerability curve,0.7110346112594812
+earthquake_pga0p9to1p1,NOR,education,Vulnerability curve,0.710667670767774
+windstorm,ITA,education,Vulnerability curve,0.7105186058300633
+earthquake_pga0p9to1p1,NOR,airports,Vulnerability curve,0.7101431127335621
+earthquake_pga0p9to1p1,SWE,education,Vulnerability curve,0.7096294997270767
+earthquake_pga0p9to1p1,LTU,education,Vulnerability curve,0.7094522599822994
+earthquake_pga0p9to1p1,CZE,education,Vulnerability curve,0.7081949735970353
+earthquake_pga0p9to1p1,EST,education,Vulnerability curve,0.7069482714844828
 flood_baseline_ds_sc0p5to2p0,MKD,rail,Cost / max-damage,0.7060965825280039
+windstorm,POL,gas,Vulnerability curve,0.7058480650277805
+flood_baseline_ds_sc0p5to2p0,ESP,airports,Protection standard,0.7056503547104379
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,airports,Protection standard,0.7056201839203442
-windstorm,LTU,oil,Vulnerability curve,0.7055407218015145
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,airports,Climate warming,0.7055212122241061
-windstorm,POL,gas,Vulnerability curve,0.7054214955152555
+windstorm,LTU,oil,Vulnerability curve,0.7054093698246177
+earthquake_pga0p9to1p1,FRA,gas,Vulnerability curve,0.7052030771112745
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,rail,Cost / max-damage,0.7048154090860569
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,telecom,Climate warming,0.7047932172422872
 flood_baseline_ds_sc0p5to2p0,GRC,rail,Cost / max-damage,0.7046924442581604
-windstorm,AUT,gas,Vulnerability curve,0.7046878009280932
-windstorm,GBR,gas,Vulnerability curve,0.7041247236437099
-earthquake,FIN,education,Vulnerability curve,0.703232824614923
+windstorm,AUT,gas,Vulnerability curve,0.7045460941688997
+windstorm,GBR,gas,Vulnerability curve,0.7039006150185934
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,ports,Climate warming,0.7032070841636091
-windstorm,LTU,gas,Vulnerability curve,0.7031383995009107
+windstorm,LTU,gas,Vulnerability curve,0.70300391209487
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,oil,Climate warming,0.7026259915689932
-windstorm,CHE,oil,Vulnerability curve,0.7025964061344482
-earthquake,GBR,education,Vulnerability curve,0.7024171192204389
-windstorm,ISL,oil,Vulnerability curve,0.701633149703339
-earthquake,ALB,rail,Cost / max-damage,0.7009003255301469
-windstorm,MLT,oil,Vulnerability curve,0.700312843786036
-windstorm,LVA,gas,Vulnerability curve,0.6990425848270888
-windstorm,DEU,gas,Vulnerability curve,0.6976623438227282
-earthquake,GBR,ports,Vulnerability curve,0.6975176132008243
+windstorm,CHE,oil,Vulnerability curve,0.7025444115695725
+earthquake_pga0p9to1p1,LVA,education,Vulnerability curve,0.7022765087768816
+windstorm,ISL,oil,Vulnerability curve,0.7017931831736334
+flood_baseline_ds_sc0p5to2p0,SRB,gas,Cost / max-damage,0.701454739640412
+windstorm,MLT,oil,Vulnerability curve,0.7002825262583373
+flood_baseline_ds_sc0p5to2p0,HRV,ports,Protection standard,0.7001828633265756
+windstorm,LVA,gas,Vulnerability curve,0.6993140471832932
+windstorm,DEU,gas,Vulnerability curve,0.698645264206352
 coastal_baseline_ds_slr_sc0p5to2p0,EST,rail,Cost / max-damage,0.6971203930202718
-earthquake,POL,education,Vulnerability curve,0.6969393433661875
 flood_baseline_ds_sc0p5to2p0,BGR,rail,Cost / max-damage,0.696821896804658
-earthquake,EST,education,Vulnerability curve,0.6965996650814716
-windstorm,AND,gas,Vulnerability curve,0.6964522992350601
+windstorm,AND,gas,Vulnerability curve,0.6965422655600241
+windstorm,CHE,gas,Vulnerability curve,0.6964959243443491
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,rail,Cost / max-damage,0.6964268426940897
-windstorm,DNK,gas,Vulnerability curve,0.696378618538129
-windstorm,SVK,healthcare,Vulnerability curve,0.6962819900019983
-windstorm,CHE,gas,Vulnerability curve,0.6962804577315308
-windstorm,FRA,oil,Vulnerability curve,0.6955815354453173
+windstorm,DNK,gas,Vulnerability curve,0.6963075769408618
+windstorm,SVK,healthcare,Vulnerability curve,0.6956202464489037
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,rail,Cost / max-damage,0.6955747170619823
-windstorm,NOR,oil,Vulnerability curve,0.6953607497666734
+windstorm,FRA,oil,Vulnerability curve,0.6954554461554919
 windstorm,MKD,telecom,Vulnerability curve,0.6953198864073191
-windstorm,PRT,education,Vulnerability curve,0.6953091367368939
+windstorm,PRT,education,Vulnerability curve,0.6952183307823202
+windstorm,NOR,oil,Vulnerability curve,0.6950839352106024
 flood_baseline_ds_sc0p5to2p0,PRT,telecom,Protection standard,0.6947801818576628
+earthquake_pga0p9to1p1,ROU,rail,Cost / max-damage,0.6941838496425726
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,healthcare,Climate warming,0.6941767276085804
-earthquake,EST,ports,Vulnerability curve,0.6938715702596151
-earthquake,CZE,education,Vulnerability curve,0.6932627538620979
-earthquake,BGR,power,Cost / max-damage,0.6931752704791408
-earthquake,LTU,education,Vulnerability curve,0.6927978484751249
-earthquake,NOR,education,Vulnerability curve,0.6923830591571959
-windstorm,LVA,healthcare,Vulnerability curve,0.6914278881623762
-windstorm,DEU,oil,Vulnerability curve,0.6909661710071598
-windstorm,AUT,oil,Vulnerability curve,0.6907683908191862
-windstorm,FRA,gas,Vulnerability curve,0.69061771191895
-windstorm,SWE,oil,Vulnerability curve,0.6901815716388258
-windstorm,LVA,education,Vulnerability curve,0.6901218042234443
+flood_baseline_ds_sc0p5to2p0,ISL,ports,Protection standard,0.6932970373470799
+earthquake_pga0p9to1p1,GRC,rail,Cost / max-damage,0.6931365400307665
+windstorm,DEU,oil,Vulnerability curve,0.6919568723992586
+windstorm,LVA,healthcare,Vulnerability curve,0.6915757674451126
+earthquake_pga0p9to1p1,NOR,telecom,Cost / max-damage,0.6905545118829155
 windstorm,LIE,telecom,Vulnerability curve,0.6901076621201406
-earthquake,LUX,education,Vulnerability curve,0.6896284746910373
-earthquake,ALB,oil,Cost / max-damage,0.6895929648975802
-earthquake,SWE,education,Vulnerability curve,0.6891754794933536
-windstorm,HRV,oil,Vulnerability curve,0.6891505989231117
+windstorm,SWE,oil,Vulnerability curve,0.6899571157170584
+windstorm,LVA,education,Vulnerability curve,0.6898769446640795
+windstorm,AUT,oil,Vulnerability curve,0.6898715975441637
+earthquake_pga0p9to1p1,NLD,education,Vulnerability curve,0.6895817991040044
+windstorm,HRV,oil,Vulnerability curve,0.6891978901629398
+windstorm,FRA,gas,Vulnerability curve,0.6890060351685616
+earthquake_pga0p9to1p1,IRL,airports,Vulnerability curve,0.6888783261311878
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,airports,Climate warming,0.6886733346618542
 flood_baseline_ds_sc0p5to2p0,PRT,rail,Cost / max-damage,0.6884524651592101
-windstorm,EST,healthcare,Vulnerability curve,0.6884158127796649
-earthquake,NOR,ports,Vulnerability curve,0.6883823245758565
+earthquake_pga0p9to1p1,DEU,ports,Vulnerability curve,0.688332148643041
+windstorm,EST,healthcare,Vulnerability curve,0.6879042874936491
+flood_baseline_ds_sc0p5to2p0,CHE,oil,Cost / max-damage,0.68689542035428
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,healthcare,Climate warming,0.6864688299892534
+windstorm,GRC,healthcare,Vulnerability curve,0.6859947848237483
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,airports,Protection standard,0.6854578729703639
-windstorm,NLD,oil,Vulnerability curve,0.6848545775571155
+windstorm,NLD,oil,Vulnerability curve,0.6848032034730029
+earthquake_pga0p9to1p1,HUN,ports,Vulnerability curve,0.6847994925239951
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,telecom,Protection standard,0.6844039089187562
-windstorm,ITA,oil,Vulnerability curve,0.6841397939740148
 flood_baseline_ds_sc0p5to2p0,ESP,rail,Cost / max-damage,0.6837741013756655
-windstorm,GRC,healthcare,Vulnerability curve,0.6833027515173771
-windstorm,ALB,healthcare,Vulnerability curve,0.6832700319156424
+earthquake_pga0p9to1p1,LTU,telecom,Cost / max-damage,0.6836785337385715
+windstorm,ITA,oil,Vulnerability curve,0.6835314364324009
+windstorm,ALB,healthcare,Vulnerability curve,0.6834323387983563
+earthquake_pga0p9to1p1,GRC,gas,Cost / max-damage,0.6825854048593087
+earthquake_pga0p9to1p1,SVN,ports,Vulnerability curve,0.6823034167336957
+windstorm,GBR,oil,Vulnerability curve,0.6822817792449956
+earthquake_pga0p9to1p1,LUX,telecom,Cost / max-damage,0.6820016395431807
 flood_baseline_ds_sc0p5to2p0,ROU,rail,Cost / max-damage,0.6819669291768794
-earthquake,LUX,ports,Vulnerability curve,0.6817065146371619
-windstorm,ESP,gas,Vulnerability curve,0.6815005412606558
-earthquake,LVA,education,Vulnerability curve,0.6811510902558753
-windstorm,GBR,oil,Vulnerability curve,0.6802178454417931
-earthquake,CZE,telecom,Hazard intensity,0.6802105048361832
+earthquake_pga0p9to1p1,AUT,ports,Vulnerability curve,0.681665857277449
+earthquake_pga0p9to1p1,ESP,ports,Vulnerability curve,0.6807562950984801
+windstorm,ESP,gas,Vulnerability curve,0.6806266847248122
+windstorm,GRC,education,Vulnerability curve,0.680363686832199
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,healthcare,Protection standard,0.6801082543334663
-windstorm,EST,education,Vulnerability curve,0.6796277883433255
-earthquake,ROU,oil,Cost / max-damage,0.6794024239469284
-earthquake,ROU,rail,Cost / max-damage,0.6786203629872456
-earthquake,CZE,airports,Vulnerability curve,0.6776855580216442
-windstorm,GRC,education,Vulnerability curve,0.6770283779239809
+windstorm,EST,education,Vulnerability curve,0.6792764997984656
+earthquake_pga0p9to1p1,BGR,healthcare,Vulnerability curve,0.6790387311697221
+earthquake_pga0p9to1p1,ITA,healthcare,Vulnerability curve,0.6790251607537137
+earthquake_pga0p9to1p1,HRV,healthcare,Vulnerability curve,0.6782584969308484
 flood_baseline_ds_sc0p5to2p0,ALB,rail,Cost / max-damage,0.6766763503218756
-earthquake,GRC,rail,Cost / max-damage,0.6762581440499587
-earthquake,EST,telecom,Hazard intensity,0.6757693038279803
+earthquake_pga0p9to1p1,BEL,education,Vulnerability curve,0.6764359908379575
+earthquake_pga0p9to1p1,ISL,healthcare,Vulnerability curve,0.6759881655964678
+earthquake_pga0p9to1p1,CHE,ports,Vulnerability curve,0.67579130018129
 coastal_baseline_ds_slr_sc0p5to2p0,POL,healthcare,Climate warming,0.6757366725059181
-earthquake,FIN,airports,Vulnerability curve,0.6745751205587832
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,airports,Protection standard,0.674142043322337
-earthquake,GBR,airports,Vulnerability curve,0.6740847104594715
+earthquake_pga0p9to1p1,FRA,education,Vulnerability curve,0.6741264721956575
+earthquake_pga0p9to1p1,CYP,rail,Cost / max-damage,0.6739479072026549
+earthquake_pga0p9to1p1,MLT,ports,Vulnerability curve,0.6734136611905215
 flood_baseline_ds_sc0p5to2p0,CZE,telecom,Protection standard,0.6729190613915427
-windstorm,ALB,education,Vulnerability curve,0.6725365775564887
-earthquake,LTU,airports,Vulnerability curve,0.6725204741574266
+windstorm,SVN,healthcare,Vulnerability curve,0.672857556932695
+windstorm,ALB,education,Vulnerability curve,0.6726578266423978
+earthquake_pga0p9to1p1,SVK,ports,Vulnerability curve,0.6726168369480233
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,telecom,Protection standard,0.6725195063778159
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,ports,Climate warming,0.6724692123612316
-windstorm,SVN,healthcare,Vulnerability curve,0.672226949321013
+earthquake_pga0p9to1p1,BEL,airports,Vulnerability curve,0.672404591247522
+earthquake_pga0p9to1p1,LIE,airports,Vulnerability curve,0.6710036346633373
+earthquake_pga0p9to1p1,GRC,oil,Cost / max-damage,0.6707118318478821
+earthquake_pga0p9to1p1,AND,airports,Vulnerability curve,0.6705377391968169
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,rail,Cost / max-damage,0.6704139167517952
-earthquake,NLD,education,Vulnerability curve,0.6700955266843615
 flood_baseline_ds_sc0p5to2p0,LIE,telecom,Protection standard,0.669589654125417
-windstorm,SWE,gas,Vulnerability curve,0.6677539718968435
-windstorm,NLD,gas,Vulnerability curve,0.6674249425216385
-earthquake,SWE,ports,Vulnerability curve,0.6664333893730059
+earthquake_pga0p9to1p1,SRB,ports,Vulnerability curve,0.6690783741127643
+earthquake_pga0p9to1p1,IRL,gas,Vulnerability curve,0.6685325941381802
+windstorm,NLD,gas,Vulnerability curve,0.6681037166661566
+earthquake_pga0p9to1p1,MLT,education,Vulnerability curve,0.6678821027330394
+earthquake_pga0p9to1p1,FRA,airports,Vulnerability curve,0.6677787205887864
+windstorm,SWE,gas,Vulnerability curve,0.6675842476798828
+earthquake_pga0p9to1p1,SVN,healthcare,Vulnerability curve,0.6664586626716986
+earthquake_pga0p9to1p1,HUN,airports,Vulnerability curve,0.6649263253738918
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,rail,Cost / max-damage,0.6648555702068214
-windstorm,LVA,oil,Vulnerability curve,0.6640703414919378
+windstorm,LVA,oil,Vulnerability curve,0.6641523371516201
+earthquake_pga0p9to1p1,SVN,rail,Cost / max-damage,0.6634438647915876
+earthquake_pga0p9to1p1,AND,education,Vulnerability curve,0.6632023912297395
+flood_baseline_ds_sc0p5to2p0,GRC,oil,Cost / max-damage,0.6627383031078006
 flood_baseline_ds_sc0p5to2p0,FIN,telecom,Protection standard,0.6625988103740782
-earthquake,SWE,telecom,Hazard intensity,0.6622093123803621
-windstorm,FIN,healthcare,Vulnerability curve,0.6601364100099141
-windstorm,PRT,gas,Vulnerability curve,0.6591017922551725
-earthquake,LUX,airports,Vulnerability curve,0.6586462448511529
+earthquake_pga0p9to1p1,HUN,education,Vulnerability curve,0.6625557052808757
+earthquake_pga0p9to1p1,NOR,gas,Vulnerability curve,0.6618821870156268
+earthquake_pga0p9to1p1,POL,gas,Vulnerability curve,0.6615792075440275
+windstorm,FIN,healthcare,Vulnerability curve,0.6615764444491613
+earthquake_pga0p9to1p1,CHE,education,Vulnerability curve,0.6602400648749281
+flood_baseline_ds_sc0p5to2p0,GRC,gas,Cost / max-damage,0.659825376187261
+earthquake_pga0p9to1p1,PRT,ports,Vulnerability curve,0.6594786096211767
+earthquake_pga0p9to1p1,IRL,oil,Vulnerability curve,0.6589373458276311
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,gas,Vulnerability curve,0.6586111924252719
+earthquake_pga0p9to1p1,SWE,telecom,Cost / max-damage,0.6585736744407237
+earthquake_pga0p9to1p1,DNK,oil,Vulnerability curve,0.6584976166422413
+earthquake_pga0p9to1p1,FIN,oil,Vulnerability curve,0.6584134102081177
+flood_baseline_ds_sc0p5to2p0,ROU,gas,Vulnerability curve,0.6582290367089547
+earthquake_pga0p9to1p1,SVK,education,Vulnerability curve,0.6581437523674639
+earthquake_pga0p9to1p1,EST,telecom,Cost / max-damage,0.6581338210282204
+earthquake_pga0p9to1p1,DNK,gas,Vulnerability curve,0.6580896908179654
+windstorm,PRT,gas,Vulnerability curve,0.6579187686057251
 flood_baseline_ds_sc0p5to2p0,CHE,rail,Cost / max-damage,0.65787877102639
-earthquake,NOR,power,Vulnerability curve,0.657672356914213
-earthquake,DNK,telecom,Cost / max-damage,0.6574580387892416
-earthquake,IRL,telecom,Cost / max-damage,0.6574567319433123
-windstorm,DNK,oil,Vulnerability curve,0.6568752043746362
-windstorm,ROU,education,Vulnerability curve,0.6567620367165077
-windstorm,DNK,power,Cost / max-damage,0.6545267140955596
+earthquake_pga0p9to1p1,DEU,education,Vulnerability curve,0.6571467674673939
+windstorm,DNK,oil,Vulnerability curve,0.656819163112014
+earthquake_pga0p9to1p1,GBR,oil,Vulnerability curve,0.6565955948437584
+earthquake_pga0p9to1p1,GBR,gas,Vulnerability curve,0.6565935424658735
+earthquake_pga0p9to1p1,POL,oil,Vulnerability curve,0.6562499883130577
+earthquake_pga0p9to1p1,NLD,gas,Vulnerability curve,0.6561311341472388
+earthquake_pga0p9to1p1,LUX,gas,Vulnerability curve,0.6559451639804433
+windstorm,ROU,education,Vulnerability curve,0.6556765713453728
 flood_baseline_ds_sc0p5to2p0,SVN,telecom,Protection standard,0.6544612781612176
 flood_baseline_ds_sc0p5to2p0,CZE,rail,Cost / max-damage,0.6544462327020149
+flood_baseline_ds_sc0p5to2p0,LVA,ports,Protection standard,0.6542720176161387
+earthquake_pga0p9to1p1,SWE,gas,Vulnerability curve,0.6535173977761586
+earthquake_pga0p9to1p1,MKD,rail,Cost / max-damage,0.6533879626826916
+earthquake_pga0p9to1p1,LUX,oil,Vulnerability curve,0.6531320180346843
+earthquake_pga0p9to1p1,AUT,power,Cost / max-damage,0.6529469808942882
+earthquake_pga0p9to1p1,SWE,oil,Vulnerability curve,0.6527883519898494
+earthquake_pga0p9to1p1,EST,oil,Vulnerability curve,0.6521898015074229
+flood_baseline_ds_sc0p5to2p0,ITA,airports,Protection standard,0.652133292517983
+flood_baseline_ds_sc0p5to2p0,CZE,airports,Protection standard,0.652041070476331
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,airports,Climate warming,0.651896371342978
-earthquake,IRL,gas,Vulnerability curve,0.6504924865661875
-earthquake,FRA,gas,Vulnerability curve,0.649672382031802
-earthquake,DNK,oil,Vulnerability curve,0.6494671524568985
-earthquake,IRL,oil,Vulnerability curve,0.6493645290187476
-windstorm,CYP,education,Vulnerability curve,0.649161993648534
-earthquake,DNK,gas,Vulnerability curve,0.648808009846726
-windstorm,ESP,oil,Vulnerability curve,0.6486406635058727
-windstorm,SVK,education,Vulnerability curve,0.6477152042155071
-earthquake,CYP,rail,Cost / max-damage,0.6471263879139604
-earthquake,FIN,oil,Vulnerability curve,0.6469863301799214
+earthquake_pga0p9to1p1,FIN,gas,Vulnerability curve,0.6510381572484853
+earthquake_pga0p9to1p1,CHE,gas,Vulnerability curve,0.6506409361771238
+earthquake_pga0p9to1p1,NOR,oil,Vulnerability curve,0.6496497047524625
+windstorm,CYP,education,Vulnerability curve,0.6491241564280107
+earthquake_pga0p9to1p1,ITA,rail,Cost / max-damage,0.6489295046502213
+earthquake_pga0p9to1p1,BGR,ports,Vulnerability curve,0.6488916433073757
+flood_baseline_ds_sc0p5to2p0,SVK,airports,Protection standard,0.6487978133985134
+earthquake_pga0p9to1p1,CYP,healthcare,Vulnerability curve,0.6487910363405546
+earthquake_pga0p9to1p1,CYP,oil,Cost / max-damage,0.648457986992631
+windstorm,SVK,education,Vulnerability curve,0.647572676673461
+earthquake_pga0p9to1p1,NLD,oil,Vulnerability curve,0.647089217531444
+earthquake_pga0p9to1p1,SVK,airports,Vulnerability curve,0.6467812793177358
 flood_baseline_ds_sc0p5to2p0,HRV,rail,Cost / max-damage,0.646501720101401
-earthquake,POL,gas,Vulnerability curve,0.6462407027428327
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,airports,Climate warming,0.6456397921794478
 flood_baseline_ds_sc0p5to2p0,LVA,rail,Cost / max-damage,0.6455590357813432
-earthquake,GBR,gas,Vulnerability curve,0.6454144464011831
-earthquake,FRA,education,Vulnerability curve,0.6453959772156187
-earthquake,ITA,healthcare,Vulnerability curve,0.6453932053314856
-earthquake,POL,oil,Vulnerability curve,0.645351009556107
-earthquake,NOR,gas,Vulnerability curve,0.6453412128717083
-windstorm,HUN,healthcare,Vulnerability curve,0.6450665005835768
-earthquake,GBR,oil,Vulnerability curve,0.6447600524886711
-windstorm,ROU,healthcare,Vulnerability curve,0.6444279350219974
-earthquake,BEL,education,Vulnerability curve,0.644028551468295
+flood_baseline_ds_sc0p5to2p0,ALB,ports,Protection standard,0.6455409563443211
+earthquake_pga0p9to1p1,NOR,power,Vulnerability curve,0.6454997122389146
+windstorm,ESP,oil,Vulnerability curve,0.6453564628667522
+earthquake_pga0p9to1p1,HRV,ports,Vulnerability curve,0.6452198777012095
+windstorm,HUN,healthcare,Vulnerability curve,0.6450387017696901
+windstorm,CYP,healthcare,Vulnerability curve,0.6449096844792187
+windstorm,ROU,healthcare,Vulnerability curve,0.6442032883931286
+earthquake_pga0p9to1p1,ROU,ports,Vulnerability curve,0.6438083371420862
+windstorm,DNK,power,Cost / max-damage,0.6436666350190785
 flood_baseline_ds_sc0p5to2p0,POL,rail,Cost / max-damage,0.6434558260502741
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,oil,Cost / max-damage,0.6427600686706468
-earthquake,BGR,healthcare,Vulnerability curve,0.6424879959037596
-earthquake,SVN,rail,Cost / max-damage,0.6419603174599711
-earthquake,LUX,telecom,Hazard intensity,0.6416942394342727
+earthquake_pga0p9to1p1,CZE,telecom,Cost / max-damage,0.641499577631846
 flood_baseline_ds_sc0p5to2p0,ITA,rail,Cost / max-damage,0.6412732026322241
-earthquake,SWE,gas,Vulnerability curve,0.6402504771172103
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,healthcare,Climate warming,0.6397420139357847
-earthquake,LUX,oil,Vulnerability curve,0.6393444929523859
-earthquake,HRV,healthcare,Vulnerability curve,0.6391786723565506
-windstorm,PRT,oil,Vulnerability curve,0.6386907942028829
-earthquake,SWE,oil,Vulnerability curve,0.6386592489749379
-earthquake,EST,oil,Vulnerability curve,0.6384674748890213
+earthquake_pga0p9to1p1,MKD,healthcare,Vulnerability curve,0.6394361859599872
+earthquake_pga0p9to1p1,LTU,oil,Vulnerability curve,0.6392298426065811
+earthquake_pga0p9to1p1,ITA,ports,Vulnerability curve,0.6385145361568614
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,airports,Climate warming,0.6383887520109781
-earthquake,GRC,gas,Cost / max-damage,0.638057212693338
-earthquake,ISL,healthcare,Vulnerability curve,0.6378836901197058
+flood_baseline_ds_sc0p5to2p0,FRA,airports,Protection standard,0.6380100108249478
 flood_baseline_ds_sc0p5to2p0,NOR,rail,Cost / max-damage,0.6376298875343288
-windstorm,CYP,healthcare,Vulnerability curve,0.6364886237325521
+earthquake_pga0p9to1p1,LIE,education,Vulnerability curve,0.6374071553584698
+windstorm,PRT,oil,Vulnerability curve,0.6372720202708703
 flood_baseline_ds_sc0p5to2p0,SRB,rail,Cost / max-damage,0.6363131586018119
-earthquake,IRL,airports,Vulnerability curve,0.636196445582763
+earthquake_pga0p9to1p1,SRB,power,Cost / max-damage,0.6356271358552595
 coastal_baseline_ds_slr_sc0p5to2p0,EST,oil,Cost / max-damage,0.6352965515733017
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,gas,Cost / max-damage,0.6346999602451094
-earthquake,FIN,gas,Vulnerability curve,0.6345327224039989
-windstorm,NOR,gas,Vulnerability curve,0.6345124470086375
+flood_baseline_ds_sc0p5to2p0,PRT,gas,Vulnerability curve,0.6345517298812
+earthquake_pga0p9to1p1,ISL,rail,Cost / max-damage,0.6344862923022606
 flood_baseline_ds_sc0p5to2p0,SWE,telecom,Climate warming,0.6339681273831811
-earthquake,HUN,education,Vulnerability curve,0.6335297104015103
-earthquake,LTU,telecom,Hazard intensity,0.6330921787708864
-earthquake,MKD,rail,Cost / max-damage,0.6328215613847855
-earthquake,NOR,telecom,Hazard intensity,0.6324755612841556
-earthquake,NLD,oil,Vulnerability curve,0.6320531631445906
-earthquake,EST,airports,Vulnerability curve,0.6314088501373023
-earthquake,NOR,oil,Vulnerability curve,0.6313569532824672
-earthquake,DEU,education,Vulnerability curve,0.6312890153049853
-earthquake,SVN,healthcare,Vulnerability curve,0.6311571090216702
-earthquake,MLT,education,Vulnerability curve,0.6305032835465103
-earthquake,SWE,airports,Vulnerability curve,0.6304885643326976
+flood_baseline_ds_sc0p5to2p0,FIN,gas,Vulnerability curve,0.6335937701595395
+flood_baseline_ds_sc0p5to2p0,IRL,ports,Climate warming,0.6318625927454923
+windstorm,NOR,gas,Vulnerability curve,0.6310243621295947
+windstorm,BGR,healthcare,Vulnerability curve,0.6305928848482789
+earthquake_pga0p9to1p1,BEL,oil,Vulnerability curve,0.6303352825306366
 flood_baseline_ds_sc0p5to2p0,LIE,rail,Cost / max-damage,0.6299403626160618
-windstorm,BGR,healthcare,Vulnerability curve,0.6292123474886613
-earthquake,GRC,oil,Cost / max-damage,0.6291804168039098
-earthquake,CHE,education,Vulnerability curve,0.6290353159962714
+earthquake_pga0p9to1p1,BGR,rail,Cost / max-damage,0.6294642806629384
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,oil,Cost / max-damage,0.6274868314255906
-windstorm,ALB,gas,Vulnerability curve,0.6266523325454886
+windstorm,ALB,gas,Vulnerability curve,0.6268724573102368
+windstorm,ITA,gas,Vulnerability curve,0.6267958219149556
+earthquake_pga0p9to1p1,AUT,education,Vulnerability curve,0.6266708610609547
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,oil,Cost / max-damage,0.6261077371189516
-windstorm,ITA,gas,Vulnerability curve,0.6258775108718283
-earthquake,AND,education,Vulnerability curve,0.6250459213088977
+earthquake_pga0p9to1p1,HRV,rail,Cost / max-damage,0.6252220333903583
 flood_baseline_ds_sc0p5to2p0,AUT,rail,Cost / max-damage,0.6249564620869913
-earthquake,LUX,gas,Vulnerability curve,0.6244852497688895
-earthquake,ITA,rail,Cost / max-damage,0.6242475675986077
 flood_baseline_ds_sc0p5to2p0,ITA,telecom,Protection standard,0.6242249046502355
-earthquake,AUT,power,Cost / max-damage,0.6241326813306597
-earthquake,NOR,airports,Vulnerability curve,0.6232838976091497
+flood_baseline_ds_sc0p5to2p0,LVA,oil,Cost / max-damage,0.6237543887267539
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,ports,Protection standard,0.6230896398469281
-windstorm,AND,power,Vulnerability curve,0.6217381690358377
+earthquake_pga0p9to1p1,LIE,power,Cost / max-damage,0.6226372649782819
+flood_baseline_ds_sc0p5to2p0,ROU,airports,Protection standard,0.6223549860457872
+earthquake_pga0p9to1p1,ROU,gas,Cost / max-damage,0.6218052248057903
+windstorm,AND,power,Vulnerability curve,0.6217821696732498
 flood_baseline_ds_sc0p5to2p0,CHE,telecom,Protection standard,0.6201007965568243
-earthquake,SVK,education,Vulnerability curve,0.6200181553363158
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,rail,Cost / max-damage,0.6191369380978637
+earthquake_pga0p9to1p1,ESP,education,Vulnerability curve,0.6188665244320358
+flood_baseline_ds_sc0p5to2p0,HUN,airports,Protection standard,0.6187612759357886
 flood_baseline_ds_sc0p5to2p0,POL,telecom,Protection standard,0.6185858051515102
-windstorm,EST,oil,Vulnerability curve,0.6185064022446487
-windstorm,HUN,education,Vulnerability curve,0.6183651276844738
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,healthcare,Climate warming,0.6183388068320502
-windstorm,HRV,gas,Vulnerability curve,0.6180961271777311
-earthquake,LTU,oil,Vulnerability curve,0.6168986542748996
-windstorm,SVN,education,Vulnerability curve,0.6165291105423542
-windstorm,CYP,oil,Vulnerability curve,0.6157761313748866
-earthquake,NLD,ports,Vulnerability curve,0.614063211777443
-windstorm,FIN,education,Vulnerability curve,0.6137568782774963
-earthquake,ISL,rail,Cost / max-damage,0.6107680517347014
-earthquake,CYP,healthcare,Vulnerability curve,0.6103661084069859
-windstorm,SVK,gas,Vulnerability curve,0.6101999214065881
-windstorm,NLD,power,Cost / max-damage,0.6098410500996738
-earthquake,BGR,rail,Cost / max-damage,0.6088393825116041
-earthquake,LVA,ports,Vulnerability curve,0.6088181514692441
+windstorm,EST,oil,Vulnerability curve,0.6181875279216814
+windstorm,HRV,gas,Vulnerability curve,0.6179358299190959
+windstorm,HUN,education,Vulnerability curve,0.6172525685549594
+windstorm,SVN,education,Vulnerability curve,0.6164170282049588
+earthquake_pga0p9to1p1,DEU,airports,Vulnerability curve,0.615770651993914
+windstorm,CYP,oil,Vulnerability curve,0.6156487481537444
+earthquake_pga0p9to1p1,PRT,power,Cost / max-damage,0.6144896034777969
+windstorm,FIN,education,Vulnerability curve,0.6143636735007952
+earthquake_pga0p9to1p1,PRT,education,Vulnerability curve,0.6131094466414161
+earthquake_pga0p9to1p1,CYP,ports,Vulnerability curve,0.6118469959987989
+earthquake_pga0p9to1p1,GRC,ports,Vulnerability curve,0.6114519203740524
+windstorm,SVK,gas,Vulnerability curve,0.6100243344037574
+flood_baseline_ds_sc0p5to2p0,LUX,gas,Vulnerability curve,0.6098444078438103
+earthquake_pga0p9to1p1,ISL,ports,Vulnerability curve,0.6093622723515245
 flood_baseline_ds_sc0p5to2p0,LTU,rail,Cost / max-damage,0.6084262393011222
-earthquake,HRV,rail,Cost / max-damage,0.6077583487862218
-earthquake,CYP,oil,Cost / max-damage,0.6064842165985521
+flood_baseline_ds_sc0p5to2p0,SVK,ports,Protection standard,0.6083204023508741
+flood_baseline_ds_sc0p5to2p0,NOR,ports,Protection standard,0.6080749881946517
+earthquake_pga0p9to1p1,SRB,education,Vulnerability curve,0.6073130765766469
+windstorm,FIN,oil,Vulnerability curve,0.6069009962988043
 flood_baseline_ds_sc0p5to2p0,SVN,rail,Cost / max-damage,0.6057822984818023
-windstorm,FIN,oil,Vulnerability curve,0.6054009248618579
+earthquake_pga0p9to1p1,MKD,oil,Cost / max-damage,0.6055000572531627
+earthquake_pga0p9to1p1,MLT,oil,Vulnerability curve,0.605318783905962
 flood_baseline_ds_sc0p5to2p0,FRA,telecom,Protection standard,0.6051840710852756
-windstorm,GRC,gas,Vulnerability curve,0.6050040937803238
-windstorm,MKD,healthcare,Vulnerability curve,0.6030991964951167
-earthquake,LIE,education,Vulnerability curve,0.6018569216532251
+windstorm,MKD,healthcare,Vulnerability curve,0.6049335313844081
+flood_baseline_ds_sc0p5to2p0,ITA,gas,Vulnerability curve,0.6049117626651092
+windstorm,GRC,gas,Vulnerability curve,0.604764885369461
+earthquake_pga0p9to1p1,SRB,airports,Vulnerability curve,0.6037192789728216
+earthquake_pga0p9to1p1,AND,gas,Vulnerability curve,0.6030285097515679
+flood_baseline_ds_sc0p5to2p0,HUN,gas,Vulnerability curve,0.6019465200924776
+flood_baseline_ds_sc0p5to2p0,NLD,ports,Protection standard,0.6019220295465505
+flood_baseline_ds_sc0p5to2p0,PRT,airports,Protection standard,0.6018896384758567
+earthquake_pga0p9to1p1,SVK,gas,Vulnerability curve,0.6017844171857415
 flood_baseline_ds_sc0p5to2p0,FIN,rail,Cost / max-damage,0.6012675994555928
+windstorm,NLD,power,Cost / max-damage,0.6007199688088419
+earthquake_pga0p9to1p1,ALB,ports,Vulnerability curve,0.6006943240523793
 flood_baseline_ds_sc0p5to2p0,HRV,telecom,Protection standard,0.6000708149924564
 flood_baseline_ds_sc0p5to2p0,HUN,rail,Cost / max-damage,0.6000353485698455
-earthquake,MKD,healthcare,Vulnerability curve,0.5998535585106765
-earthquake,BEL,oil,Vulnerability curve,0.5993821331239544
-earthquake,SRB,power,Cost / max-damage,0.5983743714861541
+earthquake_pga0p9to1p1,CHE,airports,Vulnerability curve,0.5997110533947801
+windstorm,HUN,gas,Vulnerability curve,0.5981402137614402
 flood_baseline_ds_sc0p5to2p0,FRA,rail,Cost / max-damage,0.597706645010918
 flood_baseline_ds_sc0p5to2p0,SVK,rail,Cost / max-damage,0.59754286346196
-windstorm,HUN,gas,Vulnerability curve,0.5974062846707867
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,airports,Protection standard,0.5959854020906501
-windstorm,GRC,oil,Vulnerability curve,0.5952398466363982
-earthquake,LVA,airports,Vulnerability curve,0.5940974642641996
-earthquake,AUT,education,Vulnerability curve,0.5939333407587589
-earthquake,NLD,gas,Vulnerability curve,0.5924504144478938
+earthquake_pga0p9to1p1,GRC,healthcare,Vulnerability curve,0.5956589592346453
+earthquake_pga0p9to1p1,ROU,healthcare,Vulnerability curve,0.5955228445769185
+windstorm,GRC,oil,Vulnerability curve,0.5951846340295153
+earthquake_pga0p9to1p1,CHE,oil,Vulnerability curve,0.5945145306725671
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,oil,Cost / max-damage,0.5918329425867982
-earthquake,PRT,power,Cost / max-damage,0.5915877232690957
+earthquake_pga0p9to1p1,FRA,oil,Vulnerability curve,0.5913094904069668
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,ports,Protection standard,0.5912044957190187
-windstorm,HUN,power,Vulnerability curve,0.5910432409127753
-earthquake,CHE,gas,Vulnerability curve,0.590884207345081
+flood_baseline_ds_sc0p5to2p0,POL,airports,Protection standard,0.5910764628703254
+flood_baseline_ds_sc0p5to2p0,FRA,ports,Protection standard,0.5908697402186761
 flood_baseline_ds_sc0p5to2p0,EST,rail,Cost / max-damage,0.5908689872854765
-earthquake,ESP,education,Vulnerability curve,0.5900388184874309
+windstorm,HUN,power,Vulnerability curve,0.590445405498641
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,power,Cost / max-damage,0.5897375407145562
-earthquake,LIE,power,Cost / max-damage,0.5895281211731089
-earthquake,ROU,gas,Cost / max-damage,0.5875760247735254
-windstorm,FIN,gas,Vulnerability curve,0.5851755330218477
+earthquake_pga0p9to1p1,HUN,oil,Vulnerability curve,0.5889896951679068
+flood_baseline_ds_sc0p5to2p0,MKD,oil,Cost / max-damage,0.5882529574110497
+earthquake_pga0p9to1p1,ISL,airports,Vulnerability curve,0.588042285076724
+windstorm,FIN,gas,Vulnerability curve,0.5873434867407334
+earthquake_pga0p9to1p1,ESP,power,Cost / max-damage,0.5866350010735408
+earthquake_pga0p9to1p1,ESP,gas,Vulnerability curve,0.5864244737701518
+earthquake_pga0p9to1p1,BGR,airports,Vulnerability curve,0.5857881959120456
+flood_baseline_ds_sc0p5to2p0,BGR,airports,Protection standard,0.585422447941449
 coastal_baseline_ds_slr_sc0p5to2p0,CYP,telecom,Climate warming,0.5851574949546896
+windstorm,SVK,power,Vulnerability curve,0.5849053514785152
 flood_baseline_ds_sc0p5to2p0,DEU,rail,Cost / max-damage,0.584373886951422
+earthquake_pga0p9to1p1,SVN,telecom,Cost / max-damage,0.5840076223347554
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,roads,Vulnerability curve,0.5836983588007489
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,roads,Vulnerability curve,0.5834660343713254
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,rail,Cost / max-damage,0.5830228458103351
-earthquake,PRT,education,Vulnerability curve,0.582682121537417
-earthquake,AUT,gas,Vulnerability curve,0.5809295612599419
+flood_baseline_ds_sc0p5to2p0,HUN,ports,Protection standard,0.582940945571425
+earthquake_pga0p9to1p1,SRB,rail,Cost / max-damage,0.5815822335533603
 flood_baseline_ds_sc0p5to2p0,DNK,rail,Cost / max-damage,0.5809279671121751
+flood_baseline_ds_sc0p5to2p0,LVA,airports,Protection standard,0.5802016494943253
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,roads,Vulnerability curve,0.5801412979123474
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,oil,Cost / max-damage,0.5796199163656104
 flood_baseline_ds_sc0p5to2p0,LUX,rail,Cost / max-damage,0.5791339443698125
 flood_baseline_ds_sc0p5to2p0,IRL,telecom,Climate warming,0.5790602381137252
 flood_baseline_ds_sc0p5to2p0,HUN,telecom,Protection standard,0.5785890903539431
-windstorm,EST,gas,Vulnerability curve,0.5780406089455411
-earthquake,SRB,education,Vulnerability curve,0.5779667072781323
-windstorm,SVK,power,Vulnerability curve,0.5773117202825364
+earthquake_pga0p9to1p1,ESP,airports,Vulnerability curve,0.5779299065734057
+flood_baseline_ds_sc0p5to2p0,ITA,oil,Cost / max-damage,0.5776863684580389
+earthquake_pga0p9to1p1,AUT,rail,Cost / max-damage,0.5775379922188941
+earthquake_pga0p9to1p1,ITA,gas,Cost / max-damage,0.577340485856755
+windstorm,EST,gas,Vulnerability curve,0.5772146649367395
+flood_baseline_ds_sc0p5to2p0,SRB,airports,Protection standard,0.5763122296490248
+earthquake_pga0p9to1p1,FRA,power,Cost / max-damage,0.5761516972264321
+flood_baseline_ds_sc0p5to2p0,SVN,ports,Protection standard,0.5760206505655937
+earthquake_pga0p9to1p1,ROU,telecom,Cost / max-damage,0.5755398620875121
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,oil,Climate warming,0.5747962446353556
-windstorm,BGR,education,Vulnerability curve,0.5747309933779271
-windstorm,AND,healthcare,Vulnerability curve,0.5731970428423483
-earthquake,LTU,ports,Vulnerability curve,0.572960609585324
-earthquake,MLT,oil,Vulnerability curve,0.5706171615747784
-windstorm,SRB,education,Vulnerability curve,0.5705101665160679
+earthquake_pga0p9to1p1,DNK,rail,Vulnerability curve,0.574419956780199
+windstorm,BGR,education,Vulnerability curve,0.5738353971135386
+windstorm,AND,healthcare,Vulnerability curve,0.5729288380908688
+earthquake_pga0p9to1p1,IRL,rail,Vulnerability curve,0.5713847448702196
+earthquake_pga0p9to1p1,ITA,airports,Vulnerability curve,0.5712982301345205
+windstorm,SRB,education,Vulnerability curve,0.5711842704229341
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,education,Protection standard,0.5701921022040679
+flood_baseline_ds_sc0p5to2p0,SWE,ports,Climate warming,0.5701737431850923
+earthquake_pga0p9to1p1,BEL,gas,Vulnerability curve,0.5700120425054527
 coastal_baseline_ds_slr_sc0p5to2p0,EST,roads,Vulnerability curve,0.569836438443137
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,oil,Cost / max-damage,0.5697851958935238
-earthquake,DNK,rail,Vulnerability curve,0.5696965756194221
-windstorm,HRV,power,Cost / max-damage,0.5690605443113397
+flood_baseline_ds_sc0p5to2p0,HRV,oil,Cost / max-damage,0.5694814677386051
+earthquake_pga0p9to1p1,NLD,telecom,Cost / max-damage,0.5690708073129855
 flood_baseline_ds_sc0p5to2p0,DEU,telecom,Protection standard,0.5686043699849431
 coastal_baseline_ds_slr_sc0p5to2p0,POL,ports,Climate warming,0.5685210264596985
-earthquake,SVK,gas,Vulnerability curve,0.5683017410716468
-earthquake,ESP,power,Cost / max-damage,0.5680920785789081
-earthquake,NLD,airports,Vulnerability curve,0.5678846435125408
-earthquake,FRA,oil,Vulnerability curve,0.5659686266256938
+earthquake_pga0p9to1p1,FIN,rail,Vulnerability curve,0.5677128661660851
+earthquake_pga0p9to1p1,GBR,rail,Vulnerability curve,0.5671308239667989
+earthquake_pga0p9to1p1,ITA,education,Vulnerability curve,0.566179111979388
+earthquake_pga0p9to1p1,NOR,rail,Vulnerability curve,0.5655535599430644
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,power,Cost / max-damage,0.5654730850965844
-earthquake,MKD,oil,Cost / max-damage,0.5650557160199089
-earthquake,AUT,rail,Cost / max-damage,0.5645789218272224
-earthquake,SRB,rail,Cost / max-damage,0.5644481818221619
-windstorm,SRB,healthcare,Vulnerability curve,0.5637727440444966
-earthquake,AND,gas,Vulnerability curve,0.5637147969968052
-windstorm,LIE,education,Vulnerability curve,0.5637146374608824
-windstorm,HUN,oil,Vulnerability curve,0.5635655154707134
-windstorm,SWE,power,Cost / max-damage,0.5634750906430481
+flood_baseline_ds_sc0p5to2p0,LTU,ports,Climate warming,0.5651135634759974
+windstorm,SRB,healthcare,Vulnerability curve,0.5646646483974711
+flood_baseline_ds_sc0p5to2p0,ROU,oil,Cost / max-damage,0.5644348005845905
+earthquake_pga0p9to1p1,PRT,rail,Cost / max-damage,0.5642382482839605
+windstorm,LIE,education,Vulnerability curve,0.5639915125430227
+flood_baseline_ds_sc0p5to2p0,DNK,ports,Protection standard,0.5635078643015913
+earthquake_pga0p9to1p1,SVK,power,Cost / max-damage,0.5634716314539662
+windstorm,HUN,oil,Vulnerability curve,0.563386721845107
 coastal_baseline_ds_slr_sc0p5to2p0,POL,airports,Climate warming,0.5632778442078346
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,roads,Protection standard,0.5632076675941844
-earthquake,GBR,rail,Vulnerability curve,0.5629690534183442
+earthquake_pga0p9to1p1,POL,rail,Vulnerability curve,0.5631408687845011
+earthquake_pga0p9to1p1,LUX,power,Vulnerability curve,0.5629449824531412
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,oil,Cost / max-damage,0.5624170569733715
-earthquake,FIN,rail,Vulnerability curve,0.5624137790807233
 flood_baseline_ds_sc0p5to2p0,NLD,telecom,Protection standard,0.5618985793493669
-windstorm,ALB,oil,Vulnerability curve,0.5607014090008876
-earthquake,CHE,oil,Vulnerability curve,0.5604718238989932
+earthquake_pga0p9to1p1,ITA,telecom,Cost / max-damage,0.5613083250916204
+windstorm,ALB,oil,Vulnerability curve,0.5610189198104469
+earthquake_pga0p9to1p1,DEU,oil,Vulnerability curve,0.5608842383896716
+flood_baseline_ds_sc0p5to2p0,ALB,oil,Cost / max-damage,0.5605153328505841
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,roads,Vulnerability curve,0.5600370205898
+flood_baseline_ds_sc0p5to2p0,LTU,airports,Protection standard,0.5595773357626139
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,ports,Climate warming,0.5595722288219432
-windstorm,BGR,gas,Vulnerability curve,0.5588691583837742
-earthquake,NOR,rail,Vulnerability curve,0.5579172256285536
-earthquake,POL,rail,Vulnerability curve,0.5573881338382112
-earthquake,GRC,healthcare,Vulnerability curve,0.5572240524178359
-earthquake,ROU,healthcare,Vulnerability curve,0.5566822885754381
+earthquake_pga0p9to1p1,AUT,airports,Vulnerability curve,0.5590450246928038
+earthquake_pga0p9to1p1,HRV,education,Vulnerability curve,0.5590369348715415
+windstorm,BGR,gas,Vulnerability curve,0.5588201721852023
+earthquake_pga0p9to1p1,BGR,education,Vulnerability curve,0.5568383438574244
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,rail,Cost / max-damage,0.5562241218779904
+earthquake_pga0p9to1p1,BGR,telecom,Cost / max-damage,0.5561861410449951
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,telecom,Climate warming,0.5560666891121754
-earthquake,LUX,power,Vulnerability curve,0.5555625277715236
-earthquake,IRL,rail,Vulnerability curve,0.5547839289716973
-earthquake,LUX,rail,Vulnerability curve,0.5546456752087895
-windstorm,MKD,education,Vulnerability curve,0.5546057503118538
-earthquake,HUN,oil,Vulnerability curve,0.5533972261764009
-windstorm,CZE,power,Vulnerability curve,0.5518826829061734
-windstorm,SVN,power,Vulnerability curve,0.5501685805032595
-earthquake,FRA,power,Cost / max-damage,0.5491994953768891
-earthquake,SWE,rail,Vulnerability curve,0.547435936109513
-earthquake,PRT,rail,Cost / max-damage,0.5449186627582872
+windstorm,HRV,power,Cost / max-damage,0.5556947085462479
+earthquake_pga0p9to1p1,LUX,rail,Vulnerability curve,0.5554842032896307
+earthquake_pga0p9to1p1,MLT,telecom,Hazard intensity,0.5553958150712711
+flood_baseline_ds_sc0p5to2p0,HRV,airports,Protection standard,0.5553298994800222
+flood_baseline_ds_sc0p5to2p0,AUT,gas,Vulnerability curve,0.5551666031538524
+windstorm,MKD,education,Vulnerability curve,0.5549589455393477
+windstorm,CZE,power,Vulnerability curve,0.5546822216107716
+earthquake_pga0p9to1p1,HRV,oil,Cost / max-damage,0.5546267303756914
+earthquake_pga0p9to1p1,SWE,rail,Vulnerability curve,0.553274684228329
+windstorm,SVN,power,Vulnerability curve,0.5532313617519129
+earthquake_pga0p9to1p1,ISL,education,Vulnerability curve,0.5528641346519868
+earthquake_pga0p9to1p1,EST,rail,Vulnerability curve,0.5526143441590657
+windstorm,SWE,power,Cost / max-damage,0.5522835380201964
+earthquake_pga0p9to1p1,CYP,airports,Vulnerability curve,0.5520090782888808
+flood_baseline_ds_sc0p5to2p0,ROU,ports,Protection standard,0.5502904156218191
+earthquake_pga0p9to1p1,PRT,oil,Vulnerability curve,0.549777565314199
+earthquake_pga0p9to1p1,DEU,gas,Vulnerability curve,0.5493695153751412
+earthquake_pga0p9to1p1,FRA,telecom,Cost / max-damage,0.5488132632431818
+earthquake_pga0p9to1p1,CZE,rail,Vulnerability curve,0.5480625407388224
+earthquake_pga0p9to1p1,ISL,telecom,Cost / max-damage,0.547860347714455
+earthquake_pga0p9to1p1,LTU,rail,Vulnerability curve,0.5475478992608477
+flood_baseline_ds_sc0p5to2p0,SWE,airports,Climate warming,0.5466391438372911
+earthquake_pga0p9to1p1,CYP,gas,Cost / max-damage,0.5452868582741037
+earthquake_pga0p9to1p1,LVA,rail,Vulnerability curve,0.5452397758906841
+earthquake_pga0p9to1p1,DEU,power,Cost / max-damage,0.5452209992823757
+flood_baseline_ds_sc0p5to2p0,AUT,healthcare,Protection standard,0.5443198942647292
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,roads,Vulnerability curve,0.5442427029471837
 flood_baseline_ds_sc0p5to2p0,BEL,rail,Cost / max-damage,0.5437731941248031
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,telecom,Protection standard,0.5432469674979237
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,rail,Climate warming,0.5428278703669653
-earthquake,POL,telecom,Hazard intensity,0.5427497694242566
-earthquake,ESP,gas,Vulnerability curve,0.542148704320117
-earthquake,LTU,rail,Vulnerability curve,0.5420175063799114
+windstorm,PRT,power,Vulnerability curve,0.5427735601799153
+earthquake_pga0p9to1p1,SVN,airports,Vulnerability curve,0.5424826592495056
+flood_baseline_ds_sc0p5to2p0,ESP,gas,Vulnerability curve,0.5418107735480121
+earthquake_pga0p9to1p1,MKD,education,Vulnerability curve,0.5414159271454027
 flood_baseline_ds_sc0p5to2p0,EST,telecom,Climate warming,0.5410891901286513
-earthquake,ITA,gas,Cost / max-damage,0.5409680758596291
 flood_baseline_ds_sc0p5to2p0,GBR,rail,Cost / max-damage,0.5409046949104835
-earthquake,BEL,ports,Vulnerability curve,0.5408758127229296
-earthquake,FIN,telecom,Cost / max-damage,0.5405375830536921
-windstorm,AUT,power,Vulnerability curve,0.540121548996897
+earthquake_pga0p9to1p1,LVA,power,Cost / max-damage,0.5405379624717807
+windstorm,AUT,power,Vulnerability curve,0.5402885829246901
+earthquake_pga0p9to1p1,HRV,telecom,Cost / max-damage,0.540140989594564
+earthquake_pga0p9to1p1,ISL,oil,Cost / max-damage,0.5400669112429273
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,roads,Vulnerability curve,0.5399677000023322
-windstorm,PRT,power,Vulnerability curve,0.5390138881405038
-earthquake,EST,rail,Vulnerability curve,0.5382143201199453
+earthquake_pga0p9to1p1,CYP,education,Vulnerability curve,0.5395249159002159
+flood_baseline_ds_sc0p5to2p0,DNK,gas,Vulnerability curve,0.5394326297481781
+earthquake_pga0p9to1p1,MKD,airports,Vulnerability curve,0.5389805392071764
+earthquake_pga0p9to1p1,MLT,airports,Vulnerability curve,0.538821289445522
+earthquake_pga0p9to1p1,CHE,power,Cost / max-damage,0.5385839457186871
+earthquake_pga0p9to1p1,ALB,healthcare,Vulnerability curve,0.5382736401813939
+earthquake_pga0p9to1p1,ROU,airports,Vulnerability curve,0.5375319249213154
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,power,Vulnerability curve,0.5367921162425615
 flood_baseline_ds_sc0p5to2p0,BGR,telecom,Protection standard,0.5365485179832856
+earthquake_pga0p9to1p1,LIE,rail,Cost / max-damage,0.5362057918812144
 flood_baseline_ds_sc0p5to2p0,BEL,telecom,Protection standard,0.5356379290296688
+earthquake_pga0p9to1p1,ITA,oil,Cost / max-damage,0.5349829152686009
+earthquake_pga0p9to1p1,AND,telecom,Hazard intensity,0.5337964576847267
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,oil,Climate warming,0.5333762646692444
-earthquake,SVK,power,Cost / max-damage,0.533301219887503
 coastal_baseline_ds_slr_sc0p5to2p0,BEL,roads,Climate warming,0.5327340696714188
-earthquake,ITA,education,Vulnerability curve,0.532494707537003
-earthquake,LVA,rail,Vulnerability curve,0.5321729460490155
+earthquake_pga0p9to1p1,LVA,telecom,Cost / max-damage,0.5326586249065896
+earthquake_pga0p9to1p1,SVN,education,Vulnerability curve,0.5326173400344224
+earthquake_pga0p9to1p1,AUT,telecom,Cost / max-damage,0.5324550117499692
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,roads,Vulnerability curve,0.5321669944346894
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,airports,Protection standard,0.5320471112919676
+earthquake_pga0p9to1p1,ESP,telecom,Cost / max-damage,0.5318735970679989
+windstorm,CYP,gas,Vulnerability curve,0.5317721114746817
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,power,Vulnerability curve,0.5316260810576517
-windstorm,CYP,gas,Vulnerability curve,0.5312817804922356
-earthquake,ISL,education,Vulnerability curve,0.5309039845136854
+flood_baseline_ds_sc0p5to2p0,CHE,gas,Vulnerability curve,0.531175725344123
 flood_baseline_ds_sc0p5to2p0,GBR,telecom,Climate warming,0.5307656331571636
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,healthcare,Climate warming,0.530326572875978
-earthquake,BEL,gas,Vulnerability curve,0.5294699097164337
+flood_baseline_ds_sc0p5to2p0,GBR,ports,Climate warming,0.5298668650667043
+earthquake_pga0p9to1p1,ESP,rail,Cost / max-damage,0.5295891631967882
+flood_baseline_ds_sc0p5to2p0,FIN,healthcare,Protection standard,0.529559182730588
+flood_baseline_ds_sc0p5to2p0,DEU,ports,Protection standard,0.5295146392925147
+flood_baseline_ds_sc0p5to2p0,BEL,ports,Protection standard,0.5289846711189492
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,rail,Protection standard,0.5287862519867152
-earthquake,DEU,power,Cost / max-damage,0.5277881512752203
-earthquake,BGR,education,Vulnerability curve,0.5275076668084332
-earthquake,DEU,oil,Vulnerability curve,0.5270077933884518
-earthquake,HRV,education,Vulnerability curve,0.5262062103362322
-earthquake,CZE,rail,Vulnerability curve,0.525161913675137
-windstorm,GBR,power,Vulnerability curve,0.5238383480968559
+earthquake_pga0p9to1p1,ROU,education,Vulnerability curve,0.5283020089417465
+earthquake_pga0p9to1p1,PRT,airports,Vulnerability curve,0.5281167916677935
+earthquake_pga0p9to1p1,SVK,telecom,Hazard intensity,0.5268387668181771
+earthquake_pga0p9to1p1,GRC,airports,Vulnerability curve,0.5267968651682877
+flood_baseline_ds_sc0p5to2p0,DEU,airports,Protection standard,0.5267794718014008
+windstorm,GBR,power,Vulnerability curve,0.5257964432954099
+earthquake_pga0p9to1p1,SRB,oil,Vulnerability curve,0.5256846429286262
+earthquake_pga0p9to1p1,HRV,airports,Vulnerability curve,0.5255566980102488
+earthquake_pga0p9to1p1,CHE,rail,Cost / max-damage,0.5236545672995007
+earthquake_pga0p9to1p1,MKD,telecom,Cost / max-damage,0.5234416210476506
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,power,Vulnerability curve,0.5234345329154891
+earthquake_pga0p9to1p1,PRT,telecom,Cost / max-damage,0.5226045269356754
+earthquake_pga0p9to1p1,ESP,oil,Vulnerability curve,0.5221983123016609
 windstorm,LUX,rail,Vulnerability curve,0.5220806510890438
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,roads,Vulnerability curve,0.5220698847045541
-earthquake,FIN,power,Vulnerability curve,0.521998666402101
-earthquake,HRV,oil,Cost / max-damage,0.521752930470307
-earthquake,LVA,power,Cost / max-damage,0.5214993574132802
-earthquake,LIE,rail,Cost / max-damage,0.5203562955000176
+earthquake_pga0p9to1p1,SVK,rail,Cost / max-damage,0.5214644439097025
+flood_baseline_ds_sc0p5to2p0,SVK,oil,Cost / max-damage,0.5210096052221597
+earthquake_pga0p9to1p1,DEU,telecom,Cost / max-damage,0.5209708113332542
+earthquake_pga0p9to1p1,CHE,telecom,Hazard intensity,0.5207170962848888
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,education,Climate warming,0.5202487444564317
+earthquake_pga0p9to1p1,EST,power,Cost / max-damage,0.5201606174094191
 windstorm,BEL,rail,Vulnerability curve,0.520062006915667
-earthquake,ESP,rail,Cost / max-damage,0.5187861544821727
-earthquake,DEU,gas,Vulnerability curve,0.5177197707323163
+earthquake_pga0p9to1p1,SRB,telecom,Cost / max-damage,0.5190762727254592
+earthquake_pga0p9to1p1,GRC,telecom,Cost / max-damage,0.5188419641924209
+earthquake_pga0p9to1p1,DNK,power,Vulnerability curve,0.5187970836559502
+windstorm,FRA,power,Vulnerability curve,0.5184618445182357
+earthquake_pga0p9to1p1,DEU,rail,Cost / max-damage,0.5177992235285701
+earthquake_pga0p9to1p1,FIN,power,Vulnerability curve,0.5171840817728672
+earthquake_pga0p9to1p1,HUN,power,Cost / max-damage,0.5169451186197193
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,roads,Vulnerability curve,0.5161551407469269
 windstorm,IRL,rail,Vulnerability curve,0.5161041593351139
-windstorm,IRL,power,Vulnerability curve,0.5160544799007383
-earthquake,CHE,rail,Cost / max-damage,0.5158582686877896
-earthquake,FRA,ports,Vulnerability curve,0.5156292923832991
+earthquake_pga0p9to1p1,POL,power,Cost / max-damage,0.5159791713695887
+earthquake_pga0p9to1p1,HUN,telecom,Hazard intensity,0.5159517062875598
 flood_baseline_ds_sc0p5to2p0,SWE,rail,Cost / max-damage,0.5153987265964811
+windstorm,IRL,power,Vulnerability curve,0.5153191145018858
 flood_baseline_ds_sc0p5to2p0,LUX,telecom,Protection standard,0.5152033704872179
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,airports,Climate warming,0.5148718444994675
-earthquake,DNK,power,Vulnerability curve,0.5140524765970117
-earthquake,PRT,oil,Vulnerability curve,0.5137758668037056
-windstorm,FRA,power,Vulnerability curve,0.5136977400139807
-earthquake,CYP,education,Vulnerability curve,0.5135233497489978
+flood_baseline_ds_sc0p5to2p0,LVA,gas,Cost / max-damage,0.5145874697538063
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,healthcare,Climate warming,0.5134737030356757
-earthquake,CYP,gas,Cost / max-damage,0.513027671332933
+earthquake_pga0p9to1p1,LTU,power,Cost / max-damage,0.5132721115552373
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,power,Vulnerability curve,0.5129216383501971
+earthquake_pga0p9to1p1,GRC,education,Vulnerability curve,0.5128277661604502
 flood_baseline_ds_sc0p5to2p0,GRC,roads,Vulnerability curve,0.5126028534767608
-earthquake,FRA,airports,Vulnerability curve,0.5125241052223775
 windstorm,AUT,rail,Vulnerability curve,0.5124155913043116
+flood_baseline_ds_sc0p5to2p0,DNK,airports,Climate warming,0.5123865778165005
 windstorm,CZE,rail,Vulnerability curve,0.5119871830052914
 windstorm,FRA,rail,Vulnerability curve,0.5119381904218803
-windstorm,NOR,power,Cost / max-damage,0.5119251186592808
-earthquake,MKD,education,Vulnerability curve,0.5114452260128923
+earthquake_pga0p9to1p1,PRT,gas,Vulnerability curve,0.5118820467411014
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,education,Climate warming,0.5110737965835133
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,power,Vulnerability curve,0.5108637877599659
+flood_baseline_ds_sc0p5to2p0,ESP,oil,Cost / max-damage,0.5108085639780787
+earthquake_pga0p9to1p1,LIE,telecom,Hazard intensity,0.5106317627678907
 coastal_baseline_ds_slr_sc0p5to2p0,BEL,rail,Climate warming,0.5106040767953706
+earthquake_pga0p9to1p1,HUN,rail,Cost / max-damage,0.5102297161921403
+earthquake_pga0p9to1p1,NLD,power,Cost / max-damage,0.51014012616866
+flood_baseline_ds_sc0p5to2p0,HRV,gas,Cost / max-damage,0.5098812394205835
+earthquake_pga0p9to1p1,NLD,rail,Vulnerability curve,0.5098564069892801
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,airports,Vulnerability curve,0.5095288552262127
+earthquake_pga0p9to1p1,BEL,power,Cost / max-damage,0.5093161694269445
+earthquake_pga0p9to1p1,FRA,rail,Cost / max-damage,0.5088021887100422
+earthquake_pga0p9to1p1,IRL,power,Cost / max-damage,0.5086230019557089
 windstorm,CHE,rail,Vulnerability curve,0.5080605841171807
-earthquake,ISL,oil,Cost / max-damage,0.5078700911221127
 windstorm,POL,rail,Vulnerability curve,0.5075132599723537
 windstorm,DNK,rail,Cost / max-damage,0.5074611981794037
 flood_baseline_ds_sc0p5to2p0,DNK,telecom,Climate warming,0.5073825185867539
 flood_baseline_ds_sc0p5to2p0,SRB,telecom,Protection standard,0.5072262481813854
-earthquake,GBR,telecom,Hazard intensity,0.505697022067877
-earthquake,SVN,education,Vulnerability curve,0.5053688070591326
+earthquake_pga0p9to1p1,SWE,power,Cost / max-damage,0.5063332892464976
+windstorm,NOR,power,Cost / max-damage,0.5049604158641487
+earthquake_pga0p9to1p1,BEL,telecom,Cost / max-damage,0.5049464692537625
+windstorm,EST,power,Vulnerability curve,0.5048272582803124
 windstorm,GBR,rail,Vulnerability curve,0.5047821292371177
 coastal_baseline_ds_slr_sc0p5to2p0,CYP,power,Vulnerability curve,0.5042281348086488
-earthquake,CHE,power,Cost / max-damage,0.5042089636793471
 windstorm,LTU,rail,Vulnerability curve,0.5040852064560659
-earthquake,POL,power,Cost / max-damage,0.5040271483690483
-earthquake,EST,power,Cost / max-damage,0.5037820258042985
-earthquake,ITA,oil,Cost / max-damage,0.5034027016963104
+earthquake_pga0p9to1p1,SVN,gas,Vulnerability curve,0.5039264038957066
+earthquake_pga0p9to1p1,GBR,power,Vulnerability curve,0.5037906280513866
 windstorm,NOR,rail,Vulnerability curve,0.5031898247390131
-earthquake,SVK,rail,Cost / max-damage,0.5030863641958188
 windstorm,ESP,rail,Vulnerability curve,0.5029607613715394
-earthquake,LTU,power,Cost / max-damage,0.5024901475600849
-earthquake,GBR,power,Vulnerability curve,0.5018573460178134
 windstorm,NLD,rail,Vulnerability curve,0.501813876889459
-earthquake,DEU,rail,Cost / max-damage,0.501371059905397
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,roads,Vulnerability curve,0.5010111162528903
-earthquake,BEL,airports,Vulnerability curve,0.5009590070869884
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,oil,Climate warming,0.5006951080567589
+coastal_baseline_ds_slr_sc0p5to2p0,ITA,gas,Climate warming,0.5005932427789764
 flood_baseline_ds_sc0p5to2p0,ISL,roads,Vulnerability curve,0.5004855078203502
-windstorm,BEL,power,Cost / max-damage,0.500451730866196
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,education,Climate warming,0.5003224551611073
 flood_baseline_ds_sc0p5to2p0,IRL,rail,Cost / max-damage,0.5003001802481439
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,education,Vulnerability curve,0.5002509821589217
 windstorm,ISL,rail,Vulnerability curve,0.4998524113537194
-earthquake,ROU,education,Vulnerability curve,0.49941767532990017
-earthquake,NLD,power,Cost / max-damage,0.4992052401915576
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,power,Vulnerability curve,0.49871694304126474
-earthquake,IRL,power,Cost / max-damage,0.49869976681444067
-windstorm,EST,power,Vulnerability curve,0.49866144923390765
-earthquake,HUN,power,Cost / max-damage,0.49857231478762454
+windstorm,CHE,power,Vulnerability curve,0.49860084934058124
 windstorm,ITA,rail,Vulnerability curve,0.4985333189320762
 windstorm,LVA,rail,Vulnerability curve,0.49848999257174254
 flood_baseline_ds_sc0p5to2p0,ALB,telecom,Climate warming,0.49824116578768807
+flood_baseline_ds_sc0p5to2p0,EST,airports,Climate warming,0.49796843590519446
+earthquake_pga0p9to1p1,CZE,power,Cost / max-damage,0.4974790637827735
 windstorm,HRV,rail,Vulnerability curve,0.49697902562144075
-earthquake,ALB,healthcare,Vulnerability curve,0.49688012104773327
+earthquake_pga0p9to1p1,MLT,power,Cost / max-damage,0.49661089046617096
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,gas,Climate warming,0.4965366235026471
-windstorm,ISL,power,Cost / max-damage,0.49586629894756246
+earthquake_pga0p9to1p1,ALB,education,Vulnerability curve,0.49634845809330347
+flood_baseline_ds_sc0p5to2p0,POL,gas,Vulnerability curve,0.49619416927549187
+flood_baseline_ds_sc0p5to2p0,ROU,power,Vulnerability curve,0.49614392486646014
+earthquake_pga0p9to1p1,BGR,oil,Vulnerability curve,0.49592839496444463
 windstorm,DEU,rail,Vulnerability curve,0.495568509472585
-coastal_baseline_ds_slr_sc0p5to2p0,ITA,gas,Climate warming,0.49543716465137927
+earthquake_pga0p9to1p1,BEL,rail,Vulnerability curve,0.4950473867033755
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,power,Vulnerability curve,0.49499744382389044
-earthquake,SWE,power,Cost / max-damage,0.4947963771589674
-earthquake,HUN,rail,Cost / max-damage,0.49469213555057795
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,roads,Vulnerability curve,0.4944479973644286
+windstorm,BEL,power,Cost / max-damage,0.4942866255192471
+flood_baseline_ds_sc0p5to2p0,FIN,oil,Cost / max-damage,0.4942075583966976
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,airports,Cost / max-damage,0.49389417743841163
-earthquake,FRA,rail,Cost / max-damage,0.49376383054615314
 windstorm,SVN,rail,Vulnerability curve,0.4934627160707698
-earthquake,NLD,rail,Vulnerability curve,0.4930666466321234
-windstorm,CHE,power,Vulnerability curve,0.4928277795609866
 windstorm,SWE,rail,Vulnerability curve,0.49226301454843746
 coastal_baseline_ds_slr_sc0p5to2p0,POL,gas,Climate warming,0.4922225164931655
+earthquake_pga0p9to1p1,AUT,oil,Cost / max-damage,0.49160219628950375
 windstorm,PRT,rail,Vulnerability curve,0.49157008116630035
-earthquake,GRC,education,Vulnerability curve,0.4906581142076089
+windstorm,BGR,power,Vulnerability curve,0.4910557202364169
+windstorm,FIN,power,Vulnerability curve,0.49081684678128334
 flood_baseline_ds_sc0p5to2p0,BGR,roads,Vulnerability curve,0.49036703875353965
+earthquake_pga0p9to1p1,SVN,oil,Cost / max-damage,0.4901712386744508
 flood_baseline_ds_sc0p5to2p0,LTU,telecom,Climate warming,0.489489130861882
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,telecom,Protection standard,0.4886705934570236
+windstorm,ISL,power,Cost / max-damage,0.4882814612256326
 flood_baseline_ds_sc0p5to2p0,EST,roads,Vulnerability curve,0.48803001011221714
-earthquake,SRB,oil,Vulnerability curve,0.4872917508222889
-earthquake,ESP,oil,Vulnerability curve,0.48728035593070285
-windstorm,SRB,oil,Vulnerability curve,0.48642246260234323
-windstorm,SVK,oil,Vulnerability curve,0.4861249964109604
+earthquake_pga0p9to1p1,CYP,telecom,Hazard intensity,0.48802697658974814
+flood_baseline_ds_sc0p5to2p0,SRB,ports,Protection standard,0.4880191053225501
+windstorm,SRB,oil,Vulnerability curve,0.4878549319766649
+windstorm,SVK,oil,Vulnerability curve,0.4875173384661282
+flood_baseline_ds_sc0p5to2p0,ALB,power,Vulnerability curve,0.4866801280339996
+windstorm,POL,power,Vulnerability curve,0.4862811707454952
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,airports,Protection standard,0.48588992866338887
 windstorm,ALB,rail,Vulnerability curve,0.4848269395739921
+windstorm,SVN,gas,Vulnerability curve,0.4843059116955273
 windstorm,EST,rail,Vulnerability curve,0.4842640761286085
-windstorm,SVN,gas,Vulnerability curve,0.4833977895371849
-earthquake,CZE,power,Cost / max-damage,0.4832086057788511
+flood_baseline_ds_sc0p5to2p0,SVN,gas,Cost / max-damage,0.4840322171449737
+flood_baseline_ds_sc0p5to2p0,EST,ports,Protection standard,0.48387325728545916
 windstorm,SVK,rail,Vulnerability curve,0.4819911273390186
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,oil,Climate warming,0.481929108864362
-windstorm,BGR,power,Vulnerability curve,0.4816126093143362
-windstorm,FIN,power,Vulnerability curve,0.48135382700220974
+flood_baseline_ds_sc0p5to2p0,SVK,gas,Vulnerability curve,0.48168785741930437
+flood_baseline_ds_sc0p5to2p0,BGR,power,Vulnerability curve,0.4813635148434524
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,rail,Climate warming,0.4801654917340548
-coastal_baseline_ds_slr_sc0p5to2p0,PRT,power,Climate warming,0.4799569401042149
-windstorm,POL,power,Vulnerability curve,0.4797871773515393
-earthquake,BEL,rail,Vulnerability curve,0.47961402640017614
-earthquake,BEL,power,Cost / max-damage,0.4794081366964138
-earthquake,ALB,education,Vulnerability curve,0.4791695501781773
+flood_baseline_ds_sc0p5to2p0,AUT,education,Protection standard,0.4795817602424221
 windstorm,FIN,rail,Vulnerability curve,0.4789208791697357
-windstorm,DEU,power,Cost / max-damage,0.47697527693086983
-earthquake,ESP,ports,Vulnerability curve,0.47637093908457007
+flood_baseline_ds_sc0p5to2p0,SWE,oil,Climate warming,0.47727574125352684
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,power,Cost / max-damage,0.4763490341773796
 flood_baseline_ds_sc0p5to2p0,POL,roads,Vulnerability curve,0.47629674893701696
-earthquake,DEU,ports,Vulnerability curve,0.4761541599160413
+flood_baseline_ds_sc0p5to2p0,MKD,power,Vulnerability curve,0.4761544292257751
 flood_baseline_ds_sc0p5to2p0,ALB,roads,Vulnerability curve,0.4758844856871972
-earthquake,SVN,ports,Vulnerability curve,0.47587516157686954
-earthquake,AUT,ports,Vulnerability curve,0.4758669700972097
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,education,Vulnerability curve,0.4757003078371372
-earthquake,MLT,power,Cost / max-damage,0.47561623177282447
-windstorm,ESP,power,Cost / max-damage,0.4751661900617161
+flood_baseline_ds_sc0p5to2p0,BGR,oil,Cost / max-damage,0.4750833112904301
+flood_baseline_ds_sc0p5to2p0,LUX,oil,Cost / max-damage,0.47461307831933564
+flood_baseline_ds_sc0p5to2p0,ESP,power,Vulnerability curve,0.47434982500176537
+flood_baseline_ds_sc0p5to2p0,GRC,power,Vulnerability curve,0.4742144543940878
+flood_baseline_ds_sc0p5to2p0,FRA,oil,Cost / max-damage,0.4740258366375108
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,power,Cost / max-damage,0.4737480570067181
 windstorm,HUN,rail,Vulnerability curve,0.473697022878391
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,education,Climate warming,0.47353598409250514
-windstorm,LVA,power,Cost / max-damage,0.4731336268572831
 windstorm,GRC,rail,Vulnerability curve,0.472861390459996
+windstorm,DEU,power,Cost / max-damage,0.47210202382350386
 coastal_baseline_ds_slr_sc0p5to2p0,LTU,education,Vulnerability curve,0.4718270949774668
-earthquake,PRT,gas,Vulnerability curve,0.4716528131076556
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,rail,Cost / max-damage,0.47152824240094077
-earthquake,HUN,airports,Vulnerability curve,0.47148374563388695
+windstorm,SRB,gas,Vulnerability curve,0.471482236023238
+windstorm,MKD,oil,Vulnerability curve,0.4714081439523809
 windstorm,ROU,rail,Vulnerability curve,0.47110699837427344
+flood_baseline_ds_sc0p5to2p0,GBR,airports,Protection standard,0.47096847092357835
 flood_baseline_ds_sc0p5to2p0,LIE,roads,Vulnerability curve,0.4708660017135929
-windstorm,SRB,gas,Vulnerability curve,0.4704342270002209
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,education,Vulnerability curve,0.46997888981345365
-windstorm,MKD,oil,Vulnerability curve,0.469579464383659
-windstorm,ROU,oil,Vulnerability curve,0.4690386866929685
-earthquake,AUT,oil,Cost / max-damage,0.4685288529945913
-earthquake,HUN,ports,Vulnerability curve,0.4668765769610777
-earthquake,SVN,oil,Cost / max-damage,0.46662710384932693
+earthquake_pga0p9to1p1,ALB,airports,Vulnerability curve,0.4689962787791159
+coastal_baseline_ds_slr_sc0p5to2p0,PRT,power,Climate warming,0.4682433884169934
+flood_baseline_ds_sc0p5to2p0,SVN,airports,Protection standard,0.4680700945699055
+flood_baseline_ds_sc0p5to2p0,POL,oil,Cost / max-damage,0.4680322076464073
+flood_baseline_ds_sc0p5to2p0,NOR,power,Cost / max-damage,0.46745797158191504
+windstorm,ROU,oil,Vulnerability curve,0.46709004628714756
+windstorm,ESP,power,Cost / max-damage,0.46701134971386576
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,roads,Vulnerability curve,0.46640822472529175
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,education,Vulnerability curve,0.4654008633564779
 flood_baseline_ds_sc0p5to2p0,ROU,roads,Vulnerability curve,0.4650740220871541
-earthquake,SRB,ports,Vulnerability curve,0.46460501844498037
-earthquake,MLT,ports,Vulnerability curve,0.4643710896858515
+windstorm,LVA,power,Cost / max-damage,0.4646873013939311
 windstorm,BGR,rail,Vulnerability curve,0.4637478116886526
 flood_baseline_ds_sc0p5to2p0,CZE,roads,Vulnerability curve,0.46327346147561327
-windstorm,GRC,power,Cost / max-damage,0.46325501425505117
-earthquake,CHE,ports,Vulnerability curve,0.46302012927678365
 windstorm,SRB,rail,Vulnerability curve,0.46300240131405107
 flood_baseline_ds_sc0p5to2p0,ROU,telecom,Protection standard,0.4626987649355769
-earthquake,AND,airports,Hazard intensity,0.462040799311864
 flood_baseline_ds_sc0p5to2p0,LVA,roads,Vulnerability curve,0.4619945176187284
 flood_baseline_ds_sc0p5to2p0,MKD,roads,Vulnerability curve,0.46145012345446246
-earthquake,SVK,airports,Vulnerability curve,0.46119586192835266
-earthquake,BGR,oil,Cost / max-damage,0.46112893878605554
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,education,Vulnerability curve,0.4597601054922809
+flood_baseline_ds_sc0p5to2p0,IRL,airports,Protection standard,0.4594796598823342
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,power,Vulnerability curve,0.4593347814157456
+flood_baseline_ds_sc0p5to2p0,ISL,power,Vulnerability curve,0.4584884685186472
+earthquake_pga0p9to1p1,ALB,telecom,Hazard intensity,0.4583512631982979
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,oil,Cost / max-damage,0.4582642767863679
 coastal_baseline_ds_slr_sc0p5to2p0,POL,rail,Cost / max-damage,0.4582516134659384
+flood_baseline_ds_sc0p5to2p0,NLD,healthcare,Protection standard,0.45816297729282457
+flood_baseline_ds_sc0p5to2p0,ROU,healthcare,Protection standard,0.4567773947534771
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,roads,Climate warming,0.4560878227343772
-earthquake,SVN,gas,Vulnerability curve,0.45554397231223887
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,gas,Climate warming,0.4554824404383648
-earthquake,DEU,airports,Vulnerability curve,0.45521056500576246
+windstorm,GRC,power,Cost / max-damage,0.4543629700562712
 coastal_baseline_ds_slr_sc0p5to2p0,POL,telecom,Climate warming,0.4543182559838713
-earthquake,SVK,ports,Vulnerability curve,0.4540622168336968
+flood_baseline_ds_sc0p5to2p0,NOR,healthcare,Protection standard,0.45399432514805566
 flood_baseline_ds_sc0p5to2p0,LTU,roads,Vulnerability curve,0.453470802076167
-earthquake,LIE,airports,Vulnerability curve,0.4533616630192413
-windstorm,ALB,power,Cost / max-damage,0.4524416170601765
 coastal_baseline_ds_slr_sc0p5to2p0,CYP,roads,Vulnerability curve,0.4523525544456202
 windstorm,MKD,rail,Vulnerability curve,0.45219067977503274
-earthquake,BGR,ports,Hazard intensity,0.448532582764382
-windstorm,LTU,power,Cost / max-damage,0.44822374695193967
+windstorm,LUX,power,Vulnerability curve,0.44936563576662747
+flood_baseline_ds_sc0p5to2p0,MKD,healthcare,Protection standard,0.4492192805646744
+flood_baseline_ds_sc0p5to2p0,LVA,power,Vulnerability curve,0.4479536378803127
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,education,Vulnerability curve,0.44769944856490734
-windstorm,LUX,power,Vulnerability curve,0.4471669900370598
-earthquake,PRT,ports,Vulnerability curve,0.4467857200585986
+coastal_baseline_ds_slr_sc0p5to2p0,SWE,gas,Climate warming,0.4476444193036325
+flood_baseline_ds_sc0p5to2p0,BEL,airports,Protection standard,0.4469965804475731
 flood_baseline_ds_sc0p5to2p0,NLD,rail,Cost / max-damage,0.4464004875169659
+flood_baseline_ds_sc0p5to2p0,HRV,power,Vulnerability curve,0.4463952278851794
+flood_baseline_ds_sc0p5to2p0,LTU,gas,Cost / max-damage,0.4460564453689797
 coastal_baseline_ds_slr_sc0p5to2p0,EST,education,Vulnerability curve,0.4460519899895347
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,healthcare,Protection standard,0.4454814977804391
-windstorm,CYP,power,Cost / max-damage,0.4449502285607173
-earthquake,HRV,ports,Vulnerability curve,0.4439661936615492
-windstorm,SVN,oil,Hazard intensity,0.44391195327941224
+windstorm,ALB,power,Cost / max-damage,0.4444217987132219
+flood_baseline_ds_sc0p5to2p0,POL,power,Vulnerability curve,0.44406253328892087
+windstorm,SVN,oil,Hazard intensity,0.44379683349656557
+windstorm,CHE,airports,Hazard intensity,0.443271941505263
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,rail,Cost / max-damage,0.4427411782247403
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,telecom,Protection standard,0.44260722247413437
-windstorm,CHE,airports,Hazard intensity,0.442529639221215
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,education,Vulnerability curve,0.44181228542252965
+flood_baseline_ds_sc0p5to2p0,HUN,oil,Cost / max-damage,0.44123375615548416
 flood_baseline_ds_sc0p5to2p0,HUN,roads,Vulnerability curve,0.4410779184946663
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,gas,Cost / max-damage,0.44103464400846126
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,education,Vulnerability curve,0.44064759990396196
 flood_baseline_ds_sc0p5to2p0,PRT,roads,Vulnerability curve,0.4401587143418188
-earthquake,ITA,ports,Vulnerability curve,0.43990287999351324
-earthquake,ROU,ports,Hazard intensity,0.439855886657778
+flood_baseline_ds_sc0p5to2p0,GRC,education,Vulnerability curve,0.43979956063872244
 coastal_baseline_ds_slr_sc0p5to2p0,ESP,rail,Climate warming,0.4397565632707184
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,education,Vulnerability curve,0.43966551435990875
 flood_baseline_ds_sc0p5to2p0,ESP,roads,Vulnerability curve,0.43933961878388017
+flood_baseline_ds_sc0p5to2p0,ITA,power,Vulnerability curve,0.4384631195927545
+flood_baseline_ds_sc0p5to2p0,PRT,power,Vulnerability curve,0.4384297285924425
 coastal_baseline_ds_slr_sc0p5to2p0,POL,roads,Vulnerability curve,0.4383204932001054
-windstorm,ROU,gas,Vulnerability curve,0.4383199581257375
+windstorm,CYP,power,Cost / max-damage,0.43811631699082754
+flood_baseline_ds_sc0p5to2p0,SVK,healthcare,Protection standard,0.43775962780043537
 windstorm,CYP,rail,Vulnerability curve,0.43734347513569194
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,rail,Climate warming,0.43718024448488946
-coastal_baseline_ds_slr_sc0p5to2p0,SWE,gas,Climate warming,0.43683676672936766
+windstorm,ROU,gas,Vulnerability curve,0.4368648617017139
+windstorm,LTU,power,Cost / max-damage,0.4367733549190493
 coastal_baseline_ds_slr_sc0p5to2p0,CYP,airports,Climate warming,0.4367310882328987
-earthquake,AND,power,Hazard intensity,0.43661039007748975
-windstorm,ITA,power,Cost / max-damage,0.4362196561962956
-windstorm,BGR,oil,Hazard intensity,0.435432434435892
+flood_baseline_ds_sc0p5to2p0,IRL,oil,Cost / max-damage,0.4361024802367653
+windstorm,BGR,oil,Hazard intensity,0.4353956084786948
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,roads,Climate warming,0.434602826405963
-earthquake,ISL,airports,Hazard intensity,0.43354065917814627
-earthquake,ISL,ports,Vulnerability curve,0.43257679392868675
-earthquake,CHE,airports,Vulnerability curve,0.4319620106549579
+flood_baseline_ds_sc0p5to2p0,SRB,power,Vulnerability curve,0.43433163778131795
+flood_baseline_ds_sc0p5to2p0,CZE,power,Vulnerability curve,0.43394181301730117
+flood_baseline_ds_sc0p5to2p0,LUX,healthcare,Protection standard,0.4335815852830628
+flood_baseline_ds_sc0p5to2p0,AUT,oil,Protection standard,0.4330001434830793
+flood_baseline_ds_sc0p5to2p0,SVN,oil,Cost / max-damage,0.4320081900695974
 flood_baseline_ds_sc0p5to2p0,FIN,roads,Vulnerability curve,0.43167701661960495
+windstorm,MLT,power,Vulnerability curve,0.43160476589473457
+coastal_baseline_ds_slr_sc0p5to2p0,ALB,gas,Climate warming,0.43093489778550026
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,power,Vulnerability curve,0.4308899629838036
-earthquake,CYP,ports,Vulnerability curve,0.4294425871404189
-earthquake,GRC,ports,Vulnerability curve,0.42911614680139326
-windstorm,MLT,power,Vulnerability curve,0.42776540291013104
-windstorm,FRA,airports,Cost / max-damage,0.42727323463575667
-earthquake,ALB,ports,Vulnerability curve,0.4271903956593383
+windstorm,ITA,power,Cost / max-damage,0.43063062229147886
+flood_baseline_ds_sc0p5to2p0,IRL,gas,Cost / max-damage,0.43054660577067183
+flood_baseline_ds_sc0p5to2p0,SWE,gas,Vulnerability curve,0.43018668438176794
+flood_baseline_ds_sc0p5to2p0,DEU,oil,Cost / max-damage,0.42996718404426326
+flood_baseline_ds_sc0p5to2p0,NOR,gas,Cost / max-damage,0.4283313884824355
+windstorm,FRA,airports,Cost / max-damage,0.4274994533369828
+flood_baseline_ds_sc0p5to2p0,ESP,healthcare,Protection standard,0.427320036112189
+flood_baseline_ds_sc0p5to2p0,SRB,oil,Cost / max-damage,0.4270959233178598
+earthquake_pga0p9to1p1,AND,power,Hazard intensity,0.4266862619144254
 flood_baseline_ds_sc0p5to2p0,HRV,roads,Vulnerability curve,0.42658007025348416
+flood_baseline_ds_sc0p5to2p0,NOR,education,Protection standard,0.426408754683188
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,roads,Vulnerability curve,0.42588744754304153
-earthquake,ESP,airports,Vulnerability curve,0.424856746441924
+flood_baseline_ds_sc0p5to2p0,PRT,healthcare,Protection standard,0.4258497450385989
+flood_baseline_ds_sc0p5to2p0,EST,power,Vulnerability curve,0.42528028878651847
 coastal_baseline_ds_slr_sc0p5to2p0,IRL,healthcare,Climate warming,0.42472299156540827
-windstorm,DEU,airports,Cost / max-damage,0.4235331965887765
-windstorm,DNK,airports,Cost / max-damage,0.4229111983969544
-earthquake,SRB,airports,Vulnerability curve,0.42237386009917866
-windstorm,ROU,power,Cost / max-damage,0.4218100747625483
+flood_baseline_ds_sc0p5to2p0,DNK,power,Vulnerability curve,0.4244025076400361
+flood_baseline_ds_sc0p5to2p0,LTU,power,Vulnerability curve,0.42427255570777617
+windstorm,DNK,airports,Cost / max-damage,0.4224490075264518
+flood_baseline_ds_sc0p5to2p0,IRL,healthcare,Climate warming,0.42236759271359936
+windstorm,DEU,airports,Cost / max-damage,0.4219462945095146
+flood_baseline_ds_sc0p5to2p0,AND,healthcare,Protection standard,0.4217950997936838
 flood_baseline_ds_sc0p5to2p0,FRA,roads,Vulnerability curve,0.4215852251184344
-windstorm,SRB,power,Cost / max-damage,0.4213278273537765
-windstorm,LIE,power,Vulnerability curve,0.4194603900375949
-coastal_baseline_ds_slr_sc0p5to2p0,ALB,gas,Climate warming,0.4190433294254086
+flood_baseline_ds_sc0p5to2p0,SVN,healthcare,Protection standard,0.4215490106254817
+flood_baseline_ds_sc0p5to2p0,CZE,healthcare,Protection standard,0.42102927594213774
+flood_baseline_ds_sc0p5to2p0,BEL,oil,Cost / max-damage,0.4188595094110559
 flood_baseline_ds_sc0p5to2p0,NOR,roads,Protection standard,0.41837868555089636
 flood_baseline_ds_sc0p5to2p0,SRB,roads,Vulnerability curve,0.4180839114115718
-windstorm,EST,airports,Hazard intensity,0.41781950307198235
+flood_baseline_ds_sc0p5to2p0,GBR,power,Vulnerability curve,0.41761846312833706
+windstorm,LIE,power,Vulnerability curve,0.41750422404221527
+flood_baseline_ds_sc0p5to2p0,FRA,power,Vulnerability curve,0.4172954514705723
+windstorm,EST,airports,Hazard intensity,0.4166942342662673
+flood_baseline_ds_sc0p5to2p0,NOR,oil,Protection standard,0.4164529742080779
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,roads,Vulnerability curve,0.4161628924082655
+flood_baseline_ds_sc0p5to2p0,AUT,power,Vulnerability curve,0.41602319505322505
 flood_baseline_ds_sc0p5to2p0,DNK,roads,Vulnerability curve,0.41525247502052104
-earthquake,BGR,airports,Hazard intensity,0.41070706187516115
-windstorm,GBR,airports,Cost / max-damage,0.4104399495612589
-windstorm,HRV,airports,Cost / max-damage,0.40956798886111184
+flood_baseline_ds_sc0p5to2p0,CHE,power,Cost / max-damage,0.41515019089546823
+flood_baseline_ds_sc0p5to2p0,LTU,healthcare,Protection standard,0.4146543311521293
+flood_baseline_ds_sc0p5to2p0,NLD,gas,Protection standard,0.4139664109417847
+flood_baseline_ds_sc0p5to2p0,MKD,airports,Protection standard,0.41305548878490134
+windstorm,SRB,power,Cost / max-damage,0.4124013168055907
+windstorm,GBR,airports,Cost / max-damage,0.41097801695835273
+windstorm,ROU,power,Cost / max-damage,0.41072235176820254
+windstorm,HRV,airports,Cost / max-damage,0.4096232741877499
+flood_baseline_ds_sc0p5to2p0,FRA,gas,Cost / max-damage,0.4093914294754726
 coastal_baseline_ds_slr_sc0p5to2p0,ITA,power,Climate warming,0.4083535365975653
 coastal_baseline_ds_slr_sc0p5to2p0,ALB,education,Vulnerability curve,0.40785116297264357
-earthquake,AUT,airports,Vulnerability curve,0.40779190086181005
-windstorm,ISL,airports,Cost / max-damage,0.4074627757795778
-windstorm,ITA,airports,Hazard intensity,0.40724931697385963
-windstorm,MKD,power,Cost / max-damage,0.4071510920856165
+flood_baseline_ds_sc0p5to2p0,DEU,power,Vulnerability curve,0.40772852413539434
+flood_baseline_ds_sc0p5to2p0,SWE,healthcare,Climate warming,0.4076959160393426
+windstorm,ITA,airports,Hazard intensity,0.4075042849043016
+flood_baseline_ds_sc0p5to2p0,IRL,power,Vulnerability curve,0.4071419763411467
+windstorm,ISL,airports,Cost / max-damage,0.406958586059989
+flood_baseline_ds_sc0p5to2p0,LIE,power,Vulnerability curve,0.4069351080727925
 coastal_baseline_ds_slr_sc0p5to2p0,POL,power,Vulnerability curve,0.4065389084264016
+flood_baseline_ds_sc0p5to2p0,GRC,healthcare,Protection standard,0.4060999381974972
 coastal_baseline_ds_slr_sc0p5to2p0,POL,education,Climate warming,0.4057353209247506
+flood_baseline_ds_sc0p5to2p0,FRA,healthcare,Protection standard,0.4057033686996864
 flood_baseline_ds_sc0p5to2p0,ITA,roads,Vulnerability curve,0.405609424070334
-earthquake,ITA,airports,Vulnerability curve,0.40475468234639583
+flood_baseline_ds_sc0p5to2p0,HUN,power,Vulnerability curve,0.4050241405394722
 windstorm,LIE,rail,Vulnerability curve,0.4036863440807314
-windstorm,NOR,airports,Cost / max-damage,0.4030907726457825
-windstorm,IRL,airports,Cost / max-damage,0.4029828165014192
-windstorm,LUX,airports,Hazard intensity,0.4014944139502517
+windstorm,LUX,airports,Hazard intensity,0.4035508259957136
+flood_baseline_ds_sc0p5to2p0,CHE,healthcare,Protection standard,0.40324726591564775
+flood_baseline_ds_sc0p5to2p0,GBR,gas,Cost / max-damage,0.40241231688262036
+windstorm,NOR,airports,Cost / max-damage,0.40237001880456835
+windstorm,IRL,airports,Cost / max-damage,0.40163803922275065
+flood_baseline_ds_sc0p5to2p0,DEU,gas,Vulnerability curve,0.4015482342941487
+flood_baseline_ds_sc0p5to2p0,ROU,education,Vulnerability curve,0.40003620041042515
 coastal_baseline_ds_slr_sc0p5to2p0,SVN,healthcare,Climate warming,0.3993306552202216
-earthquake,CYP,airports,Vulnerability curve,0.3983521444952136
-windstorm,AUT,airports,Hazard intensity,0.39612457769451853
+flood_baseline_ds_sc0p5to2p0,ITA,healthcare,Protection standard,0.398140037260843
+flood_baseline_ds_sc0p5to2p0,HRV,healthcare,Protection standard,0.39734807739190237
+flood_baseline_ds_sc0p5to2p0,FIN,power,Vulnerability curve,0.3968336393226988
+windstorm,AUT,airports,Hazard intensity,0.39672771706847554
+coastal_baseline_ds_slr_sc0p5to2p0,IRL,power,Vulnerability curve,0.3965230536768721
 flood_baseline_ds_sc0p5to2p0,CHE,roads,Vulnerability curve,0.3958035993562038
-earthquake,MLT,airports,Hazard intensity,0.3943089332505839
-earthquake,ROU,airports,Vulnerability curve,0.394164337037604
+coastal_baseline_ds_slr_sc0p5to2p0,ESP,power,Vulnerability curve,0.39399387796483964
+windstorm,MKD,power,Cost / max-damage,0.3938034302336658
+flood_baseline_ds_sc0p5to2p0,ISL,education,Vulnerability curve,0.3937636019559353
 coastal_baseline_ds_slr_sc0p5to2p0,NOR,healthcare,Protection standard,0.3927407585219711
-earthquake,SVN,airports,Vulnerability curve,0.39224427202211637
-coastal_baseline_ds_slr_sc0p5to2p0,ESP,power,Vulnerability curve,0.39096568179377594
+flood_baseline_ds_sc0p5to2p0,SVN,education,Protection standard,0.39254172336925913
+flood_baseline_ds_sc0p5to2p0,BEL,gas,Cost / max-damage,0.39121545268967955
+flood_baseline_ds_sc0p5to2p0,BGR,education,Vulnerability curve,0.3907936871939476
 flood_baseline_ds_sc0p5to2p0,SVN,roads,Vulnerability curve,0.3907520317858302
+flood_baseline_ds_sc0p5to2p0,SWE,power,Vulnerability curve,0.390097272969561
+flood_baseline_ds_sc0p5to2p0,SVK,power,Cost / max-damage,0.3897507847688589
 flood_baseline_ds_sc0p5to2p0,DEU,roads,Vulnerability curve,0.3897280370524466
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,education,Climate warming,0.38943738515011717
 flood_baseline_ds_sc0p5to2p0,AUT,roads,Protection standard,0.38929730348521824
-earthquake,MKD,airports,Vulnerability curve,0.38896315425680755
+flood_baseline_ds_sc0p5to2p0,DNK,education,Vulnerability curve,0.38897510891137516
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,education,Vulnerability curve,0.38856792560903974
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,gas,Cost / max-damage,0.38765134074674074
 coastal_baseline_ds_slr_sc0p5to2p0,MLT,healthcare,Protection standard,0.3865924860420614
-earthquake,GRC,airports,Vulnerability curve,0.38656489714462394
 coastal_baseline_ds_slr_sc0p5to2p0,FRA,roads,Climate warming,0.38654989899764475
-earthquake,PRT,airports,Hazard intensity,0.3841887401519245
+flood_baseline_ds_sc0p5to2p0,BEL,healthcare,Protection standard,0.38493459555057
 flood_baseline_ds_sc0p5to2p0,SVK,roads,Vulnerability curve,0.3838691776918996
+flood_baseline_ds_sc0p5to2p0,GBR,oil,Cost / max-damage,0.38353732591538653
 flood_baseline_ds_sc0p5to2p0,LVA,telecom,Vulnerability curve,0.3829623734618002
+flood_baseline_ds_sc0p5to2p0,ISL,healthcare,Protection standard,0.38290120974726494
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,healthcare,Cost / max-damage,0.38152865792717766
 coastal_baseline_ds_slr_sc0p5to2p0,GRC,healthcare,Protection standard,0.38092346533951077
-earthquake,HRV,airports,Vulnerability curve,0.37965785019395415
-windstorm,LTU,airports,Cost / max-damage,0.3794992230785149
-windstorm,LVA,airports,Cost / max-damage,0.37637346124826976
+flood_baseline_ds_sc0p5to2p0,SVN,power,Vulnerability curve,0.3808081632926414
+flood_baseline_ds_sc0p5to2p0,DNK,healthcare,Climate warming,0.3786698532342767
+windstorm,LTU,airports,Cost / max-damage,0.37780349523430573
+windstorm,LVA,airports,Cost / max-damage,0.3769949160112047
+flood_baseline_ds_sc0p5to2p0,PRT,education,Cost / max-damage,0.3766420938093988
+flood_baseline_ds_sc0p5to2p0,IRL,education,Climate warming,0.3764029105708884
+flood_baseline_ds_sc0p5to2p0,DEU,healthcare,Protection standard,0.37527152838941646
 flood_baseline_ds_sc0p5to2p0,LUX,roads,Protection standard,0.3751351276271887
-windstorm,POL,airports,Hazard intensity,0.37325890690080826
+flood_baseline_ds_sc0p5to2p0,MKD,education,Vulnerability curve,0.3749447276179098
+flood_baseline_ds_sc0p5to2p0,LUX,education,Protection standard,0.3742674145014648
+flood_baseline_ds_sc0p5to2p0,SRB,healthcare,Protection standard,0.37370759308485646
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,roads,Climate warming,0.3730107247580093
-coastal_baseline_ds_slr_sc0p5to2p0,IRL,power,Vulnerability curve,0.37285902605614296
 coastal_baseline_ds_slr_sc0p5to2p0,HRV,healthcare,Protection standard,0.37227679163277966
-windstorm,NLD,airports,Hazard intensity,0.3698808776221081
+windstorm,POL,airports,Hazard intensity,0.3719745481623048
+flood_baseline_ds_sc0p5to2p0,BGR,healthcare,Cost / max-damage,0.3700238872472839
+windstorm,NLD,airports,Hazard intensity,0.36997066441696613
 coastal_baseline_ds_slr_sc0p5to2p0,DEU,education,Cost / max-damage,0.36956200174143583
 flood_baseline_ds_sc0p5to2p0,IRL,roads,Vulnerability curve,0.36726693480833705
-windstorm,ESP,airports,Cost / max-damage,0.36416339546586507
 coastal_baseline_ds_slr_sc0p5to2p0,SWE,healthcare,Cost / max-damage,0.3640011623787598
+windstorm,ESP,airports,Cost / max-damage,0.3639007078488384
+flood_baseline_ds_sc0p5to2p0,LUX,power,Cost / max-damage,0.3621403198487481
 coastal_baseline_ds_slr_sc0p5to2p0,LVA,healthcare,Cost / max-damage,0.3618162036926914
-windstorm,BEL,airports,Cost / max-damage,0.36173063611822687
-windstorm,SWE,airports,Hazard intensity,0.3608657246786387
+flood_baseline_ds_sc0p5to2p0,SWE,education,Climate warming,0.3617945801789251
+flood_baseline_ds_sc0p5to2p0,HRV,education,Vulnerability curve,0.36152637940255683
+flood_baseline_ds_sc0p5to2p0,HUN,healthcare,Protection standard,0.36073028693238773
+windstorm,BEL,airports,Cost / max-damage,0.360723739433307
 coastal_baseline_ds_slr_sc0p5to2p0,EST,power,Cost / max-damage,0.36034949292622287
+windstorm,SWE,airports,Hazard intensity,0.36033251627703233
+flood_baseline_ds_sc0p5to2p0,HUN,education,Vulnerability curve,0.3598800912625861
+flood_baseline_ds_sc0p5to2p0,BEL,power,Cost / max-damage,0.35888245610389663
+flood_baseline_ds_sc0p5to2p0,SVK,education,Vulnerability curve,0.35877662432731633
+flood_baseline_ds_sc0p5to2p0,GBR,healthcare,Climate warming,0.35710144772349317
+flood_baseline_ds_sc0p5to2p0,FIN,education,Protection standard,0.3567099935181491
 flood_baseline_ds_sc0p5to2p0,NLD,roads,Protection standard,0.3561550240721017
-earthquake,ALB,airports,Vulnerability curve,0.3545109953153872
+flood_baseline_ds_sc0p5to2p0,POL,education,Vulnerability curve,0.35477138433929134
+flood_baseline_ds_sc0p5to2p0,NLD,education,Protection standard,0.3544510515362538
+flood_baseline_ds_sc0p5to2p0,ALB,healthcare,Protection standard,0.35421353088339697
+flood_baseline_ds_sc0p5to2p0,ALB,airports,Vulnerability curve,0.34895204537290725
 coastal_baseline_ds_slr_sc0p5to2p0,GBR,power,Vulnerability curve,0.34818664358828866
+flood_baseline_ds_sc0p5to2p0,ESP,education,Protection standard,0.34637717946715885
 coastal_baseline_ds_slr_sc0p5to2p0,PRT,healthcare,Climate warming,0.3461467723730805
+flood_baseline_ds_sc0p5to2p0,NLD,power,Vulnerability curve,0.34604496415529484
+flood_baseline_ds_sc0p5to2p0,CHE,education,Protection standard,0.3456190895839488
+flood_baseline_ds_sc0p5to2p0,BEL,education,Protection standard,0.34195692401749594
 flood_baseline_ds_sc0p5to2p0,GBR,roads,Vulnerability curve,0.34112709140425923
 flood_baseline_ds_sc0p5to2p0,SWE,roads,Climate warming,0.3378602538121029
+flood_baseline_ds_sc0p5to2p0,ALB,education,Vulnerability curve,0.33522668792167337
+flood_baseline_ds_sc0p5to2p0,FRA,education,Protection standard,0.33507161886079995
 flood_baseline_ds_sc0p5to2p0,BEL,roads,Vulnerability curve,0.3343951764122591
 coastal_baseline_ds_slr_sc0p5to2p0,DNK,healthcare,Protection standard,0.3274486855760018
+flood_baseline_ds_sc0p5to2p0,LVA,healthcare,Cost / max-damage,0.3255396984075495
+flood_baseline_ds_sc0p5to2p0,POL,healthcare,Cost / max-damage,0.32275429663858
+flood_baseline_ds_sc0p5to2p0,EST,healthcare,Climate warming,0.3220882954882484
+flood_baseline_ds_sc0p5to2p0,LIE,education,Vulnerability curve,0.3170744533198152
+flood_baseline_ds_sc0p5to2p0,EST,education,Climate warming,0.31613417298528207
+flood_baseline_ds_sc0p5to2p0,GBR,education,Climate warming,0.31564931519286804
+flood_baseline_ds_sc0p5to2p0,ITA,education,Vulnerability curve,0.3154805827632181
+flood_baseline_ds_sc0p5to2p0,CZE,education,Protection standard,0.31403265530320595
 coastal_baseline_ds_slr_sc0p5to2p0,EST,airports,Protection standard,0.3132563560955841
+flood_baseline_ds_sc0p5to2p0,SRB,education,Vulnerability curve,0.3121488974761931
+flood_baseline_ds_sc0p5to2p0,LVA,education,Cost / max-damage,0.30546173731817444
+flood_baseline_ds_sc0p5to2p0,LTU,education,Cost / max-damage,0.3032109664192371
 coastal_baseline_ds_slr_sc0p5to2p0,NLD,power,Protection standard,0.29905595831781984
+flood_baseline_ds_sc0p5to2p0,DEU,education,Protection standard,0.28307269345600167
 coastal_baseline_ds_slr_sc0p5to2p0,FIN,gas,Climate warming,0.25358635417984926

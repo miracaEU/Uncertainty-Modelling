@@ -10,7 +10,7 @@ results/
 # Overview / summary figures (regenerable from the summary workbook)
 overview_figures/
 
-# Protection-gap investigation: interactive map (FLOPROS tiles, ~15k files),
+# Protection-gap investigation: interactive map (river protection tiles, ~15k files),
 # figures and the gap-asset table. Local only and regenerable from its scripts/.
 protection_gaps/
 

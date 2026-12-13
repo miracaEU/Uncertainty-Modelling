@@ -2,7 +2,7 @@
 
 The river protection standard (prot_rp) is a column of each
 {country}_{asset}_segments.parquet, written by Stage 1 with whatever method the
-config named then - until November 2026 the 500 m FLOPROS pixel. This recomputes
+config named then - until November 2026 the 500 m JRC protection pixel. This recomputes
 it with src.river_protection (5 km block means, 0-blocks filled within fill_km)
 without touching anything else in the table or any hazard profile, which
 preprocess --segments-only would also rebuild (and re-sample COASTPROS).

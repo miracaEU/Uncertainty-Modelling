@@ -11,7 +11,7 @@ Two figures, both written next to the range-test pies:
 
 The second is the one worth reading. The four treatments differ only in how the
 protection standard is sampled - replaced by a draw from RP 5-200, from RP
-10-100, multiplied by a factor in 0.5-1.5, or held at the recorded FLOPROS /
+10-100, multiplied by a factor in 0.5-1.5, or held at the recorded JRC /
 COASTPROS value - so a country where the dominant parameter is the same in all
 four is one whose answer does not depend on that choice, and a country where it
 flips is one whose headline result is an artefact of the bracket.

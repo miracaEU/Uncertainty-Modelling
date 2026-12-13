@@ -41,7 +41,7 @@ overwrites a backup, so a resubmitted job keeps the original), runs `preprocess 
 windstorm`, checks the rebuilt segments against the backup, validates, and writes the validation marker.
 
 - **Segments check:** only `prot_rp` may change, plus the new provenance columns `prot_source` and
-  `prot_fill_km`. Rebuilding the segments also moves these types to the 5 km FLOPROS block standards (config
+  `prot_fill_km`. Rebuilding the segments also moves these types to the 5 km JRC block standards (config
   `river_protection`), so `update_river_protection --apply` is not needed. Every other column, including
   the coastal standards with the Malta and Cyprus minimum, must be identical, or the coastal results would no
   longer match. Rebuilt in memory for LUX healthcare and power, MLT power, CYP airports and EST education,

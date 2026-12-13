@@ -16,7 +16,7 @@
 #
 # Defaults reproduce the run this script was written for: 3000 LHS draws,
 # protection ordered last, and the frozen protection standard taken from the
-# recorded FLOPROS value rather than the midpoint of the sampled range. That
+# recorded JRC / COASTPROS value rather than the midpoint of the sampled range. That
 # last choice is what makes the pre-protection steps reproduce the _noprot_
 # scenario, so flood_noprot_ds does not need to be run separately.
 # ---------------------------------------------------------------------------

@@ -222,7 +222,7 @@ NOTES = [
      "columns in Scenario_summary do exactly that and are labelled a comonotonic bracket; "
      "see src/eu_totals.py, and src/cascade.py for the correlation-correct route."),
     ("Scenario naming",
-     "'protection as recorded' holds each country at its FLOPROS / COASTPROS design "
+     "'protection as recorded' holds each country at its JRC / COASTPROS design "
      "standard; 'protection sampled' draws the standard as an uncertain factor. Neither "
      "sets protection to zero."),
     ("Reference columns",

@@ -583,7 +583,7 @@ def _figure(n_panels: int, aspect: float, max_cols: int | None = None):
     panel_w = 3.35
     # The floor is for the suptitle, not the maps: a one-panel figure is under
     # 4 inches wide and "What drives the uncertainty? - River flood - protection
-    # as recorded (FLOPROS)" was clipped at both ends.
+    # as recorded (JRC)" was clipped at both ends.
     width = max(panel_w * cols + 0.6, 8.2 * TEXT_SCALE)
     fig, axes = plt.subplots(
         rows, cols, squeeze=False, layout="constrained",

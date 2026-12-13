@@ -1,7 +1,8 @@
-"""River flood protection per asset: FLOPROS as 5 km block means, gaps filled nearby.
+"""River flood protection per asset: the JRC raster as 5 km block means, gaps filled nearby.
 
 MIRACA's AssetRisk_PanEU (hazard_river.load_protection_standards) coarsens the
-500 m FLOPROS raster 10 x 10 before the overlay - xarray's
+500 m JRC protection raster (Dottori et al., 2023; often called FLOPROS, but it
+is not FLOPROS V1) 10 x 10 before the overlay - xarray's
 coarsen(x=10, y=10, boundary="trim").mean() on the whole raster, so no-data
 pixels are skipped and the blocks are counted from the raster's top-left corner -
 and gives each feature the block under its centroid, 0 where the block has no data.
@@ -16,7 +17,7 @@ that carries the value, so this is the distance to the nearest point with a
 standard. Every block touching the feature's own block is therefore always in
 reach; a tie is resolved towards the higher standard.
 
-FLOPROS uses -1 for no data and has no zeros (values 2-10000 years), so a block is
+The raster uses -1 for no data and has no zeros (values 2-10000 years), so a block is
 0 exactly when all 100 of its pixels are no data.
 """
 from __future__ import annotations
@@ -38,7 +39,7 @@ SOURCE_LABEL = {NONE: "none", FROM_BLOCK: "block", FROM_FILL: "fill"}
 
 
 def block_means(path: str | Path, bounds: tuple[float, float, float, float] | None = None):
-    """FLOPROS 5 km block means covering bounds (EPSG:3035), on the full raster's block grid.
+    """5 km block means of the protection raster covering bounds (EPSG:3035), on the full raster's block grid.
 
     Returns (mean, x_left, y_top, size): mean[i, j] is NaN where the block has no valid
     pixel, block (i, j) spans x_left + j*size .. +size and y_top - i*size .. -size.

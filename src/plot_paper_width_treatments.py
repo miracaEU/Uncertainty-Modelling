@@ -5,14 +5,14 @@ coloured by treatment, and that treatment's median across countries as an outlin
 tick in the same colour. Width = (p95 - p5) / mean of EAD, from the quantile cache
 paper/data/ead_quantiles.parquet (the fig01 source CSV has no November treatments).
 
-    two     floods: as recorded vs recorded x 0.5-2
-            wind:   fixed RP 50 vs sampled RP 25-200 (wind has no x 0.5-2 run)
-    three   floods: + sampled RP 5-200
-            wind:   + no design standard
+    two     floods: as recorded vs recorded x 0.5-2 (the default)
+            wind:   fixed RP 50 (the default) vs sampled RP 25-200
+    three   floods: as recorded, recorded x 0.5-2, sampled RP 25-200
+            wind:   fixed RP 50, no design standard, sampled RP 25-200
+            Sampled RP 25-200 takes the same (third) sub-row in every panel.
 
-Earthquake has no protection, so its panel has one sub-row. A treatment not run yet
-for an asset (river x 0.5-2 outside roads, rail and telecom; wind with no design
-standard outside rail and telecom) is marked "not run yet" in its sub-row.
+Earthquake has no protection, so its panel has one sub-row. A treatment not run
+for an asset that runs under the others is marked "not run yet" in its sub-row.
 
     python -m src.plot_paper_width_treatments
 """
@@ -29,7 +29,7 @@ import pandas as pd
 from matplotlib.lines import Line2D
 
 from .plot_paper_infra import (ASSETS, DATA, FULL_WIDTH, GRID, INK, INK_2, MEAN_WIDTH_MAX, MUTED, OUT, asset_axis,
-                               save, set_style, y_positions)
+                               median_handle, median_legend_map, save, set_style, y_positions)
 from .plot_paper_inputs import TREATMENT_COLOR_ALT, TREATMENTS
 from .plot_paper_ranges import QUANTILES
 
@@ -42,16 +42,17 @@ SETS = {
         "Windstorm": ["windstorm", "windstorm_absprot"],
     },
     "three": {
-        "River flood": ["flood_noprot_ds", "flood_baseline_ds_sc0p5to2p0", "flood_absprot_ds"],
-        "Coastal flood": ["coastal_noprot_ds_slr", "coastal_baseline_ds_slr_sc0p5to2p0", "coastal_absprot_ds_slr"],
+        "River flood": ["flood_noprot_ds", "flood_baseline_ds_sc0p5to2p0", "flood_absprot_ds_rp25to200"],
+        "Coastal flood": ["coastal_noprot_ds_slr", "coastal_baseline_ds_slr_sc0p5to2p0",
+                          "coastal_absprot_ds_slr_rp25to200"],
         "Earthquake": ["earthquake_pga0p9to1p1"],
-        "Windstorm": ["windstorm", "windstorm_absprot", "windstorm_unprotected"],
+        "Windstorm": ["windstorm", "windstorm_unprotected", "windstorm_absprot"],
     },
 }
 LABEL = {
     "flood_noprot_ds": "As recorded (floods)", "flood_baseline_ds_sc0p5to2p0": "Recorded × 0.5–2 (floods)",
-    "flood_absprot_ds": "Sampled, RP 5–200 (floods)", "windstorm": "Fixed, RP 50 (wind)",
-    "windstorm_absprot": "Sampled, RP 25–200 (wind)", "windstorm_unprotected": "No design standard (wind)",
+    "flood_absprot_ds_rp25to200": "Sampled, RP 25–200 (floods and wind)", "windstorm": "Fixed, RP 50 (wind)",
+    "windstorm_absprot": "Sampled, RP 25–200 (floods and wind)", "windstorm_unprotected": "No design standard (wind)",
     "earthquake": "Earthquake", "earthquake_pga0p9to1p1": "Earthquake",
 }
 LABEL |= {"coastal_" + k.split("_", 1)[1].replace("_ds", "_ds_slr", 1): v for k, v in LABEL.items()
@@ -74,7 +75,7 @@ def fig(q: pd.DataFrame, name: str, scenarios: dict[str, list[str]]) -> pd.DataF
                               gridspec_kw={"wspace": 0.12})
     rng = np.random.default_rng(20261109)
     x_max = MEAN_WIDTH_MAX
-    rows, n_off, waiting = [], 0, False
+    rows, n_off, waiting = [], 0, []
     planned_assets = {h: set(q[q.scenario.isin(s)].asset) for h, s in scenarios.items()}
     for ax, (hazard, scens) in zip(axes, scenarios.items()):
         offsets = (np.arange(len(scens)) - (len(scens) - 1) / 2) * step
@@ -86,7 +87,7 @@ def fig(q: pd.DataFrame, name: str, scenarios: dict[str, list[str]]) -> pd.DataF
                 color = TREATMENT_COLOR_ALT[TREATMENT_OF[scen]]
                 values = q.loc[(q.scenario == scen) & (q.asset == asset), "w90_mean"].to_numpy()
                 if not values.size:
-                    waiting = True
+                    waiting.append((hazard, LABEL[scen], asset))
                     ax.text(x_max - 0.15, y, "not run yet", fontsize=4.8, color=MUTED, va="center", ha="right",
                             style="italic")
                     continue
@@ -115,19 +116,22 @@ def fig(q: pd.DataFrame, name: str, scenarios: dict[str, list[str]]) -> pd.DataF
     order = sorted(order, key=lambda s: TREATMENT_OF[s] == "No protection") + scenarios["Earthquake"]
     used = {TREATMENT_OF[s]: [] for s in order}
     for s in order:
-        used[TREATMENT_OF[s]].append(LABEL[s])
+        if LABEL[s] not in used[TREATMENT_OF[s]]:
+            used[TREATMENT_OF[s]].append(LABEL[s])
     handles = [Line2D([], [], ls="", marker="o", ms=4, color=TREATMENT_COLOR_ALT[t], label=" / ".join(names))
                for t, names in used.items()]
-    handles.append(Line2D([], [], color=MUTED, lw=1.8, label="Median across countries",
-                          path_effects=[pe.Stroke(linewidth=3.0, foreground=INK), pe.Normal()]))
+    handles.append(median_handle(color=MUTED, lw=1.8,
+                                 path_effects=[pe.Stroke(linewidth=3.0, foreground=INK), pe.Normal()]))
     if n_off:
         handles.append(Line2D([], [], ls="", marker=">", ms=4, color=MUTED, label="Off scale"))
     fig_.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.93), ncol=2,
-                handletextpad=0.3, columnspacing=1.4)
+                handletextpad=0.3, columnspacing=1.4, handler_map=median_legend_map(handles))
     if waiting:
-        fig_.text(0.5, -0.09 if k == 2 else -0.06, "Not run yet: river × 0.5–2 outside roads, rail and telecom"
-                  + ("; wind with no design standard outside rail and telecom" if k == 3 else "")
-                  + " (waiting for the DamageScanner polygon fix).", ha="center", fontsize=6, color=INK_2)
+        missing = pd.DataFrame(waiting, columns=["hazard", "treatment", "asset"])
+        parts = [f"{h.lower()} {t.split(' (')[0].lower()}: {', '.join(g.asset)}"
+                 for (h, t), g in missing.groupby(["hazard", "treatment"], sort=False)]
+        fig_.text(0.5, -0.09 if k == 2 else -0.06, "Not run yet: " + "; ".join(parts) + ".",
+                  ha="center", fontsize=6, color=INK_2)
     print(f"  {name}: {n_off} country values beyond the axis")
     save(fig_, name)
     out = pd.DataFrame(rows)

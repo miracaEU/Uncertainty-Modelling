@@ -825,6 +825,9 @@ def main() -> None:
                         help=f"summary workbook (default: {PROJECT_ROOT / WORKBOOK_NAME})")
     parser.add_argument("--out-dir", default=None,
                         help=f"output folder (default: {PROJECT_ROOT / 'overview_figures'})")
+    parser.add_argument("--ranges", default=None,
+                        help=f"EAD_Ranges_all_outcomes.csv for the exposure split "
+                             f"(default: {RANGES_ALL_OUTCOMES})")
     parser.add_argument("--scenarios", nargs="+", default=None,
                         help=f"scenarios to draw (default: {' '.join(DEFAULT_OVERVIEW_SCENARIOS)})")
     parser.add_argument("--asset-overviews", nargs="*", default=["power"],
@@ -884,7 +887,7 @@ def main() -> None:
     expected = expected_matrix(cfg, scenarios, args.countries)
     if args.countries:
         print(f"restricted to {len(args.countries)} countries: {' '.join(sorted(args.countries))}")
-    exposure = exposure_flags()
+    exposure = exposure_flags(Path(args.ranges) if args.ranges else RANGES_ALL_OUTCOMES)
     if exposure is None:
         print(f"  NOTE: {RANGES_ALL_OUTCOMES.name} not found - combinations with no "
               "variance are pooled into one slice instead of being split into "

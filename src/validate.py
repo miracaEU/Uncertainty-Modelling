@@ -191,7 +191,7 @@ def _ref_integrate_ead(rps, damages, protection_standard):
     added, as for lower standards. The reference's rule jumps at that point
     (protection 499 -> about 0, 500 -> damage_500 / 500). Decided 2026-11-20.
 
-    Below the smallest RP (e.g. FLOPROS's 2-yr standards in GBR, smallest river RP
+    Below the smallest RP (e.g. the JRC map's 2-yr standards in GBR, smallest river RP
     10): the reference inserts a point at the standard carrying the smallest RP's
     damage and integrates down to it, adding (1/protection - 1/RP_min) * damage at
     RP_min - more than an unprotected feature gets, since no tail below the

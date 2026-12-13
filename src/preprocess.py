@@ -16,7 +16,7 @@ point features can coexist within one asset, e.g. power has all three):
      already in metres for lines (VectorExposure converts it), a 0-1 fraction
      of one raster cell for polygons (multiplied here by cell_area_m2), and a
      fixed 1 for points.
-  2. Per feature: FLOPROS flood protection standard (design return period) at
+  2. Per feature: JRC river flood protection standard (Dottori et al., 2023) (design return period) at
      the feature centroid, by the config's river_protection method: the 5 km
      block mean as MIRACA reads it, with 0-blocks filled from the nearest
      protected block within fill_km (src/river_protection.py), or the 500 m
@@ -209,7 +209,7 @@ def river_protection(features: gpd.GeoDataFrame, cfg: dict) -> pd.DataFrame:
         return pd.DataFrame({"prot_rp": vals,
                              "prot_source": np.where(vals > 0, FROM_BLOCK, NONE).astype(np.int8),
                              "prot_fill_km": np.full(len(vals), np.nan, np.float32)})
-    print(f"Assigning protection standards: 5 km FLOPROS blocks, 0-blocks filled within "
+    print(f"Assigning protection standards: 5 km JRC protection blocks, 0-blocks filled within "
           f"{rp['fill_km']:g} km...")
     cent = features.to_crs(3035).geometry.centroid
     a = assign_river_protection(cent.x.to_numpy(), cent.y.to_numpy(),
@@ -224,7 +224,7 @@ def river_protection(features: gpd.GeoDataFrame, cfg: dict) -> pd.DataFrame:
 
 
 def sample_protection_standards(features: gpd.GeoDataFrame, cfg: dict) -> np.ndarray:
-    """The 500 m FLOPROS pixel at each centroid: the 'pixel' method, used until November 2026."""
+    """The 500 m JRC protection pixel at each centroid: the 'pixel' method, used until November 2026."""
     print("Sampling protection standards at feature centroids...")
     ds = xr.open_dataset(cfg["protection_standard_path"], engine="rasterio")
     ds = ds.rio.write_crs("EPSG:3035")
@@ -442,7 +442,7 @@ def main() -> None:
         "--segments-only", action="store_true",
         help="rebuild {country}_{asset}_segments.parquet and stop, without "
              "touching any hazard profile. The protection standards live in "
-             "that one table, so a change to FLOPROS/COASTPROS needs nothing "
+             "that one table, so a change to the JRC/COASTPROS standards needs nothing "
              "re-extracted - and re-extracting coastal would re-stream the "
              "whole CoCLiCo catalogue for an identical result.",
     )
@@ -506,7 +506,7 @@ def main() -> None:
 
     if args.segments_only:
         # The protection standards are columns of the segments table, so a
-        # change to FLOPROS/COASTPROS is fully applied by the write above.
+        # change to the JRC/COASTPROS standards is fully applied by the write above.
         meta["segments_only_rebuild"] = meta["created"]
         with open(meta_path, "w", encoding="utf-8") as f:
             json.dump(meta, f, indent=2)

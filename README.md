@@ -41,7 +41,7 @@ Stage 1  (src/preprocess.py, run once per country x asset - shared by every
   (intensity, exposed quantity) raster-cell fragments. "Quantity" is already
   unit-matched to each feature's geometry (metres / m^2 / count for line /
   polygon / point) so Stage 2 never has to know about geometry at all.
-  + FLOPROS protection standard per feature (river design return period)
+  + JRC river protection standard per feature (design return period; Dottori et al., 2023)
   + COASTPROS protection per NUTS2 region (coastal)
   + HydroBASINS id + basin RP-shift anchors for 4 warming levels (river)
   ==> data/intermediate/{country}_{asset}_segments.parquet
@@ -81,20 +81,20 @@ their uncertainty structures do not mix. All 15 are built from the same
 | Family | Scenarios | Protection treatment | Depth treatment |
 |---|---|---|---|
 | River flood | `flood_baseline`, `flood_absprot`, `flood_noprot`, each with a `_ds` twin | scale / abs / fixed | additive `depth_offset`, or multiplicative `depth_scale` in the `_ds` twin |
-| Coastal flood | `coastal_*`, the same six mirrored | same, against COASTPROS instead of FLOPROS | same |
+| Coastal flood | `coastal_*`, the same six mirrored | same, against COASTPROS instead of the JRC river standards | same |
 | Earthquake | `earthquake_pga0p9to1p1` (default, PGA x0.9-1.1), `earthquake` (PGA x0.8-1.2) | none (as in the reference) | n/a |
 | Windstorm | `windstorm`, `windstorm_absprot` | fixed RP50 design standard, or sampled absolute RP | n/a |
 
 The three protection treatments:
 
-- **scale** - `prot_eff = FLOPROS_rp * protection_scale`, `protection_scale in [0, 2]`
+- **scale** - `prot_eff = prot_rp * protection_scale`, `protection_scale in [0, 2]`
 - **abs** - `protection_abs_rp in [5, 200]` years applied uniformly to every
   feature, replacing the multiplier entirely
-- **fixed** - `protection_scale` held at exactly 1.0 (the recorded FLOPROS
+- **fixed** - `protection_scale` held at exactly 1.0 (the recorded JRC / COASTPROS
   standards), not sampled, isolating how much the *other* factors matter
 
 **Why the `absprot` variants exist:** the multiplier can never express
-uncertainty for a feature FLOPROS records as unprotected, since `0 * x = 0`.
+uncertainty for a feature the recorded standards leave unprotected, since `0 * x = 0`.
 `LUX`/`SVK` roads happen to have 0% unprotected features so this never mattered
 there, but `DNK` roads have 7.2% - for those, only the absolute return period
 actually varies their protection level.
@@ -302,7 +302,7 @@ is visible.
 - Coastal hazard: streamed from the CoCLiCo STAC catalogue (`cfhp_all`, 2010 LOW_DEFENDED); needs `pystac-client` and network access at preprocessing time
 - Vulnerability curves: MIRACA Table D2 xlsx, sheets `F_Vuln_Depth` (flood) and `E_Frag_PGA` (earthquake); curve IDs per asset live in `src/curves.py::FLOOD_CURVES_RAW` / `EQ_CURVES_RAW` / `WIND_CURVES_RAW`, transcribed from AssetRisk_PanEU `src/constants.py`
 - Cost values (`MAXDAM_RAW` in `src/curves.py`): also transcribed from AssetRisk_PanEU. Cross-checked against the primary source `Table_D3_Costs_V1.1.0.xlsx` (Nirandjan et al. 2024): most road classes matched its reconstruction-cost rows, but **motorway's mean is ~3x that source**, and the Cost_Database's own cross-reference for the F7.4-F7.7 curves points instead at van Ginkel et al. (2021) construction-cost rows, higher still. Kept as-is for consistency with AssetRisk_PanEU - worth another look before using `cost_level` results for high-class roads in a decision context.
-- Protection: `floodProtection_v2019_paper3.tif` (FLOPROS, EPSG:3035, 500 m) for river; `COASTPROS-EU.xlsx` joined to NUTS2 for coastal
+- Protection: `floodProtection_v2019_paper3.tif` (JRC river protection standards, Dottori et al. 2023; EPSG:3035, 500 m; it is not FLOPROS - it equals FLOPROS V1 only in GBR, NLD, CZE, HUN and CYP, see `src/flopros_compare.py`) for river; `COASTPROS-EU.xlsx` joined to NUTS2 for coastal
 - Warming shifts: `basins_abs_shift_return_periods.parquet` (HydroBASINS lev07, new RPs for RP10/100/500 at 1.5/2/3/4 degC)
 
 ## Method notes / deliberate choices
@@ -335,7 +335,7 @@ is visible.
   and integrates down to it, adding (1/protection - 1/10) x damage_10. A 2-yr
   standard then carries more risk than no protection (0.4 x damage_10 extra),
   and that extra falls away as the standard approaches 10 yr. Kept deliberately (2026-11-21), as
-  the rule above. Only GBR has such standards: FLOPROS gives 2 yr for 1,581
+  the rule above. Only GBR has such standards: the JRC map gives 2 yr for 1,581
   power features, 20 education, 5 gas, and 2 each for ports and healthcare. Under their rule,
   GBR ports' river EAD would rise by 4.1 MEUR (+27%) and education's by 0.3%
   (recorded standards, representative curves). Check B follows the model here as well.
